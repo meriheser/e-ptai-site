@@ -1,0 +1,426 @@
+0 Einzelunterricht mit deinem KI-Coach in E-PtAi: Kamera an, Bewegungen verfolgen und Fehler korrigieren. 1000+ Bewegungsvideos, Mitmachkurse, persönlicher Plan, Ernährung und KI-Coach in einer App. KI-gestützte Ernährung und Intervallfasten, begleitet von einer Ernährungsfachkraft.
+1 Smartphones mit E-PtAi-App-Bildschirmen
+2 Zum Inhalt springen
+3 Einzelunterricht mit deinem KI-Coach.
+4 Kamera an. Er verfolgt deine Bewegungen, korrigiert Fehler und motiviert dich.
+5 Zur Voranmeldung tippen
+6 Training und Ernährung in einer App.
+7 Training, Ernährung, Fortschritt und KI-Coach. Einfach, leistungsstark, für dich.
+8 Namen und Gewichte auf den Bildschirmen (Ahmet,
+10 ) sind Beispieldaten.
+11 Karussell
+12 App-Bildschirme
+13 KI-Einzelunterricht
+14 Abspielen
+15 Pause
+16 Ton einschalten
+17 Ton ausschalten
+18 Vorheriger Bildschirm
+19 Nächster Bildschirm
+20 Automatische Wiedergabe pausieren
+21 Automatische Wiedergabe starten
+22 Startseite
+23 Training
+24 Mitmachkurs
+25 Kraftwert
+26 Dein Plan ist fertig
+27 1000+ Bewegungsvideos
+28 Suche nach Name, Muskel oder Gerät; entdecke Übungen mit Geräten, mit Körpergewicht und Dehnübungen mit dem Filter für geringe Stoßbelastung.
+29 Trainingsart wählen
+30 Kurzer Übungsclip aus der App
+31 {n} Übungen · {w} s Belastung · {r} s Pause
+32 20, 30 oder 45 Minuten
+33 Mitmachkurs: Dauer wählen und der Übung auf dem Bildschirm folgen.
+34 Dauer
+35 Tempo
+36 Leicht
+37 Mittel
+38 Intensiv
+39 30 Übungen · 40 s Belastung · 20 s Pause
+40 Deine Musik: Apple Music, Spotify oder YouTube Music.
+41 Sie wird leiser, wenn der Coach spricht.
+42 Dein Plan in 12 Schritten
+43 Zielgewicht
+46 Dein Kalorienziel und dein Plan passen sich jede Woche an dich an.
+47 Übungsclips aus der App
+48 Die Grafik ist eine Schätzung, kein garantiertes Ergebnis.
+49 Eigenen Trainingsplan erstellen
+50 Erstellen
+51 Analyse
+52 Wähle Tag, Zeit und Muskelschwerpunkt. Lege Sätze und Wiederholungen jeder Übung fest.
+53 Wöchentliche Sätze je Muskel in den letzten 7 Tagen, deine Ermüdung und ein kurzer Tipp.
+54 Hinweise dienen der Information, nicht der Medizin. Bildschirme zeigen Beispieldaten.
+55 Eigenen Trainingsplan erstellen: Erstellen
+56 Eigenen Trainingsplan erstellen: Analyse
+57 Sind deine Muskeln bereit?
+58 Muskelkarte
+59 Messwerte
+60 Anhand deiner letzten Trainings wird jeder Muskel als Ruhend, In Erholung oder Bereit angezeigt.
+61 Erfasse Gewicht, Körperfett, Muskeln, Taille, Arm, Schulter und Bein. Füge bei Bedarf ein Fortschrittsfoto hinzu.
+62 Schätzungen, keine medizinische Bewertung. Bildschirme zeigen Beispieldaten.
+63 Sind deine Muskeln bereit?: Muskelkarte
+64 Ruhend
+65 In Erholung
+66 Bereit
+67 Sind deine Muskeln bereit?: Messwerte
+68 Vom Lehrling zum Olympioniken
+69 Jedes Training bringt dich einen Schritt weiter.
+70 Lehrling
+71 Durchstarter
+72 Eisenfaust
+73 Stahlgriff
+74 Stier
+75 Legende
+76 Olympionike
+77 Werte sind Schätzungen, keine medizinische Bewertung.
+78 Menü und Rezepte
+79 Mahlzeitenplaner
+80 Mahlzeiten, Rezepte, Getränke
+81 Kein Grübeln mehr übers Essen. Dein Plan steht, das Rezept ist dabei.
+82 Werte sind ungefähre Durchschnittswerte.
+83 Wähle Lebensmittel, lege Gramm fest und füge verpackte Produkte per Barcode hinzu. Kalorien und Makros aktualisieren sich sofort.
+84 Was ist in meinem Kühlschrank? Nur für KI-Coach-Mitglieder.
+85 Bildschirme zeigen Beispieldaten.
+86 Training passend zu deinem Tag
+87 Starte als Gast; deine Aufzeichnungen bleiben auf deinem Telefon.
+88 Erleichtere bei Müdigkeit nur das heutige Training und mache die Änderung bei Bedarf rückgängig.
+89 Folge einem Geh-Lauf-Plan und ergänze Dehnübungen nach dem Training.
+90 Wähle im Profil sanfte, lustige oder strenge Erinnerungen.
+91 Teilen, duellieren, dranbleiben
+92 Teile Wochenübersicht, Rekorde und Muskelkarte. Folge Herausforderungen mit Aufgaben, Ruhetagen, Serien und Abzeichen; lade Freunde ein.
+93 Kamera an: Live-Unterricht mit Lara oder Lukas. Bewegungen verfolgen, Fehler korrigieren und motivieren.
+94 Einzelstunden sind nicht im KI-Coach-Abo enthalten. Lara und Lukas sind KI-Figuren von E-PtAi, keine echten Personen oder Trainer.
+95 Kurse aus der Übungsbibliothek in sechs Kategorien.
+96 Kraft
+97 Dehnen
+98 Auf Türkisch gezeigt: Die Untertitel des Videos sind auf Türkisch.
+99 Aktivitätsverfolgung
+100 Minuten, Schritte, Kalorien und Wasser auf einen Blick.
+101 Verfolge Aktivität und Bewegungserinnerungen in der App.
+102 Bewegungserinnerungen
+103 Werte sind Beispiele.
+104 Minuten
+105 Schritte
+106 Kalorien
+108 Wasser
+109 Fragen
+110 Welche Geräte?
+111 Ist es kostenlos?
+112 Was kostet der KI-Coach?
+113 Gibt es medizinischen Rat?
+114 Funktioniert es mit meiner Smartwatch?
+115 Sammelt diese Website Daten?
+116 Welche Sprachen?
+117 Gibt es Angebote für Trainer und Studios?
+118 Für iPhone und Android.
+119 Kostenlos starten. Bewegungsvideos sind kostenlos. In den ersten 30 Tagen keine Werbung; danach können kostenlose Mitglieder beim Abschluss eines Muskelbereichs Werbung und unter Fortschritt eine Karte sehen. Ein freiwilliges Belohnungsvideo schaltet KI-Funktionen für den Tag frei. KI-Coach-Mitglieder sehen keine Werbung; KI-Einzelstunden werden separat verkauft.
+120 Erster Monat ₺99.99, danach ₺129.99 monatlich. Ein Abo, keine Testphase. Im Store-Konto kündbar. Einzelstunden separat: eine Stunde ₺49.90, 10 Stunden ₺340.99.
+121 Nein. E-PtAi ist kein Medizinprodukt und bietet weder Diagnose noch Behandlung. Bei Gesundheitsproblemen wende dich an deinen Arzt.
+122 Nein. Diese Website verwendet keine Werbe- oder Analyse-Cookies und sammelt keine Gesundheitsdaten. Für App-Daten siehe Datenschutzerklärung.
+123 Türkisch, Englisch, Spanisch, Russisch, Arabisch, Deutsch, Französisch, Portugiesisch, Italienisch, Polnisch, Chinesisch, Japanisch und Indonesisch. Ohne Aufnahme in deiner Sprache kann die Sprachausgabe Englisch verwenden.
+124 Ja, in der App mit separaten Tarifen. Die Rechnung geht an die Organisation.
+125 /Monat
+126 Erster Monat ₺99.99, danach ₺129.99/Monat. Der Erstmonatspreis gilt nur für neue Abonnenten.
+127 Ein Abo. Keine Testphase. Kostenlos starten, bewegen und Fortschritte verfolgen!
+128 Allgemeine Antworten zu Training und Ernährung
+129 Dein Plan wird jede Woche neu erstellt
+130 Keine Werbung für KI-Coach-Mitglieder
+131 KI-Einzelstunden
+132 Einzelstunde
+133 Paket mit 10 Stunden
+134 Stunden sind nicht im KI-Coach-Abo enthalten und werden separat verkauft. Einmalige Guthaben, kein Abo.
+135 Zahlung nur im App-Store. Preise können je nach Land variieren und werden vor dem Kauf angezeigt. Antworten sind allgemeine Informationen, kein medizinischer Rat.
+136 Schüler und Trainingspläne in deiner Tasche
+137 Schüler und Trainingspläne an einem Ort
+138 Freie Zeiten eintragen, Kursanfragen bestätigen
+139 Wöchentlicher Check-in und Gewohnheiten mit Zustimmung des Schülers
+140 Mit Schülern in der App chatten
+141 ₺299/Monat
+142 Erster Monat kostenlos
+143 50 aktive Schüler
+144 Alle Funktionen für Fitnesstrainer
+145 Dein Studio in einer App: Einlass, Training, Bar
+146 Einlass per QR-Code, der alle 30 Sekunden erneuert wird
+147 Trainingspläne mit allen oder ausgewählten Mitgliedern teilen
+148 Vitamin-Bar-Bestellungen werden dem Mitgliedskonto belastet
+149 Tagesübersicht und Liste „Wen anrufen?“
+150 Rollen für Verwaltung, Empfang und Trainer
+151 ₺999/Monat
+152 200 aktive Mitglieder
+153 Alle Funktionen für Fitnessstudios
+154 Ein Clip aus der E-PtAi-Übungsbibliothek wird in vom Studio geteilten Plänen verwendet
+155 Aktiviere die Kamera für KI-Einzelunterricht: Der Coach sieht dich, zählt Wiederholungen und korrigiert deine Ausführung. Das Video verlässt dein Telefon nicht.
+156 Als Erstes informiert werden
+157 KI-Einzelunterricht über die Kamera: Wiederholungen zählen und Ausführung korrigieren
+158 1000+ Bewegungsvideos mit Sprachanleitung
+159 Ein passender Wochenplan für zu Hause oder das Studio
+160 Ernährungstagebuch, Wassererinnerungen und Intervallfasten
+161 Fast alles in der App ist kostenlos
+162 Dies ist eine Voranmeldung: kein Konto, keine Zahlung. Zum App-Start senden wir eine E-Mail.
+163 Deine E-Mail-Adresse
+164 Ich stimme der Nutzung meiner E-Mail ausschließlich für die Startankündigung zu.
+165 Datenschutzerklärung
+166 Benachrichtigen
+167 Zur Löschung schreibe an:
+169 Rechtliches
+170 Fitnesstrainer
+171 Fitnessstudios
+172 Nutzungsbedingungen
+173 Konto löschen
+174 Fitnesstrainer: Schüler, Pläne und Kurse an einem Ort | E-PtAi
+175 Lade als Fitnesstrainer Schüler ein, erstelle und teile Videopläne, verwalte Kurse und Nachrichten in E-PtAi. ₺299/Monat, erster Monat kostenlos.
+176 Seiten
+177 Für Fitnesstrainer
+178 Deine Schüler, Pläne und Kurse an einem Ort.
+179 Als Fitnesstrainer lädst du Schüler ein, erstellst Videopläne, verwaltest Kurszeiten und Nachrichten. Alles in derselben E-PtAi-App, die deine Schüler nutzen.
+180 Du leitest ein Studio? Zur Seite für Fitnessstudios.
+181 Kurzer Übungsclip in der App
+182 Übungsclip in der App
+183 Registrieren, einrichten, einladen
+184 Wähle bei der Registrierung die Rolle Fitnesstrainer. Dein Trainerbereich ist in drei Schritten bereit.
+185 Die Rolle lässt sich im Profil jederzeit ändern; es werden keine Daten gelöscht.
+186 Trainerdaten
+187 Anzeigename, Fachgebiet, Stadt und Telefonnummer eingeben.
+188 Tarif
+189 ₺299/Monat, erster Monat kostenlos. Bei der Einrichtung keine Zahlung oder Karte erforderlich.
+190 Einladen
+191 Einladungscode und QR-Code für deine Schüler stehen bereit.
+192 Schüler hinzufügen
+193 Unbekannte Nummern benötigen deine Zustimmung.
+194 Code oder QR
+195 Im Schülerprofil &gt; Studio beitreten wird der Einladungscode eingegeben oder der QR gescannt und danach die Telefonnummer eingetragen.
+196 Per Nummer hinzufügen
+197 Telefonnummern einzeln hinzufügen oder eine Liste einfügen (bis zu 500 Zeilen). Schüler bei Bedarf in Gruppen aufteilen.
+198 Bestätigen, entfernen
+199 Bestätige Beitrittsanfragen unbekannter Nummern. Beim Entfernen eines Schülers endet dessen Zugriff sofort.
+200 Verbleibende Plätze sehen
+201 Aktive Schülerzahl und verbleibende Plätze sind jederzeit sichtbar.
+202 Plan erstellen und Schülern geben
+203 Erstelle Pläne aus der Übungsbibliothek mit Videos für mehr als 370 Übungen.
+204 Neu oder mit Vorlage
+205 Wähle Übungen pro Tag, Sätze und Wiederholungen. Oder nutze eines von drei Programmen: Anfänger, Ober-/Unterkörper, Yoga und Pilates zu Hause.
+206 Empfänger auswählen
+207 An alle, ausgewählte Schüler oder eine Gruppe veröffentlichen. Erst vollständig versenden; kein Schüler sieht einen halben Plan.
+208 Schüler trainieren in der App
+209 Der Schüler sieht das heutige Videotraining und bestätigt „Erledigt“. Videos bleiben während der Schülermitgliedschaft verfügbar.
+210 Ernährungsplan
+211 Tagesmenüs aus dem Mahlzeitenplaner erstellen und teilen. Allgemeine Informationen, kein persönlicher Diätplan oder medizinischer Rat.
+212 Kurse und Termine
+213 Gruppenkurse veröffentlichen und freie Zeiten für Einzelstunden öffnen.
+214 Gruppenkurs
+215 Name, Tag, Zeit, Dauer und Kapazität eingeben und veröffentlichen. Ein Tipp reserviert einen Platz; bei vollen Kursen rückt die Warteliste nach. Anwesenheit wird eine Stunde vorher geöffnet.
+216 Einzelstundentermin
+217 Freie Zeiten pro Tag eintragen. Anfragen annehmen, ablehnen oder andere Zeiten vorschlagen. Bestätigte Stunden absagen oder durch einen neuen Zeitvorschlag verschieben.
+218 Keine Gebühr
+219 Termine haben keine Unterrichtsgebühr, Zahlung oder Stornogebühr. Zeiten gelten nach türkischer Zeit (UTC+3).
+220 Nachrichten und Trainingspausen sehen
+221 Sprich mit deinen Schülern in der App.
+222 Sammelnachricht
+223 An alle, eine Gruppe oder einzelne Schüler schreiben. Vorlagen für „Wir vermissen dich“, Verlängerung und neue Kurse; Öffnungszahlen sind sichtbar.
+224 Einzelchat
+225 Chat mit dem Schüler, nur Text, keine Fotos, Videos oder Dateien. Blockieren und Melden möglich.
+226 In Pause
+227 Liste von Schülern, die lange keinen Plan abgehakt haben; Nachricht mit einem Tipp vorbereiten. Nur Planmarkierungen werden ausgewertet, keine Gesundheitsdaten.
+228 Schüler in Zahlen
+229 Aktive und pausierte Schüler in den letzten 7 oder 30 Tagen sowie Kursauslastung.
+230 Schülerbetreuung: Check-in, Umfrage, Gewohnheiten, Aufgaben
+231 Unter „Betreuung“ in der App. Keine Preise, Zahlungen oder Provisionen.
+232 Wöchentlicher Check-in
+233 Wöchentlich vier Fragen mit 1 bis 5 bewerten: Energie, Schlaf, Stress, Plantreue; optional eine Notiz. Du siehst Anzahl und Durchschnitt dieser Woche nur mit Zustimmung.
+234 Eingangsfragebogen
+235 Eigene Fragen erstellen (bis zu 12). Änderungen erzeugen Versionen, jede wird einmal beantwortet. Keine Diagnose oder medizinischer Rat; Antworten nur mit Zustimmung lesbar.
+236 Gewohnheiten
+237 Bis zu 5 einfache Gewohnheiten festlegen (z. B. 2 Liter Wasser, 8000 Schritte). Schüler haken täglich ab; mit Zustimmung siehst du den Anteil der letzten 7 Tage.
+238 Eigene Vorlagen
+239 Planentwurf als eigene Vorlage speichern und daraus einen neuen Entwurf erstellen. Drei fertige Vorlagen sind ebenfalls verfügbar.
+240 Tagesaufgaben
+241 Aufgaben wie „10 min Dehnen“ für einen Tag an alle, Einzelne oder Gruppen vergeben. Erledigungen zählen; Aufgaben gelten nicht als Gesundheitsdaten.
+242 Schüler können jede KI-Stunde einzeln teilen: Tag, Dauer, Niveau, Übungsnamen. Kamerabilder bleiben auf dem Telefon. Freigabe ist widerrufbar.
+243 Trainerkarte
+244 Deine Schüler sehen Anzeigename, Kurzvorstellung ohne Zahlen, bis zu 4 Fachgebiete und ein Foto. Keine Bewertungen, Sterne oder Ergebniszahlen. Das gewählte Foto bleibt auf diesem Telefon.
+245 Was du siehst und was nicht
+246 Schülerdaten gehören dem Schüler.
+247 Du siehst
+248 Name, Telefon, Mitgliedschaft und ob dein Plan abgehakt wurde. Auch erledigte Aufgaben sind sichtbar.
+249 Mit Zustimmung des Schülers
+250 Wöchentlicher Check-in, Fragebogen und Gewohnheiten sind einzeln freigebbar, standardmäßig aus. Jeder Wechsel wird versioniert gespeichert und ist widerrufbar. Nur der eigene Trainer sieht sie. Bei Freigabe unter „Meine Messwerte“ siehst du auch das Gewicht.
+251 Du siehst nicht
+252 Gesperrte Inhalte, Ernährung, Fotos, Trainingsinhalte oder Kamerabilder. Empfang, Werbung und KI-Anbieter sehen sie nie. KI-Ausführungskontrolle läuft auf dem Schülertelefon; du erhältst nur „Erledigt“ und freiwillig geteilte Zusammenfassungen.
+253 Schülerwerkzeuge in der App
+254 Wochenübersicht ansehen, Schülerlisten aus Excel einfügen, als CSV exportieren und WhatsApp-Nachrichten vorbereiten. Link, Code oder QR teilen: hinzugefügte Nummern verbinden sich sofort, unbekannte warten auf Zustimmung. Freigegebene Daten bleiben unter Kontrolle des Schülers.
+255 Preis
+256 Fitnesstrainer-Tarif
+257 Je weitere 50 Schüler +₺299/Monat
+258 Aktiver Schüler: gültige Mitgliedschaft oder hinzugefügte, noch nicht beigetretene Nummer. Die Rechnung geht an die Organisation.
+259 App herunterladen
+260 Store-Symbole kennzeichnen Plattformen; nutze die Voranmeldung für die Startankündigung.
+261 Kontolöschung
+262 Fitnessstudio: Mitglieder, Einlass, Pläne und Vitamin Bar in einer App | E-PtAi
+263 QR-Einlass, Videopläne, Kurse, Ankündigungen und Vitamin-Bar-Konten für dein Studio in E-PtAi. ₺999/Monat, erster Monat kostenlos.
+264 Für Fitnessstudios
+265 Dein Studio, deine Mitglieder und deine Bar in einer App.
+266 Einlass, Pläne, Kurse, Ankündigungen und Vitamin-Bar-Konten in derselben E-PtAi-App deiner Mitglieder. Keine separate Studio-App.
+267 Du arbeitest im Einzeltraining? Zur Seite für Fitnesstrainer.
+268 Studio einrichten
+269 Bei der Registrierung die Rolle Fitnessstudio wählen. Einrichtung in drei Schritten.
+270 Studiodaten
+271 Studioname, Stadt und optional Telefonnummer.
+272 ₺999/Monat, erster Monat kostenlos. Keine Zahlung oder Karte erforderlich.
+273 Einladungscode
+274 Code und QR für Mitglieder stehen bereit. Jederzeit erneuerbar; der alte Code wird sofort ungültig.
+275 Mitglieder hinzufügen und betreuen
+276 Beitrittsanfragen bestätigen; das Dashboard zeigt den Tagesüberblick.
+277 Per Code beitreten
+278 Mitglied gibt Code oder QR und Telefonnummer an; du bestätigst. Falsche Codeversuche sind auf 10 pro Stunde begrenzt.
+279 Per Telefonnummer hinzufügen
+280 Nummern einzeln oder als Liste (bis zu 500 Zeilen) einfügen. Dauer: 30 Tage, 90 Tage oder 1 Jahr. Gruppen anlegen.
+281 Verlängern, pausieren
+282 Um +30 Tage verlängern. Für 7 bis 60 Tage pausieren (maximal 90 Tage im Jahr); Einlass und Kurse bleiben währenddessen gesperrt.
+283 Tagesdashboard
+284 Vier Zahlen: heutige Eintritte, heute endende Mitgliedschaften, Bestellungen, offene Bestätigungen. Antippen öffnet die Liste. „Wen anrufen?“ zeigt lange Abwesende und in 7 Tagen endende Mitgliedschaften. Nur Lesezugriff; Anrufe und Nachrichten entscheidest du.
+285 Mitgliedschaftspakete, Interessenten und Aufzeichnungen
+286 Kleine Werkzeuge für den Studioalltag. Zahlung im Studio; die App kassiert nicht.
+287 Mitgliedschaftspakete und Verlängerung
+288 Paketname, Tage und Preis eingeben. Zuweisung verlängert das Ende. Zahlungen als bar, Karte oder Überweisung erfassen; keine Zahlung oder Kartendaten in der App. In 7 Tagen endende Pakete stehen auf der Verlängerungsliste; App-Benachrichtigung möglich.
+289 Teilnahmebedingungen
+290 Eigenen Studiotext einfügen; Änderungen werden versioniert. Mitglieder bestätigen jede Version einmal mit Datum. Du siehst die Zahl der Zustimmungen. Studio und Anwalt verfassen den Text; keine rechtsgültige E-Signatur, keine Gesundheitsfragen durch die App.
+291 Interessenten
+292 Probetrainingsinteressenten mit Name, Telefon und optionalem Termin erfassen, mit einem Tipp zu Mitgliedern machen. Umwandlungen und Empfehlungen werden nur gezählt, ohne Belohnung.
+293 Einzelstundenpakete
+294 Paket wie „10 Stunden“ vergeben. Jede Stunde zieht eine ab, beide Seiten sehen den Rest. Stunden der letzten 30 Tage pro Trainer werden gezählt, ohne Provisionsberechnung.
+295 Tabelle exportieren
+296 Mitglieder, Eintritte und Zahlungen als CSV. Nur Name, Telefon, Mitgliedschaft, Einlass und Zahlung; keine Gesundheitsdaten oder freiwillig geteilten Daten. Nur Verwaltung darf exportieren. Kein Rechnungsersatz.
+297 Über WhatsApp schreiben
+298 WhatsApp-Schaltfläche je Mitglied öffnet eine kurze Nachricht auf deinem Telefon. Kein Massenversand; App-Nachrichten bleiben getrennt.
+299 QR am Eingang
+300 Das Telefon wird zum digitalen Mitgliedsausweis.
+301 Mitglieds-QR
+302 Mitglied öffnet den QR in der App; Erneuerung alle 30 Sekunden, keine persönlichen Angaben. Empfang scannt, Eintritt wird erfasst.
+303 Eingangskiosk
+304 Tablet oder Telefon am Eingang zeigt einen Türcode (alle 30 Sekunden neu) zum Scannen oder liest den Mitglieds-QR per Kamera.
+305 Manuelle Suche
+306 Ohne Kamera nach Name oder letzten 3 Telefonziffern suchen und Eintritt erfassen.
+307 Ersatzcode
+308 Optional gedruckten Eingangscode ausgeben. Allein kein Eintrittsnachweis; Prüfung am Empfang.
+309 Pläne und Kurse
+310 Videos aus der Übungsbibliothek: mehr als 370 Übungen.
+311 Plan teilen
+312 Übungen, Sätze und Wiederholungen wählen oder eines von drei Programmen nutzen. An alle, Einzelne oder Gruppen veröffentlichen, erst wenn vollständig; kein Mitglied sieht unfertige Pläne.
+313 Mitglied trainiert in der App
+314 Mitglied sieht das heutige Videotraining und bestätigt „Erledigt“. Du siehst die heutigen Abschlüsse. Videos bleiben während der Mitgliedschaft verfügbar.
+315 Kursplan
+316 Gruppenkurs mit Tag, Zeit, Dauer und Kapazität veröffentlichen. Reservierung oder Warteliste bei vollem Kurs. Anwesenheit öffnet eine Stunde vorher.
+317 Tagesmenü aus dem Mahlzeitenplaner teilen. Allgemeine Information, kein persönlicher Diätplan oder medizinischer Rat.
+318 Ankündigungen und Nachrichten
+319 Mitglieder in der App erreichen.
+320 Ankündigung
+321 Titel und Text bis 500 Zeichen an alle oder Gruppen senden. Vorlagen für Feiertage, Kursabsagen und Verlängerungen. Nur in der App sichtbar.
+322 Nachricht
+323 Erinnerungen oder Aktionen an alle, Gruppen oder Einzelne senden, Öffnungszahlen ansehen. Nur Sender und Empfänger lesen sie; keine Werbenutzung.
+324 Lange abwesende Mitglieder
+325 Nach Abwesenheitstagen sortierte Liste, mit einem Tipp „Wir vermissen dich“ vorbereiten. Nur Eintritte und Planmarkierungen zählen.
+326 Vitamin Bar
+327 Barverkäufe gehen aufs Mitgliedskonto. Zahlung im Studio, keine Karte oder Zahlung in der App.
+328 Verkauf und Konto
+329 Mitglieds-QR scannen, Produkt aufs Konto buchen. Zahlung als bar, Karte oder Überweisung erfassen. Mitglieder sehen Saldo und Kontobewegungen; Erstattungen und Korrekturen werden erfasst.
+330 Produkte und Preise
+331 Produkte und Preise eingeben; Produkte jederzeit aus dem Verkauf nehmen.
+332 Bestellungen, Rabatte und warme Speisen
+333 In der App bestellen
+334 Mitglied bestellt ein Produkt. Status von neu über Zubereitung zu bereit setzen; dann wird es benachrichtigt. Bei Abholung QR vorzeigen; erst dann wird das Konto belastet.
+335 Sofortrabatt
+336 Prozentualen Rabatt oder neuen Preis mit Endzeit festlegen. Mitglieder sehen ihn und werden benachrichtigt. Höchstens 2 Rabattankündigungen täglich je Studio; Benachrichtigungen sind abschaltbar.
+337 Warme Speisen
+338 Produkt als warme Speise markieren. Mitglied wählt 1 oder 1.5 Portionen; Preis für 1.5 Portionen eingeben.
+339 Frage zum Trainingsende
+340 10 Minuten vor Trainingsende erscheint „Sollen wir warmes Essen vorbereiten?“, wenn das Mitglied heute per QR eingecheckt hat und das Studio offen ist. Training bleibt auf dem Telefon; nur bestätigte Bestellung wird übermittelt. Einmal täglich, abschaltbar.
+341 Rollen und Berichte
+342 Personal per E-Mail eine Rolle zuweisen. Jeder sieht nur seinen Aufgabenbereich.
+343 Verwaltung
+344 Alles: Dashboard, Mitglieder, Pläne, Ankündigungen, Nachrichten, Vitamin-Bar-Konten, Personal und Berichte.
+345 Empfang
+346 QR, Einlass, Bestätigung und Verlängerung, Kiosk sowie Bestellabwicklung. Keine Preise, Salden, Kasse, Berichte oder Exporte.
+347 Trainer
+348 Eintritte lesen, Kurse veröffentlichen und Pläne teilen. Kein Verkauf, keine Zahlung oder Berichte.
+349 Studio in Zahlen
+350 Aktive und pausierte Mitglieder der letzten 7 oder 30 Tage, Eintritte nach Tag/Stunde, Stoßzeiten, Kursauslastung und Barverkäufe. Nur Zahlen, keine Namen, Gesundheits-, Gewichts- oder Messdaten. Preise nur für Verwaltung.
+351 Mitgliedsdaten gehören dem Mitglied
+352 Das Studio sieht nur, was es für seine Arbeit benötigt.
+353 Was das Studio sieht
+354 Name, Telefon, Mitgliedschaft, Eintritte und ob der zugewiesene Plan erledigt wurde.
+355 Mit Zustimmung des Mitglieds
+356 Trainingstage, Gewicht/Messwerte und Schritte einzeln freigebbar. Standardmäßig aus, jederzeit widerrufbar; Änderungen werden versioniert gespeichert. Nur Verwaltung und Trainer sehen Freigaben, niemals Empfang.
+357 Was das Studio nie sieht
+358 Ernährung, Fotos und gesperrte Bereiche. Kein Freitext-Notizfeld im Mitgliederdatensatz.
+359 Freiwillige KI-Bewegungskontrolle auf dem eigenen Telefon. Kamerabilder bleiben dort; das Studio sieht nur „Erledigt“.
+360 Mitgliedschaftsverwaltung in der App
+361 Mitglieder ohne App im Journal führen. Erfasste Zahlung mit Paket verknüpfen, um das Ende zu verlängern; Zuweisung allein ist keine Zahlung. Mitglieder, Eintritte und Zahlungen ohne Gesundheitsdaten als CSV exportieren. Empfang erledigt Einlass und Bestellungen; Preise, Salden, Kasse, Berichte und Export bleiben der Verwaltung vorbehalten.
+362 Studiotarif
+363 Je weitere 200 Mitglieder +₺299/Monat
+364 Aktives Mitglied: gültige Mitgliedschaft oder hinzugefügte, noch nicht beigetretene Nummer. Rechnung an die Organisation.
+367 Anbieter der E-PtAi-App ist Granola Kozmetik Medikal ve Tekstil Sanayi Ticaret Pazarlama Limited Şirketi. Du kannst Konto und Daten jederzeit löschen.
+368 1. In der App löschen (am schnellsten)
+369 E-PtAi öffnen und anmelden.
+370 Profil → „Konto löschen“.
+371 Mit „Ja, endgültig löschen“ bestätigen. Die Löschung beginnt sofort und ist unwiderruflich.
+372 Vor dem Löschen:
+373 Aktives App-Store- oder Google-Play-Abo zuerst in den Abonnementeinstellungen des Store-Kontos kündigen. Kontolöschung kündigt es nicht (siehe Abschnitt 5).
+374 Bei einem Studio- oder PT-Geschäftskonto warnt die App nochmals; der Betrieb wird mit dem Konto geschlossen. Für eine Weiterführung vor der Löschung an destek@e-ptai.com schreiben, um an eine andere Verwaltung zu übertragen.
+375 2. Wenn du die App nicht öffnen kannst
+376 Sende von der Konto-E-Mail eine Nachricht mit Betreff „Kontolöschung“ an
+377 . Wir erledigen die Anfrage spätestens innerhalb von 30 Tagen und informieren per E-Mail. Wir fragen nie nach deinem Passwort.
+378 3. Was gelöscht wird
+379 Kontodaten: Name, E-Mail, Kontotyp
+380 Profil-, Körperdaten und Messwerte
+381 Fortschrittsfotos: nur auf dem Gerät gespeichert; beim Entfernen der App gelöscht.
+382 Trainings-, Essens-, Wasser-, Schritt- und Wiegeaufzeichnungen
+383 Anzeigename in der Rangliste. In abgeschlossenen Vorwochen wird er durch „Gelöschtes Mitglied“ ersetzt; Provinz, Rang und Schritte bleiben ohne Namen und sind dir nicht mehr zuordenbar.
+384 Zugriff verknüpfter Trainer und Studios endet sofort.
+385 Weitere personenbezogene Serverdaten, außer den Ausnahmen in Abschnitt 4
+386 4. Aufbewahrung und Dauer
+387 Personenbezogene Daten werden spätestens 30 Tage nach der Anfrage gelöscht oder anonymisiert.
+388 Datenempfänger werden über die Löschung informiert. Auch der Datensatz beim Abo-Prüfdienst RevenueCat wird gelöscht.
+389 Sicherheits- und Missbrauchsprotokolle (Kontonummer, Art und Zeit der Aktion, ohne Name, E-Mail oder Gesundheitsdaten) werden 3 Monate aufbewahrt, dann gelöscht.
+390 Das Ligageschenk ist digital (ein Monat KI-Coach); keine Adresse oder Telefonnummer nötig. Steuer- und Buchhaltungsbelege werden zugriffsbeschränkt für die gesetzliche Frist aufbewahrt (10 Jahre, türkisches Handelsgesetzbuch Art. 82), danach gelöscht.
+391 Sicherungskopien werden spätestens nach 90 Tagen im Sicherungszyklus gelöscht und bis dahin nicht verwendet.
+392 Bei rechtlichen Hindernissen, etwa gesetzlich aufzubewahrenden Buchungsbelegen, informieren wir spätestens binnen 30 Tagen schriftlich oder elektronisch über den Grund.
+393 Wir speichern keine Kartendaten; Kaufbelege bleiben gemäß deren Regeln bei Apple und Google.
+394 Gerätedaten wie Profilfoto und Vorschaudatensätze werden beim Entfernen der App gelöscht.
+395 5. Abonnements
+396 Die Kontolöschung
+397 kündigt nicht automatisch
+398 ein App-Store- oder Google-Play-Abo. Kündige separat in den Store-Abonnementeinstellungen, um weitere Gebühren zu vermeiden. Das bleibt auch nach Kontolöschung möglich, da das Abo an das Store-Konto gebunden ist.
+399 6. Kontakt
+400 Konto löschen
+401 E-PtAi: KI-Einzelunterricht, Training und Ernährung
+402 E-PtAi-Startseite: KI-Coach, Zielgewicht, Tagesübersicht und Menü
+403 E-PtAi-Training: heutige Übungen und Startknopf
+404 E-PtAi-Mitmachkurs: Vollbildvideo und Countdown
+405 E-PtAi-Kraftwert: Granit-Rang und Schilde aller zehn Ränge
+406 E-PtAi-Planübersicht: Zielgrafik, Programm und tägliche Kalorien
+407 E-PtAi-Mitmachkurs: Dauer und Tempo auswählen
+408 E-PtAi-Wochenrückblick: Kalorienziel der nächsten Woche
+409 E-PtAi-Abzeichen und Wochenserie
+410 E-PtAi-Kraftwert und Ränge
+411 E-PtAi-Fortschritt, Erfolge: Erholungswert und Abzeichen
+412 KI-gestützte Ernährung und Intervallfasten, begleitet von einer Ernährungsfachkraft.
+413 E-PtAi-Wochenmenü: Mahlzeiten und Tagessumme
+414 E-PtAi-Rezepte: Getränkerezepte
+415 E-PtAi-Storykarte mit Trainingsbeispiel
+416 E-PtAi-Freunde: Einladungscode und Wochenduell mit Beispielnamen
+417 KI-Kursstudio
+418 KI-Coach
+419 Lara Volkova, KI-generierte Figur
+420 Lukas Demirova, KI-generierte Figur
+421 Lara und Lukas sind KI-Figuren von E-PtAi, keine echten Personen oder Trainer.
+422 E-PtAi-Planer: Schülerplan mit Beispieldaten
+423 E-PtAi vereint Training, Ernährung und Wasserprotokoll; Lara und Lukas begleiten jede Übung mit Sprache.
+424 E-PtAi ist eine Marke von
+425 E-PtAi ist kein Medizinprodukt und gibt keinen medizinischen Rat. Für Erwachsene ab 18 Jahren. Bildschirme aus einer Entwicklungsversion; Namen und Werte sind Beispiele.
+426 E-PtAi-Seite für Fitnesstrainer
+427 Zusammenfassung der KI-Stunde
+428 E-PtAi ist eine Marke der Granola Kozmetik Medikal ve Tekstil Sanayi Ticaret Pazarlama Limited Şirketi.
+429 E-PtAi ist kein Medizinprodukt und gibt keinen medizinischen Rat. Bildschirme und Beispiele stammen aus der Entwicklungsversion.
+430 E-PtAi-Seite für Fitnessstudios
+431 KI-Ausführungskontrolle
+432 E-PtAi: Konto- und Datenlöschung

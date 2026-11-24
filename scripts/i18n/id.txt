@@ -1,0 +1,426 @@
+0 Pelajaran privat dengan pelatih AI di E-PtAi: kamera aktif, gerakan diikuti dan kesalahan dikoreksi. 1000+ video gerakan, kelas terpandu, rencana pribadi, nutrisi dan pelatih AI dalam satu aplikasi. Nutrisi berbantuan AI dan puasa intermiten didampingi ahli gizi.
+1 Ponsel menampilkan E-PtAi
+2 Lewati ke konten
+3 Pelajaran privat dengan pelatih AI Anda.
+4 Kamera aktif. Mengikuti gerakan, mengoreksi kesalahan dan memotivasi Anda.
+5 Ketuk untuk prapendaftaran
+6 Latihan dan nutrisi dalam satu aplikasi.
+7 Latihan, nutrisi, kemajuan dan pelatih AI. Sederhana, andal, milik Anda.
+8 Nama dan berat pada layar (Ahmet,
+10 ) adalah data contoh.
+11 karusel
+12 Layar aplikasi
+13 Pelajaran privat AI
+14 Putar
+15 Jeda
+16 Aktifkan suara
+17 Matikan suara
+18 Layar sebelumnya
+19 Layar berikutnya
+20 Jeda pemutaran otomatis
+21 Mulai pemutaran otomatis
+22 Beranda
+23 Latihan
+24 Kelas terpandu
+25 Skor kekuatan
+26 Rencana Anda siap
+27 1000+ video gerakan
+28 Cari berdasarkan nama, otot atau alat; jelajahi gerakan dengan alat, berat tubuh dan peregangan dengan filter benturan rendah.
+29 Pilih jenis
+30 Cuplikan gerakan dari aplikasi
+31 {n} gerakan · {w} dtk latihan · {r} dtk istirahat
+32 20, 30 atau 45 menit
+33 Kelas terpandu: pilih durasi dan ikuti gerakan di layar.
+34 Durasi
+35 Tempo
+36 Ringan
+37 Sedang
+38 Intens
+39 30 gerakan · 40 dtk latihan · 20 dtk istirahat
+40 Musik Anda: Apple Music, Spotify atau YouTube Music.
+41 Volume merendah saat pelatih berbicara.
+42 Rencana Anda dalam 12 langkah
+43 Target berat
+46 Target kalori dan rencana menyesuaikan setiap minggu.
+47 Video gerakan dari aplikasi
+48 Grafik adalah perkiraan, bukan jaminan hasil.
+49 Buat program sendiri
+50 Buat
+51 Analisis
+52 Pilih hari, waktu dan otot fokus. Atur set dan repetisi tiap gerakan.
+53 Set per otot selama 7 hari terakhir, kelelahan dan saran singkat.
+54 Saran informatif, bukan medis. Data contoh.
+55 Buat program sendiri: penyusunan
+56 Buat program sendiri: analisis
+57 Apakah otot Anda siap?
+58 Peta otot
+59 Pengukuran
+60 Berdasarkan latihan terbaru, tiap otot ditandai Istirahat, Pemulihan atau Siap.
+61 Catat berat, lemak, otot, pinggang, lengan, bahu dan kaki. Tambahkan foto kemajuan bila ingin.
+62 Perkiraan, bukan penilaian medis. Data contoh.
+63 Otot siap?: peta otot
+64 Istirahat
+65 Pemulihan
+66 Siap
+67 Otot siap?: pengukuran
+68 Dari pemula ke olimpian
+69 Tiap latihan membawa Anda maju.
+70 Pemula
+71 Pejuang
+72 Tinju besi
+73 Cengkeraman baja
+74 Banteng
+75 Legenda
+76 Olimpian
+77 Skor perkiraan, bukan penilaian medis.
+78 Menu dan resep
+79 Penyusun makanan
+80 Makanan, resep, minuman
+81 Tak perlu bingung mau makan apa. Rencana dan resep sudah siap.
+82 Nilai rata-rata perkiraan.
+83 Pilih makanan, atur gram, tambahkan produk kemasan lewat kode batang. Kalori dan makro langsung diperbarui.
+84 Apa isi kulkas saya? Khusus anggota Pelatih AI.
+85 Data contoh.
+86 Latihan sesuai hari Anda
+87 Mulai sebagai tamu; catatan tersimpan di ponsel.
+88 Saat lelah, ringankan latihan hari ini saja dan batalkan perubahan bila ingin.
+89 Ikuti rencana jalan-lari dan tambahkan peregangan setelah latihan.
+90 Pilih pengingat lembut, lucu atau tegas di Profil.
+91 Bagikan, tantang, lanjutkan
+92 Bagikan rangkuman mingguan, rekor dan peta otot. Ikuti tantangan dengan tugas, istirahat, rentetan dan lencana; undang teman.
+93 Kamera aktif, pelajaran langsung bersama Lara atau Lukas. Mengikuti gerakan, mengoreksi dan memotivasi.
+94 Pelajaran privat tidak termasuk keanggotaan Pelatih AI. Lara dan Lukas adalah karakter AI E-PtAi, bukan orang atau pelatih sungguhan.
+95 Pelajaran dalam enam kategori dari pustaka gerakan.
+96 Kekuatan
+97 Peregangan
+98 Ditampilkan dalam bahasa Turki: takarir video berbahasa Turki.
+99 Pelacakan aktivitas
+100 Menit, langkah, kalori dan air sekilas.
+101 Lacak aktivitas dan pengingat bergerak dalam aplikasi.
+102 Pengingat bergerak
+103 Nilai contoh.
+104 Menit
+105 Langkah
+106 Kalori
+108 Air
+109 Pertanyaan
+110 Perangkat apa?
+111 Apakah gratis?
+112 Berapa biaya Pelatih AI?
+113 Apakah memberi saran medis?
+114 Apakah mendukung jam pintar?
+115 Apakah situs mengumpulkan data?
+116 Bahasa apa?
+117 Ada fitur untuk pelatih dan pusat kebugaran?
+118 Untuk iPhone dan Android.
+119 Mulai gratis. Video gerakan gratis. Tanpa iklan selama 30 hari pertama; setelahnya anggota gratis dapat melihat iklan setelah blok area otot selesai dan kartu di Kemajuan. Video berhadiah opsional membuka AI untuk hari itu. Anggota Pelatih AI tanpa iklan; pelajaran privat AI dijual terpisah.
+120 Bulan pertama ₺99.99, lalu ₺129.99/bulan. Satu langganan, tanpa uji coba. Batalkan di akun toko. Pelajaran terpisah: satu ₺49.90, 10 ₺340.99.
+121 Tidak. E-PtAi bukan perangkat medis dan tidak mendiagnosis atau mengobati. Konsultasikan dokter bila ada masalah kesehatan.
+122 Tidak. Situs tanpa kuki iklan atau analitik dan tidak mengumpulkan data kesehatan. Untuk aplikasi lihat Kebijakan Privasi.
+123 Turki, Inggris, Spanyol, Rusia, Arab, Jerman, Prancis, Portugis, Italia, Polandia, Mandarin, Jepang dan Indonesia. Bila rekaman bahasa Anda tidak tersedia, suara dapat berbahasa Inggris.
+124 Ya, dalam aplikasi dengan paket terpisah. Tagihan untuk organisasi.
+125 /bulan
+126 Bulan pertama ₺99.99, lalu ₺129.99/bulan. Harga awal hanya untuk pelanggan baru.
+127 Satu langganan, tanpa uji coba. Mulai gratis, bergerak, pantau kemajuan!
+128 Jawaban umum tentang latihan dan nutrisi
+129 Rencana disusun ulang tiap minggu
+130 Tanpa iklan untuk anggota Pelatih AI
+131 Pelajaran privat AI
+132 Pelajaran tunggal
+133 Paket 10 pelajaran
+134 Pelajaran di luar Pelatih AI, dijual terpisah. Kredit sekali beli, bukan langganan.
+135 Pembayaran hanya lewat toko aplikasi. Harga bergantung negara, ditampilkan sebelum pembelian. Informasi umum, bukan saran medis.
+136 Murid dan program dalam saku
+137 Murid dan program di satu tempat
+138 Isi waktu luang, setujui permintaan
+139 Evaluasi mingguan dan kebiasaan dengan izin murid
+140 Mengobrol dengan murid dalam aplikasi
+141 ₺299/bulan
+142 Bulan pertama gratis
+143 50 murid aktif
+144 Semua fitur untuk pelatih
+145 Pusat kebugaran: masuk, program, bar
+146 Masuk dengan QR yang diperbarui tiap 30 detik
+147 Bagikan program ke semua atau anggota tertentu
+148 Pesanan Vitamin Bar dibebankan ke akun anggota
+149 Papan hari ini dan daftar “Siapa dihubungi?”
+150 Peran pengelola, resepsionis dan pelatih
+151 ₺999/bulan
+152 200 anggota aktif
+153 Semua fitur untuk pusat kebugaran
+154 Cuplikan pustaka E-PtAi dipakai dalam program yang dibagikan pusat kebugaran
+155 Aktifkan kamera untuk pelajaran AI: melihat Anda, menghitung repetisi dan mengoreksi gerakan. Video tidak meninggalkan ponsel.
+156 Jadilah yang pertama tahu
+157 Pelajaran AI lewat kamera: menghitung repetisi dan mengoreksi gerakan
+158 1000+ video gerakan dengan panduan suara
+159 Rencana mingguan sesuai Anda, di rumah atau pusat kebugaran
+160 Catatan makanan, pengingat air dan puasa intermiten
+161 Hampir semua dalam aplikasi gratis
+162 Prapendaftaran: tanpa akun atau pembayaran. Saat peluncuran kami mengirim satu e-mail.
+163 Alamat e-mail Anda
+164 Saya menyetujui penggunaan e-mail hanya untuk pengumuman peluncuran.
+165 Kebijakan Privasi
+166 Beri tahu saya
+167 Untuk penghapusan, tulis ke:
+169 Informasi hukum
+170 Pelatih kebugaran
+171 Pusat kebugaran
+172 Ketentuan Penggunaan
+173 Hapus akun
+174 Pelatih: murid, program dan kelas bersama | E-PtAi
+175 Undang murid, buat dan bagikan program video, kelola kelas dan pesan di E-PtAi. ₺299/bulan, bulan pertama gratis.
+176 Halaman
+177 Untuk pelatih
+178 Murid, program dan kelas di satu tempat.
+179 Undang murid, buat program video, kelola jadwal dan pesan dalam E-PtAi yang juga dipakai murid.
+180 Mengelola pusat kebugaran? Lihat halamannya.
+181 Cuplikan latihan singkat dalam aplikasi
+182 Cuplikan latihan dalam aplikasi
+183 Daftar, atur, undang
+184 Pilih peran Pelatih saat mendaftar. Ruang siap dalam tiga langkah.
+185 Ganti peran di Profil tanpa menghapus data.
+186 Data pelatih
+187 Nama tampilan, spesialisasi, kota dan telepon.
+188 Paket
+189 ₺299/bulan, bulan pertama gratis. Tanpa pembayaran atau kartu saat pengaturan.
+190 Undang
+191 Kode undangan dan QR untuk murid siap.
+192 Tambahkan murid
+193 Nomor tak dikenal menunggu persetujuan.
+194 Kode atau QR
+195 Profil Murid &gt; Gabung Pusat Kebugaran: kode atau pindai QR, lalu telepon.
+196 Tambah lewat nomor
+197 Nomor satu per satu atau tempel daftar hingga 500 baris. Kelompokkan murid bila ingin.
+198 Setujui, hapus
+199 Setujui nomor tak dikenal. Menghapus murid langsung menutup akses.
+200 Sisa tempat terlihat
+201 Selalu lihat murid aktif dan sisa tempat.
+202 Buat dan berikan program
+203 Pustaka dengan video lebih dari 370 gerakan.
+204 Dari awal atau templat
+205 Pilih gerakan per hari, set, repetisi atau tiga program siap: pemula, tubuh atas/bawah, yoga dan pilates di rumah.
+206 Pilih penerima
+207 Terbitkan ke semua, murid tertentu atau kelompok hanya setelah lengkap; tak ada program setengah jadi terlihat.
+208 Murid berlatih dalam aplikasi
+209 Menonton latihan hari ini dan menandai “Selesai”. Video selama masih menjadi murid.
+210 Rencana nutrisi
+211 Buat dan bagikan menu harian dari penyusun makanan. Informasi umum, bukan diet pribadi atau saran medis.
+212 Kelas dan janji
+213 Terbitkan kelas kelompok dan waktu privat.
+214 Kelas kelompok
+215 Nama, hari, jam, durasi, kapasitas. Reservasi sekali ketuk; antrean naik saat tempat tersedia. Kehadiran dibuka satu jam sebelumnya.
+216 Janji privat
+217 Waktu luang per hari. Terima, tolak atau usulkan waktu lain. Batalkan kelas terkonfirmasi atau tunda dengan usulan baru.
+218 Tanpa biaya
+219 Janji tanpa tarif pelajaran, pembayaran atau denda pembatalan. Waktu Turki (UTC+3).
+220 Pesan dan jeda murid
+221 Berbicara dengan murid dalam aplikasi.
+222 Pesan kelompok
+223 Ke semua, kelompok atau individu. Teks siap untuk ketidakhadiran, perpanjangan dan kelas baru; jumlah pembukaan terlihat.
+224 Obrolan privat
+225 Hanya teks, tanpa foto, video atau berkas. Ada blokir dan laporan.
+226 Sedang jeda
+227 Daftar murid lama tak menandai program; siapkan pesan sekali ketuk. Hanya tanda program, tanpa data kesehatan.
+228 Murid dalam angka
+229 Aktif dan dibekukan selama 7 atau 30 hari serta keterisian kelas.
+230 Pemantauan: evaluasi, survei, kebiasaan, tugas
+231 Tab “Pemantauan” dalam aplikasi. Tanpa harga, pembayaran atau komisi.
+232 Evaluasi mingguan
+233 Empat pertanyaan mingguan skala 1–5: energi, tidur, stres, kepatuhan; catatan opsional. Jumlah dan rata-rata terlihat hanya dengan izin.
+234 Survei awal
+235 Hingga 12 pertanyaan sendiri. Perubahan membuat versi, dijawab sekali tiap versi. Bukan diagnosis atau saran medis; hanya baca jawaban berizin.
+236 Kebiasaan
+237 Hingga 5 kebiasaan (misal 2 liter air, 8000 langkah). Tanda harian; persentase 7 hari dengan izin.
+238 Templat sendiri
+239 Simpan draf sebagai templat untuk draf baru. Tersedia pula tiga templat siap.
+240 Tugas harian
+241 Beri tugas misalnya “10 menit peregangan” untuk hari tertentu ke semua, individu atau kelompok. Lihat penyelesaian; tugas bukan data kesehatan.
+242 Murid boleh membagikan tiap ringkasan AI: hari, durasi, tingkat, nama gerakan. Kamera di ponsel. Izin dapat dicabut.
+243 Kartu pelatih
+244 Nama tampilan, pengantar tanpa angka, hingga 4 spesialisasi dan foto. Tanpa ulasan, peringkat atau angka hasil. Foto pilihan tetap di ponsel ini.
+245 Yang terlihat dan tidak
+246 Data milik murid.
+247 Anda melihat
+248 Nama, telepon, keanggotaan, tanda program dan tugas selesai.
+249 Dengan izin murid
+250 Evaluasi, survei dan kebiasaan dibuka terpisah, awalnya mati, dapat dicabut; perubahan disimpan berversi. Hanya pelatihnya melihat. Berat terlihat bila sakelar di Pengukuran Saya aktif.
+251 Anda tidak melihat
+252 Bagian tertutup, nutrisi, foto, isi latihan atau kamera. Resepsionis, iklan dan penyedia AI tak mengaksesnya. Pemeriksaan AI di ponsel murid; hanya “Selesai” dan ringkasan sukarela dikirim.
+253 Alat murid dalam aplikasi
+254 Rangkuman mingguan, tempel Excel, ekspor CSV dan pesan WhatsApp. Bagikan tautan, kode atau QR: nomor yang ditambahkan langsung terhubung, asing menunggu. Murid mengendalikan data yang dibagikan.
+255 Harga
+256 Paket Pelatih
+257 Tiap tambahan 50 murid +₺299/bulan
+258 Murid aktif: keanggotaan berlaku atau nomor tambahan belum bergabung. Tagihan organisasi.
+259 Unduh aplikasi
+260 Lencana menunjukkan platform; gunakan prapendaftaran untuk pengumuman peluncuran.
+261 Penghapusan akun
+262 Pusat kebugaran: anggota, masuk, program dan Vitamin Bar | E-PtAi
+263 QR masuk, program video, kelas, pengumuman dan akun Vitamin Bar dalam E-PtAi. ₺999/bulan, bulan pertama gratis.
+264 Untuk pusat kebugaran
+265 Pusat kebugaran, anggota dan bar dalam aplikasi.
+266 Masuk, program, kelas, pengumuman dan akun bar di E-PtAi milik anggota. Tanpa aplikasi terpisah.
+267 Bekerja privat? Lihat Pelatih.
+268 Atur pusat kebugaran
+269 Pilih Pusat Kebugaran saat daftar. Tiga langkah.
+270 Data pusat kebugaran
+271 Nama, kota dan telepon opsional.
+272 ₺999/bulan, bulan pertama gratis. Tanpa pembayaran atau kartu.
+273 Kode undangan
+274 Kode dan QR siap. Perbarui kapan saja; kode lama langsung mati.
+275 Tambah dan pantau anggota
+276 Setujui permintaan; panel merangkum hari.
+277 Gabung dengan kode
+278 Kode atau QR dan telepon; Anda setujui. Maksimal 10 percobaan salah per jam.
+279 Tambah lewat telepon
+280 Nomor atau daftar hingga 500 baris. Durasi 30 hari, 90 hari atau 1 tahun. Buat kelompok.
+281 Perpanjang, bekukan
+282 Tambah +30 hari. Bekukan 7–60 hari (maks. 90 setahun); masuk dan kelas tertutup.
+283 Panel harian
+284 Empat angka: masuk, keanggotaan berakhir hari ini, pesanan, persetujuan; ketuk untuk daftar. “Siapa dihubungi?” merangkum absen lama dan kedaluwarsa 7 hari. Hanya baca; Anda putuskan kontak.
+285 Paket, calon anggota dan catatan
+286 Alat harian. Pembayaran di pusat kebugaran, bukan aplikasi.
+287 Paket dan perpanjangan
+288 Nama, hari, harga paket. Penetapan memperpanjang tanggal. Catat tunai, kartu atau transfer; aplikasi tak menerima pembayaran atau kartu. Jatuh tempo 7 hari dalam daftar perpanjangan; bisa diberi notifikasi.
+289 Teks keikutsertaan
+290 Tempel teks pusat kebugaran, perubahan berversi. Anggota menyetujui tiap versi sekali dengan tanggal, jumlah terlihat. Disusun pusat kebugaran dan pengacara; bukan tanda tangan elektronik hukum atau pertanyaan kesehatan dari aplikasi.
+291 Calon anggota
+292 Nama, telepon dan hari uji opsional. Ubah jadi anggota sekali ketuk. Hitungan konversi dan rujukan, tanpa hadiah.
+293 Paket privat
+294 Beri misalnya “10 pelajaran”; tiap pelajaran mengurangi satu, sisa terlihat bagi kedua pihak. Hitungan 30 hari per pelatih, tanpa komisi.
+295 Ekspor tabel
+296 CSV anggota, masuk, pembayaran: nama, telepon, keanggotaan, masuk dan pembayaran saja. Tanpa kesehatan atau data berizin. Hanya pengelola. Bukan pengganti faktur.
+297 Tulis lewat WhatsApp
+298 Tombol tiap anggota membuka pesan singkat di ponsel Anda. Tanpa kirim massal; pesan aplikasi terpisah.
+299 QR di pintu masuk
+300 Ponsel menjadi kartu anggota digital.
+301 QR anggota
+302 QR aplikasi baru tiap 30 detik, tanpa data pribadi. Resepsionis memindai dan mencatat masuk.
+303 Kios pintu
+304 Tablet atau ponsel menampilkan kode pintu (tiap 30 detik) atau membaca QR anggota lewat kamera.
+305 Pencarian manual
+306 Tanpa kamera, cari nama atau 3 digit akhir telepon dan catat masuk.
+307 Kode cadangan
+308 Kode cetak opsional. Bukan bukti masuk sendiri; periksa di meja.
+309 Program dan kelas
+310 Video pustaka: lebih dari 370 gerakan.
+311 Bagikan program
+312 Pilih gerakan, set, repetisi atau tiga program siap. Terbitkan ke semua, tertentu atau kelompok hanya setelah lengkap, tak tampilkan setengah jadi.
+313 Anggota berlatih dalam aplikasi
+314 Video hari ini dan “Selesai”. Lihat penyelesaian hari ini. Video selama keanggotaan.
+315 Jadwal kelas
+316 Hari, jam, durasi dan kapasitas. Reservasi atau antre bila penuh. Kehadiran satu jam sebelumnya.
+317 Menu harian dari penyusun makanan. Informasi umum, bukan diet pribadi atau saran medis.
+318 Pengumuman dan pesan
+319 Jangkau anggota dalam aplikasi.
+320 Pengumuman
+321 Judul dan teks hingga 500 karakter untuk semua atau kelompok. Templat hari libur, pembatalan dan perpanjangan. Hanya di aplikasi.
+322 Pesan
+323 Pengingat atau kampanye ke semua, kelompok atau individu; jumlah pembukaan. Hanya pengirim dan penerima membaca, tanpa penggunaan iklan.
+324 Anggota lama absen
+325 Daftar berdasarkan hari absen, pesan “Kami merindukan Anda” sekali ketuk. Hanya masuk dan tanda program.
+326 Vitamin Bar
+327 Penjualan masuk akun anggota. Pembayaran di pusat kebugaran; tanpa kartu atau pembayaran aplikasi.
+328 Penjualan dan akun
+329 Pindai QR, tambahkan produk ke akun. Catat tunai, kartu atau transfer. Anggota melihat saldo dan transaksi; pengembalian serta koreksi tercatat.
+330 Produk dan harga
+331 Masukkan produk dan harga; tarik dari penjualan kapan saja.
+332 Pesanan, diskon dan makanan hangat
+333 Pesan dalam aplikasi
+334 Anggota memesan; ubah baru → disiapkan → siap dengan notifikasi. Saat ambil tunjukkan QR, baru akun dibebani.
+335 Diskon langsung
+336 Persen atau harga baru hingga jam akhir. Anggota melihat dan diberi tahu. Maks. 2 pengumuman diskon sehari per pusat; notifikasi dapat dimatikan.
+337 Makanan hangat
+338 Tandai produk hangat. Pilih 1 atau 1.5 porsi; masukkan harga 1.5.
+339 Pertanyaan akhir latihan
+340 10 menit sebelum selesai, bila masuk QR hari ini dan pusat buka: “Siapkan makanan hangat?” Latihan di ponsel; hanya pesanan yang disetujui dikirim. Sekali sehari, dapat dimatikan.
+341 Peran dan laporan
+342 Beri peran lewat e-mail staf. Tiap orang melihat pekerjaannya.
+343 Pengelola
+344 Semua: panel, anggota, program, pengumuman, pesan, akun bar, staf dan laporan.
+345 Resepsionis
+346 QR, masuk, persetujuan, perpanjangan, kios dan pesanan. Tanpa harga, saldo, kas, laporan atau ekspor.
+347 Pelatih
+348 Baca masuk, terbitkan kelas dan program. Tanpa penjualan, pembayaran atau laporan.
+349 Pusat kebugaran dalam angka
+350 Aktif/beku dalam 7 atau 30 hari, masuk per hari/jam, jam ramai, keterisian kelas dan penjualan bar. Hanya angka, bukan nama, kesehatan, berat atau ukuran. Harga hanya pengelola.
+351 Data milik anggota
+352 Pusat hanya melihat yang diperlukan.
+353 Yang dilihat pusat
+354 Nama, telepon, keanggotaan, masuk dan program selesai.
+355 Dengan izin anggota
+356 Hari latihan, berat/ukuran dan langkah dibuka terpisah, awalnya mati, dapat dicabut; perubahan disimpan berversi. Hanya pengelola dan pelatih, bukan resepsionis.
+357 Pusat tidak pernah melihat
+358 Nutrisi, foto dan bagian tertutup. Tidak ada catatan teks bebas dalam data anggota.
+359 Pemeriksaan AI opsional di ponsel. Gambar di perangkat; pusat melihat “Selesai” saja.
+360 Catatan keanggotaan dalam aplikasi
+361 Catat anggota tanpa aplikasi. Kaitkan pembayaran ke paket untuk perpanjangan; penetapan bukan pembayaran. CSV anggota, masuk dan pembayaran tanpa kesehatan. Resepsionis urus masuk/pesanan; pengelola harga, saldo, kas, laporan, ekspor.
+362 Paket Pusat Kebugaran
+363 Tiap tambahan 200 anggota +₺299/bulan
+364 Anggota aktif: keanggotaan berlaku atau nomor tambahan belum bergabung. Tagihan organisasi.
+367 Penyedia E-PtAi: Granola Kozmetik Medikal ve Tekstil Sanayi Ticaret Pazarlama Limited Şirketi. Hapus akun dan data kapan saja.
+368 1. Hapus dalam aplikasi (tercepat)
+369 Buka E-PtAi dan masuk.
+370 Profil → “Hapus Akun”.
+371 Konfirmasi “Ya, hapus permanen”. Penghapusan langsung dan tak dapat dibatalkan.
+372 Sebelum menghapus:
+373 Batalkan langganan aktif App Store atau Google Play di pengaturan toko terlebih dahulu. Menghapus akun tidak membatalkannya (bagian 5).
+374 Untuk akun bisnis pusat kebugaran atau PT, aplikasi memperingatkan lagi dan bisnis ditutup bersama akun. Agar lanjut, tulis ke destek@e-ptai.com sebelum menghapus untuk alih kelola.
+375 2. Jika aplikasi tak dapat dibuka
+376 Kirim dari e-mail akun dengan subjek “Penghapusan akun” ke
+377 . Kami selesaikan maksimal 30 hari dan memberi hasil lewat e-mail. Tidak pernah meminta kata sandi.
+378 3. Yang dihapus
+379 Akun: nama, e-mail, jenis
+380 Profil, data tubuh dan pengukuran
+381 Foto kemajuan hanya pada perangkat; dihapus saat aplikasi dihapus.
+382 Catatan latihan, makanan, air, langkah dan penimbangan
+383 Nama papan peringkat. Minggu final diganti “Anggota dihapus”; provinsi, posisi dan langkah tetap tanpa nama dan tak dapat dikaitkan dengan Anda.
+384 Akses pelatih dan pusat terkait langsung berakhir.
+385 Data pribadi lain di server, kecuali bagian 4
+386 4. Yang disimpan dan durasinya
+387 Data dihapus atau dianonimkan maksimal 30 hari setelah permintaan.
+388 Penerima data diberi tahu; catatan RevenueCat untuk verifikasi langganan ikut dihapus.
+389 Log keamanan dan pencegahan penyalahgunaan (nomor akun, jenis dan waktu tindakan; tanpa nama, e-mail atau kesehatan) disimpan 3 bulan lalu dihapus.
+390 Hadiah liga digital (sebulan Pelatih AI), tanpa alamat atau telepon. Dokumen pajak/akuntansi berakses terbatas selama masa hukum (10 tahun, KUHD Turki pasal 82), lalu dihapus.
+391 Cadangan dihapus melalui siklus maksimal 90 hari, tidak dipakai selama itu.
+392 Bila ada hambatan hukum seperti catatan akuntansi wajib, alasan disampaikan tertulis atau elektronik maksimal 30 hari.
+393 Kami tak menyimpan data kartu; catatan pembelian tetap di Apple dan Google sesuai aturan mereka.
+394 Data perangkat (foto profil, pratinjau) dihapus bersama aplikasi.
+395 5. Langganan
+396 Menghapus akun
+397 tidak otomatis membatalkan
+398 langganan App Store atau Google Play. Batalkan terpisah di pengaturan toko agar tak ditagih lagi. Bisa setelah akun dihapus karena langganan terkait akun toko.
+399 6. Kontak
+400 Hapus akun
+401 E-PtAi: pelajaran privat AI, latihan dan nutrisi
+402 Beranda E-PtAi: pelatih AI, target berat, catatan harian dan menu
+403 Latihan E-PtAi: gerakan hari ini dan mulai
+404 Kelas E-PtAi: video layar penuh dan hitung mundur
+405 Kekuatan E-PtAi: tingkat Granit dan perisai sepuluh tingkat
+406 Rencana siap E-PtAi: grafik, program dan kalori harian
+407 Kelas E-PtAi: durasi dan tempo
+408 Mingguan E-PtAi: target kalori berikutnya
+409 Lencana E-PtAi dan rentetan mingguan
+410 Skor kekuatan E-PtAi dan tingkat
+411 Kemajuan E-PtAi, Pencapaian: pemulihan dan lencana
+412 Nutrisi berbantuan AI dan puasa intermiten didampingi ahli gizi.
+413 Menu mingguan E-PtAi: makanan dan total harian
+414 Resep E-PtAi: minuman
+415 Kartu sosial E-PtAi dengan latihan contoh
+416 Teman E-PtAi: kode, duel mingguan dan nama contoh
+417 Studio Pelajaran AI
+418 Pelatih AI
+419 Lara Volkova, karakter buatan AI
+420 Lukas Demirova, karakter buatan AI
+421 Lara dan Lukas adalah karakter AI E-PtAi, bukan orang atau pelatih sungguhan.
+422 Penyusun E-PtAi: program murid, data contoh
+423 E-PtAi menyatukan latihan, makanan dan air; Lara dan Lukas memandu tiap gerakan dengan suara.
+424 E-PtAi adalah merek dari
+425 E-PtAi bukan perangkat medis dan tak memberi saran medis. Dewasa 18 tahun ke atas. Layar versi pengembangan; nama dan nilai contoh.
+426 Halaman pelatih E-PtAi
+427 Rangkuman pelajaran AI
+428 E-PtAi adalah merek Granola Kozmetik Medikal ve Tekstil Sanayi Ticaret Pazarlama Limited Şirketi.
+429 E-PtAi bukan perangkat medis dan tak memberi saran medis. Layar dan contoh dari versi pengembangan.
+430 Halaman pusat kebugaran E-PtAi
+431 Pemeriksaan gerakan AI
+432 Penghapusan akun dan data E-PtAi

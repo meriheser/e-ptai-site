@@ -1,0 +1,12 @@
+/* A native disclosure keeps every language available without crowding the header. */
+.language-menu{position:relative;font-family:inherit;font-size:.875rem;color:inherit;z-index:30;max-width:100%}
+.language-menu summary{display:flex;align-items:center;gap:8px;min-height:44px;padding:8px 12px;border:1px solid rgba(0,245,122,.3);border-radius:12px;cursor:pointer;list-style:none;background:#08130d;color:#eef9fa}
+.language-menu summary::-webkit-details-marker{display:none}
+.language-menu .langs{position:absolute;inset-inline-end:0;top:calc(100% + 6px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;width:min(340px,calc(100vw - 32px));padding:8px;margin:0;background:#08130d;border:1px solid rgba(0,245,122,.3);border-radius:14px;box-shadow:0 8px 30px #000a;max-height:70svh;overflow:auto}
+.language-menu:not([open]) .langs{display:none}
+.language-menu .langs a{display:flex;align-items:center;justify-content:flex-start;min-width:0;min-height:44px;padding:6px 10px;margin:0;border-radius:8px;color:#b4cdd1;text-decoration:none;overflow-wrap:anywhere;font-size:.875rem}
+.language-menu .langs a:hover,.language-menu .langs a[aria-current]{color:#7dffb8;background:rgba(0,245,122,.12)}
+.language-menu :focus-visible{outline:3px solid #7dffb8;outline-offset:2px}
+/* Long translations stay readable in the existing horizontal page flow. */
+.js .hero,.js .sec,.js .foot{overflow-y:auto;overscroll-behavior-y:contain}
+.pp h1,.pp h2,.pp h3,.pp p{overflow-wrap:anywhere}

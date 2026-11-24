@@ -1,0 +1,426 @@
+0 Lekcje indywidualne z trenerem AI w E-PtAi: włącz kamerę, śledzi ruch i poprawia błędy. 1000+ filmów z ćwiczeniami, zajęcia z instruktażem, plan osobisty, żywienie i trener AI w aplikacji. Żywienie wspomagane AI i post przerywany pod opieką dietetyka.
+1 Telefony z ekranami E-PtAi
+2 Przejdź do treści
+3 Lekcje indywidualne z trenerem AI.
+4 Włącz kamerę. Śledzi ruch, poprawia błędy i motywuje.
+5 Dotknij, by zapisać się wstępnie
+6 Trening i żywienie w aplikacji.
+7 Treningi, żywienie, postępy i trener AI. Prosto, skutecznie, po Twojemu.
+8 Nazwy i wagi na ekranach (Ahmet,
+10 ) to przykładowe dane.
+11 karuzela
+12 Ekrany aplikacji
+13 Indywidualna lekcja AI
+14 Odtwórz
+15 Wstrzymaj
+16 Włącz dźwięk
+17 Wyłącz dźwięk
+18 Poprzedni ekran
+19 Następny ekran
+20 Wstrzymaj autoodtwarzanie
+21 Uruchom autoodtwarzanie
+22 Strona główna
+23 Trening
+24 Zajęcia z instruktażem
+25 Wynik siłowy
+26 Twój plan jest gotowy
+27 1000+ filmów z ćwiczeniami
+28 Szukaj po nazwie, mięśniu lub sprzęcie; przeglądaj ćwiczenia ze sprzętem, z masą ciała i rozciąganie z filtrem niskiego obciążenia udarowego.
+29 Wybierz rodzaj
+30 Krótki film z ćwiczeniem z aplikacji
+31 {n} ćwiczeń · {w} s pracy · {r} s odpoczynku
+32 20, 30 lub 45 minut
+33 Zajęcia z instruktażem: wybierz czas i podążaj za ruchem na ekranie.
+34 Czas
+35 Tempo
+36 Lekkie
+37 Średnie
+38 Intensywne
+39 30 ćwiczeń · 40 s pracy · 20 s odpoczynku
+40 Twoja muzyka: Apple Music, Spotify lub YouTube Music.
+41 Cichnie, gdy mówi trener.
+42 Twój plan w 12 krokach
+43 Docelowa waga
+46 Cel kalorii i plan dostosowują się co tydzień.
+47 Filmy z ćwiczeniami z aplikacji
+48 Wykres to szacunek, nie gwarancja wyniku.
+49 Stwórz własny program
+50 Tworzenie
+51 Analiza
+52 Wybierz dzień, godzinę i mięśnie. Ustaw serie i powtórzenia każdego ćwiczenia.
+53 Serie na mięsień z ostatnich 7 dni, zmęczenie i krótka wskazówka.
+54 Informacje, nie porady medyczne. Przykładowe dane.
+55 Własny program: tworzenie
+56 Własny program: analiza
+57 Czy mięśnie są gotowe?
+58 Mapa mięśni
+59 Pomiary
+60 Na podstawie ostatnich treningów mięsień ma stan Odpoczynek, Regeneracja lub Gotowy.
+61 Zapisuj wagę, tłuszcz, mięśnie, talię, ramię, barki i nogę. Opcjonalnie dodaj zdjęcie postępów.
+62 Szacunki, nie ocena medyczna. Przykładowe dane.
+63 Czy mięśnie są gotowe?: mapa
+64 Odpoczynek
+65 Regeneracja
+66 Gotowy
+67 Czy mięśnie są gotowe?: pomiary
+68 Od ucznia do olimpijczyka
+69 Każdy trening to krok dalej.
+70 Uczeń
+71 Wytrwały
+72 Żelazna pięść
+73 Stalowy chwyt
+74 Byk
+75 Legenda
+76 Olimpijczyk
+77 Wyniki są szacunkowe, nie medyczne.
+78 Menu i przepisy
+79 Kreator posiłków
+80 Posiłki, przepisy, napoje
+81 Koniec zastanawiania się, co zjeść. Plan i przepis są gotowe.
+82 Przybliżone wartości średnie.
+83 Wybieraj żywność, ustawiaj gramy, dodawaj produkty kodem kreskowym. Kalorie i makroskładniki aktualizują się od razu.
+84 Co mam w lodówce? Tylko dla członków Trenera AI.
+85 Przykładowe dane.
+86 Trening dopasowany do dnia
+87 Zacznij jako gość; zapisy zostają w telefonie.
+88 Przy zmęczeniu ułatw tylko dzisiejszy trening i w razie potrzeby cofnij zmianę.
+89 Korzystaj z planu marszobiegu i dodaj rozciąganie po treningu.
+90 W Profilu wybierz łagodne, zabawne lub stanowcze przypomnienia.
+91 Udostępniaj, rywalizuj, kontynuuj
+92 Udostępniaj podsumowanie tygodnia, rekordy i mapę mięśni. Wyzwania zawierają zadania, dni odpoczynku, serie i odznaki; zaproś znajomego.
+93 Kamera włączona, lekcja na żywo z Larą lub Lukasem. Śledzenie ruchu, poprawki i motywacja.
+94 Lekcje indywidualne poza abonamentem Trenera AI. Lara i Lukas to postacie AI E-PtAi, nie prawdziwe osoby ani trenerzy.
+95 Lekcje z biblioteki ćwiczeń w sześciu kategoriach.
+96 Siła
+97 Rozciąganie
+98 Prezentacja po turecku: napisy filmu są tureckie.
+99 Śledzenie aktywności
+100 Minuty, kroki, kalorie i woda na pierwszy rzut oka.
+101 Śledź aktywność i przypomnienia o ruchu w aplikacji.
+102 Przypomnienia o ruchu
+103 Przykładowe wartości.
+104 Minuty
+105 Kroki
+106 Kalorie
+108 Woda
+109 Pytania
+110 Jakie urządzenia?
+111 Czy to bezpłatne?
+112 Ile kosztuje Trener AI?
+113 Czy udziela porad medycznych?
+114 Czy działa ze smartwatchem?
+115 Czy witryna zbiera dane?
+116 Jakie języki?
+117 Co dla trenerów i siłowni?
+118 Na iPhone i Androida.
+119 Zacznij bezpłatnie. Filmy są darmowe. Bez reklam przez pierwsze 30 dni; potem bezpłatni członkowie mogą zobaczyć reklamę po ukończeniu bloku danej partii mięśni i kartę w Postępach. Opcjonalny film z nagrodą otwiera AI na dzień. Abonenci Trenera AI bez reklam; indywidualne lekcje AI osobno.
+120 Pierwszy miesiąc ₺99.99, potem ₺129.99/miesiąc. Jeden abonament, bez okresu próbnego. Anuluj w sklepie. Lekcje osobno: jedna ₺49.90, 10 ₺340.99.
+121 Nie. E-PtAi nie jest wyrobem medycznym, nie diagnozuje ani nie leczy. Przy problemach zdrowotnych skonsultuj lekarza.
+122 Nie. Brak reklamowych lub analitycznych ciasteczek i danych zdrowotnych na stronie. Dane aplikacji opisuje Polityka prywatności.
+123 Turecki, angielski, hiszpański, rosyjski, arabski, niemiecki, francuski, portugalski, włoski, polski, chiński, japoński i indonezyjski. Bez nagrania w danym języku głos może być angielski.
+124 Tak, w aplikacji z osobnymi planami. Faktura dla organizacji.
+125 /miesiąc
+126 Pierwszy miesiąc ₺99.99, potem ₺129.99/miesiąc. Cena początkowa tylko dla nowych abonentów.
+127 Jeden abonament, bez próby. Zacznij bezpłatnie, ruszaj się, śledź postępy!
+128 Ogólne odpowiedzi o treningu i żywieniu
+129 Plan tworzony co tydzień
+130 Bez reklam dla Trenera AI
+131 Indywidualne lekcje AI
+132 Jedna lekcja
+133 Pakiet 10 lekcji
+134 Lekcje poza Trenerem AI, sprzedawane osobno. Jednorazowe kredyty, bez abonamentu.
+135 Płatność wyłącznie przez sklep z aplikacjami. Ceny zależą od kraju i są widoczne przed zakupem. Informacje ogólne, nie medyczne.
+136 Uczniowie i programy w kieszeni
+137 Uczniowie i programy razem
+138 Wpisz wolne terminy, zatwierdzaj prośby
+139 Cotygodniowy kontakt i nawyki za zgodą ucznia
+140 Rozmawiaj z uczniem w aplikacji
+141 ₺299/miesiąc
+142 Pierwszy miesiąc bezpłatnie
+143 50 aktywnych uczniów
+144 Wszystkie funkcje dla trenerów
+145 Siłownia w aplikacji: wejścia, programy, bar
+146 Wejście kodem QR odnawianym co 30 sekund
+147 Udostępniaj program wszystkim lub wybranym członkom
+148 Zamówienia Vitamin Bar obciążają konto członka
+149 Tablica dnia i lista „Do kogo zadzwonić?”
+150 Role kierownika, recepcji i trenera
+151 ₺999/miesiąc
+152 200 aktywnych członków
+153 Wszystkie funkcje dla siłowni
+154 Film z biblioteki E-PtAi w programach udostępnianych przez siłownię
+155 Włącz kamerę na lekcję AI: widzi Cię, liczy powtórzenia i koryguje ruch. Film nie opuszcza telefonu.
+156 Dowiedz się jako pierwszy
+157 Lekcje AI przez kamerę: liczenie powtórzeń i korekta ruchu
+158 1000+ filmów z ćwiczeniami i głosem
+159 Dopasowany plan tygodniowy w domu lub na siłowni
+160 Dziennik żywienia, przypomnienia o wodzie i post przerywany
+161 Prawie wszystko w aplikacji jest darmowe
+162 Wstępny zapis: bez konta i płatności. Przy premierze wyślemy jedną wiadomość e-mail.
+163 Twój e-mail
+164 Zgadzam się na użycie e-maila wyłącznie do ogłoszenia premiery.
+165 Polityka prywatności
+166 Powiadom mnie
+167 Aby usunąć zapis, napisz do:
+169 Informacje prawne
+170 Trenerzy
+171 Siłownie
+172 Warunki korzystania
+173 Usuń konto
+174 Trener: uczniowie, programy i zajęcia razem | E-PtAi
+175 Zapraszaj uczniów, twórz i dziel programy wideo, zarządzaj zajęciami i wiadomościami w E-PtAi. ₺299/miesiąc, pierwszy miesiąc gratis.
+176 Strony
+177 Dla trenerów
+178 Uczniowie, programy i zajęcia razem.
+179 Zapraszaj uczniów, twórz programy wideo, zarządzaj terminami i wiadomościami w tej samej E-PtAi co uczniowie.
+180 Prowadzisz siłownię? Zobacz Siłownie.
+181 Krótki film z ćwiczeniem w aplikacji
+182 Film z ćwiczeniem w aplikacji
+183 Zarejestruj, skonfiguruj, zaproś
+184 Przy rejestracji wybierz Trener. Przestrzeń gotowa w trzech krokach.
+185 Zmieniaj rolę w Profilu bez usuwania danych.
+186 Dane trenera
+187 Nazwa wyświetlana, specjalność, miasto i telefon.
+188 Plan
+189 ₺299/miesiąc, pierwszy miesiąc gratis. Bez płatności lub karty przy konfiguracji.
+190 Zaproś
+191 Kod i QR dla uczniów gotowe.
+192 Dodaj uczniów
+193 Nieznane numery czekają na zgodę.
+194 Kod lub QR
+195 Profil ucznia &gt; Dołącz do siłowni: kod lub QR, następnie telefon.
+196 Dodaj numerem
+197 Numery pojedynczo lub lista do 500 wierszy. Opcjonalnie grupy uczniów.
+198 Zatwierdź, usuń
+199 Zatwierdzaj nieznane numery. Usunięcie ucznia natychmiast zamyka dostęp.
+200 Pozostałe miejsca na ekranie
+201 Zawsze widzisz aktywnych uczniów i wolne miejsca.
+202 Stwórz i przydziel program
+203 Biblioteka aplikacji z filmami ponad 370 ćwiczeń.
+204 Od zera lub z szablonu
+205 Ćwiczenia na dni, serie i powtórzenia lub trzy gotowe programy: początkujący, góra/dół, joga i pilates w domu.
+206 Wybierz odbiorców
+207 Publikuj wszystkim, wybranym lub grupie, dopiero w całości; uczeń nie widzi połowy programu.
+208 Uczeń ćwiczy w aplikacji
+209 Ogląda dzisiejsze filmy i oznacza „Ukończono”. Filmy dostępne przez czas bycia uczniem.
+210 Plan żywienia
+211 Twórz i dziel dzienne menu z kreatora posiłków. Informacje ogólne, nie osobista dieta ani porada medyczna.
+212 Zajęcia i terminy
+213 Publikuj grupy i otwieraj terminy indywidualne.
+214 Zajęcia grupowe
+215 Nazwa, dzień, godzina, czas i limit. Rezerwacja dotknięciem, lista oczekujących z awansem po zwolnieniu miejsca. Obecność otwiera się godzinę wcześniej.
+216 Termin indywidualny
+217 Wolne terminy na dni. Przyjmuj, odrzucaj lub proponuj inne godziny. Anuluj potwierdzone lub przełóż nową propozycją.
+218 Bez opłat
+219 Terminy bez ceny lekcji, płatności i kar za anulowanie. Czas turecki (UTC+3).
+220 Wiadomości i przerwy uczniów
+221 Rozmawiaj z uczniami w aplikacji.
+222 Wiadomość grupowa
+223 Do wszystkich, grupy lub osoby. Teksty o nieobecności, odnowieniu i nowych zajęciach; licznik otwarć.
+224 Rozmowa indywidualna
+225 Tylko tekst, bez zdjęć, filmów i plików. Blokowanie i zgłaszanie.
+226 Na przerwie
+227 Lista uczniów długo nieoznaczających programu; wiadomość dotknięciem. Wyłącznie oznaczenia, bez danych zdrowotnych.
+228 Uczniowie w liczbach
+229 Aktywni i zawieszeni w ostatnich 7 lub 30 dniach i zapełnienie zajęć.
+230 Opieka: kontakt, ankieta, nawyki, zadania
+231 Karta „Opieka” w aplikacji. Bez cen, płatności i prowizji.
+232 Cotygodniowy kontakt
+233 Cztery pytania tygodniowo od 1 do 5: energia, sen, stres, realizacja; opcjonalna notatka. Liczba i średnia widoczne tylko za zgodą.
+234 Ankieta wstępna
+235 Do 12 własnych pytań. Zmiany tworzą wersje, odpowiedź raz na wersję. Nie diagnoza lub porada medyczna; odczyt wyłącznie za zgodą.
+236 Nawyki
+237 Do 5 nawyków (np. 2 litry wody, 8000 kroków). Codzienne oznaczenia; procent z 7 dni za zgodą.
+238 Własne szablony
+239 Zapisz szkic jako szablon do nowych szkiców. Dostępne też trzy gotowe.
+240 Codzienne zadania
+241 Przydziel na dzień np. „10 min rozciągania” wszystkim, osobie lub grupie. Liczba ukończeń widoczna. Zadania nie są danymi zdrowotnymi.
+242 Uczeń może dzielić każdą lekcję AI: dzień, czas, poziom, nazwy ćwiczeń. Kamera na telefonie; zgodę można cofnąć.
+243 Karta trenera
+244 Nazwa, krótki opis bez liczb, do 4 specjalności i zdjęcie. Brak opinii, ocen i wyników liczbowych. Zdjęcie zostaje na tym telefonie.
+245 Co widzisz, a czego nie
+246 Dane należą do ucznia.
+247 Widzisz
+248 Imię, telefon, członkostwo, realizację programu i zadań.
+249 Za zgodą ucznia
+250 Kontakt, ankieta i nawyki włączane oddzielnie, domyślnie wyłączone, odwoływalne. Zmiany zapisane z wersją. Widzi tylko jego trener. Waga po włączeniu opcji w Moich pomiarach.
+251 Nie widzisz
+252 Zamkniętych elementów, żywienia, zdjęć, treści treningów ani kamery. Recepcja, reklamy i dostawcy AI bez dostępu. Kontrola AI na telefonie ucznia; tylko „Ukończono” i dobrowolne podsumowania.
+253 Narzędzia uczniów w aplikacji
+254 Podsumowanie tygodnia, listy z Excela, eksport CSV i wiadomość WhatsApp. Link, kod lub QR: dodane numery łączą się od razu, nieznane czekają. Uczeń kontroluje udostępniane dane.
+255 Cena
+256 Plan Trener
+257 Za każde kolejne 50 uczniów +₺299/miesiąc
+258 Aktywny uczeń: ważne członkostwo lub dodany numer jeszcze bez dołączenia. Faktura organizacji.
+259 Pobierz aplikację
+260 Znaki sklepów wskazują platformy; wstępny zapis zapewnia informację o premierze.
+261 Usunięcie konta
+262 Siłownia: członkowie, wejścia, programy i Vitamin Bar | E-PtAi
+263 Wejścia QR, programy wideo, zajęcia, ogłoszenia i konta Vitamin Bar w E-PtAi. ₺999/miesiąc, pierwszy miesiąc gratis.
+264 Dla siłowni
+265 Siłownia, członkowie i bar w aplikacji.
+266 Wejścia, programy, zajęcia, ogłoszenia i konta baru w tej samej E-PtAi co członkowie. Bez osobnej aplikacji.
+267 Pracujesz indywidualnie? Zobacz Trenerzy.
+268 Skonfiguruj siłownię
+269 Wybierz Siłownia przy rejestracji. Trzy kroki.
+270 Dane siłowni
+271 Nazwa, miasto i opcjonalny telefon.
+272 ₺999/miesiąc, pierwszy miesiąc gratis. Bez płatności i karty.
+273 Kod zaproszenia
+274 Kod i QR gotowe. Odnawiaj dowolnie; stary kod natychmiast wygasa.
+275 Dodaj i obserwuj członków
+276 Zatwierdzaj prośby; panel podsumowuje dzień.
+277 Dołącz kodem
+278 Kod lub QR i telefon; zatwierdzasz Ty. Do 10 błędnych prób na godzinę.
+279 Dodaj telefonem
+280 Numery lub lista do 500 wierszy. Czas: 30 dni, 90 dni lub 1 rok. Twórz grupy.
+281 Odnów, zawieś
+282 Odnowienie +30 dni. Zawieszenie 7–60 dni (maks. 90 rocznie); wejścia i zajęcia zamknięte.
+283 Panel dzienny
+284 Cztery liczby: wejścia, dzisiejsze wygaśnięcia, zamówienia, zgody; dotknij po listę. „Do kogo zadzwonić?” łączy nieobecnych i wygaśnięcia w 7 dni. Tylko odczyt; sam decydujesz o kontakcie.
+285 Pakiety, kandydaci i rejestry
+286 Narzędzia codzienne. Płatność w siłowni, nie w aplikacji.
+287 Pakiety i odnowienie
+288 Nazwa, dni, cena. Przydział wydłuża termin. Zapisuj gotówkę, kartę lub przelew; bez pobierania opłat i danych karty w aplikacji. Terminy w 7 dni na liście odnowień; możliwe powiadomienie.
+289 Tekst uczestnictwa
+290 Wklej tekst siłowni; zmiany wersjonowane. Każdy członek potwierdza każdą wersję raz z datą; licznik zgód. Tekst siłowni i prawnika, bez prawnego e-podpisu i pytań zdrowotnych od aplikacji.
+291 Kandydaci
+292 Imię, telefon, opcjonalny dzień próbny. Zmień w członka dotknięciem. Liczby konwersji i poleceń, bez nagród.
+293 Pakiety indywidualne
+294 Przydziel np. „10 lekcji”; każda odejmuje jedną, obie strony widzą resztę. Licznik 30 dni na trenera, bez prowizji.
+295 Eksport tabeli
+296 CSV członków, wejść, płatności: imię, telefon, członkostwo, wejścia, płatności. Bez zdrowia i danych udostępnianych zgodą. Tylko kierownik. Nie zastępuje faktury.
+297 Napisz przez WhatsApp
+298 Przycisk przy członku otwiera krótką wiadomość na telefonie. Bez masowej wysyłki; osobne wiadomości w aplikacji.
+299 QR przy wejściu
+300 Telefon staje się cyfrową legitymacją.
+301 QR członka
+302 QR w aplikacji odnawiany co 30 sekund, bez danych osobowych. Recepcja skanuje i zapisuje wejście.
+303 Kiosk wejściowy
+304 Tablet lub telefon pokazuje kod drzwi (co 30 sekund) albo czyta QR członka kamerą.
+305 Ręczne wyszukiwanie
+306 Bez kamery szukaj imienia lub ostatnich 3 cyfr telefonu i zapisz wejście.
+307 Kod zapasowy
+308 Opcjonalny kod drukowany. Sam nie dowodzi wejścia; sprawdź w recepcji.
+309 Programy i zajęcia
+310 Filmy z biblioteki: ponad 370 ćwiczeń.
+311 Udostępnij program
+312 Ćwiczenia, serie, powtórzenia lub trzy programy. Publikuj wszystkim, wybranym, grupie dopiero po ukończeniu; nie pokazuj szkiców.
+313 Członek ćwiczy w aplikacji
+314 Dzisiejsze filmy i „Ukończono”. Widzisz dzisiejsze ukończenia. Filmy podczas członkostwa.
+315 Grafik zajęć
+316 Dzień, godzina, czas i limit. Rezerwacja lub oczekiwanie. Obecność godzinę wcześniej.
+317 Menu dzienne z kreatora posiłków. Informacja ogólna, nie dieta indywidualna lub porada medyczna.
+318 Ogłoszenia i wiadomości
+319 Docieraj do członków w aplikacji.
+320 Ogłoszenie
+321 Tytuł i tekst do 500 znaków, wszyscy lub grupy. Szablony świąt, odwołań i odnowień. Tylko w aplikacji.
+322 Wiadomość
+323 Przypomnienia lub kampanie do wszystkich, grup lub osób; licznik otwarć. Tylko nadawca i odbiorca, bez użycia reklamowego.
+324 Długo nieobecni członkowie
+325 Lista według dni nieobecności, wiadomość „Tęsknimy” dotknięciem. Tylko wejścia i oznaczenia programów.
+326 Vitamin Bar
+327 Sprzedaż na konto członka. Płatność w siłowni; brak karty lub płatności w aplikacji.
+328 Sprzedaż i konto
+329 Skanuj QR, dodaj produkt na konto. Zapisz gotówkę, kartę lub przelew. Członek widzi saldo i operacje; zwroty i korekty rejestrowane.
+330 Produkty i ceny
+331 Wprowadź produkty i ceny, wycofuj z oferty.
+332 Zamówienia, rabaty i ciepłe posiłki
+333 Zamów w aplikacji
+334 Członek zamawia; zmieniaj nowe → przygotowanie → gotowe z powiadomieniem. Przy odbiorze QR i dopiero wtedy obciążenie konta.
+335 Natychmiastowy rabat
+336 Procent lub nowa cena do określonej godziny. Członkowie widzą i dostają powiadomienie. Do 2 ogłoszeń rabatowych dziennie na siłownię; można wyłączyć.
+337 Ciepłe posiłki
+338 Oznacz produkt jako ciepły posiłek. Wybór 1 lub 1.5 porcji, wprowadź cenę 1.5.
+339 Pytanie na koniec treningu
+340 10 minut przed końcem, przy dzisiejszym wejściu QR i otwartej siłowni: „Przygotować ciepły posiłek?” Trening zostaje na telefonie, tylko zaakceptowane zamówienie trafia do siłowni. Raz dziennie, wyłączalne.
+341 Role i raporty
+342 Przydziel rolę przez e-mail pracownika. Każdy widzi własne zadania.
+343 Kierownik
+344 Wszystko: panel, członkowie, programy, ogłoszenia, wiadomości, konta baru, personel i raporty.
+345 Recepcja
+346 QR, wejścia, zgody, odnowienia, kiosk i zamówienia. Bez cen, sald, kasy, raportów i eksportu.
+347 Trener
+348 Odczyt wejść, publikacja zajęć i programów. Bez sprzedaży, płatności i raportów.
+349 Siłownia w liczbach
+350 Aktywni/zawieszeni w 7 lub 30 dniach, wejścia według dnia/godziny, szczyty, zapełnienie i sprzedaż baru. Tylko liczby, nie imiona, zdrowie, waga lub pomiary. Ceny tylko kierownik.
+351 Dane należą do członka
+352 Siłownia widzi tylko potrzebne dane.
+353 Siłownia widzi
+354 Imię, telefon, członkostwo, wejścia i realizację programu.
+355 Za zgodą członka
+356 Dni treningowe, waga/pomiary i kroki włączane osobno, domyślnie wyłączone, odwoływalne; zmiany wersjonowane i zapisane. Tylko kierownik i trener, nigdy recepcja.
+357 Siłownia nigdy nie widzi
+358 Żywienia, zdjęć i zamkniętych sekcji. Brak pola swobodnych notatek w rejestrze.
+359 Dobrowolna kontrola AI na telefonie. Kamera zostaje na urządzeniu, siłownia widzi „Ukończono”.
+360 Rejestry członkostwa w aplikacji
+361 Rejestruj członków bez aplikacji. Połącz płatność z pakietem dla przedłużenia; przydział nie jest zapłatą. CSV członków, wejść i płatności bez zdrowia. Recepcja: wejścia i zamówienia; kierownik: ceny, salda, kasa, raporty, eksport.
+362 Plan Siłownia
+363 Za każde kolejne 200 członków +₺299/miesiąc
+364 Aktywny członek: ważne członkostwo lub dodany numer bez dołączenia. Faktura organizacji.
+367 Dostawca E-PtAi: Granola Kozmetik Medikal ve Tekstil Sanayi Ticaret Pazarlama Limited Şirketi. Konto i dane usuniesz w dowolnym momencie.
+368 1. Usuń w aplikacji (najszybciej)
+369 Otwórz E-PtAi i zaloguj się.
+370 Profil → „Usuń konto”.
+371 Potwierdź „Tak, usuń trwale”. Usuwanie natychmiastowe i nieodwracalne.
+372 Przed usunięciem:
+373 Najpierw anuluj abonament App Store lub Google Play w ustawieniach sklepu. Usunięcie konta go nie anuluje (sekcja 5).
+374 Dla konta firmy siłowni lub PT aplikacja ostrzega ponownie, a firma zamyka się z kontem. Aby kontynuować, przed usunięciem napisz do destek@e-ptai.com o przeniesienie na innego kierownika.
+375 2. Jeśli aplikacja jest niedostępna
+376 Wyślij z adresu konta e-mail z tematem „Usunięcie konta” na
+377 . Realizacja do 30 dni i wynik e-mailem. Nigdy nie prosimy o hasło.
+378 3. Co usuwamy
+379 Konto: imię, e-mail, typ
+380 Profil, dane ciała i pomiary
+381 Zdjęcia postępów tylko na urządzeniu, usuwane wraz z aplikacją.
+382 Zapisy treningów, posiłków, wody, kroków i ważeń
+383 Nazwa w rankingu. W zamkniętych tygodniach „Usunięty członek”; prowincja, pozycja i kroki pozostają bez nazwy, bez powiązania z Tobą.
+384 Dostęp powiązanego trenera i siłowni kończy się natychmiast.
+385 Inne dane osobowe na serwerach z wyjątkiem sekcji 4
+386 4. Co przechowujemy i jak długo
+387 Dane usunięte lub zanonimizowane do 30 dni od żądania.
+388 Informujemy odbiorców danych; usuwamy też zapis RevenueCat weryfikującego abonament.
+389 Logi bezpieczeństwa i zapobiegania nadużyciom (numer konta, typ i czas działania; bez imienia, e-maila lub zdrowia) przez 3 miesiące, potem usunięcie.
+390 Nagroda ligi cyfrowa (miesiąc Trenera AI), bez adresu i telefonu. Dokumenty podatkowe i księgowe z ograniczonym dostępem przez czas prawny (10 lat, turecki Kodeks handlowy art. 82), potem usunięcie.
+391 Kopie zapasowe usuwane w cyklu do 90 dni, do tego czasu nieużywane.
+392 Przy przeszkodzie prawnej, np. obowiązkowych dokumentach księgowych, podamy przyczynę pisemnie lub elektronicznie do 30 dni.
+393 Nie przechowujemy danych karty; zakupy pozostają u Apple i Google według ich zasad.
+394 Dane urządzenia (zdjęcie profilowe, podglądy) usuwane z aplikacją.
+395 5. Abonamenty
+396 Usunięcie konta
+397 nie anuluje automatycznie
+398 abonamentu App Store lub Google Play. Anuluj osobno w sklepie, aby uniknąć opłat. Możliwe po usunięciu konta, bo abonament jest przypisany do konta sklepu.
+399 6. Kontakt
+400 Usuń konto
+401 E-PtAi: indywidualne lekcje AI, trening i żywienie
+402 E-PtAi start: trener AI, cel wagi, dzień i menu
+403 E-PtAi trening: dzisiejsze ćwiczenia i start
+404 E-PtAi zajęcia: film pełnoekranowy i odliczanie
+405 E-PtAi siła: ranga Granit i tarcze dziesięciu rang
+406 E-PtAi gotowy plan: wykres, program i dzienne kalorie
+407 E-PtAi zajęcia: czas i tempo
+408 E-PtAi tydzień: następny cel kalorii
+409 E-PtAi odznaki i tygodniowa seria
+410 E-PtAi wynik siłowy i rangi
+411 E-PtAi Postępy, Sukcesy: regeneracja i odznaki
+412 Żywienie wspomagane AI i post przerywany pod opieką dietetyka.
+413 E-PtAi menu tygodnia: posiłki i suma dnia
+414 E-PtAi przepisy: napoje
+415 E-PtAi karta społecznościowa z przykładem treningu
+416 E-PtAi znajomi: kod, pojedynek tygodnia i przykładowe imiona
+417 Studio lekcji AI
+418 Trener AI
+419 Lara Volkova, postać wygenerowana przez AI
+420 Lukas Demirova, postać wygenerowana przez AI
+421 Lara i Lukas to postacie AI E-PtAi, nie prawdziwe osoby lub trenerzy.
+422 E-PtAi kreator: plan ucznia, przykładowe dane
+423 E-PtAi łączy treningi, żywienie i wodę; Lara i Lukas prowadzą głosem przez ćwiczenia.
+424 E-PtAi to marka
+425 E-PtAi nie jest wyrobem medycznym i nie udziela porad medycznych. Dorośli od 18 lat. Ekrany rozwojowe, przykładowe imiona i wartości.
+426 E-PtAi strona trenerów
+427 Podsumowanie lekcji AI
+428 E-PtAi to marka Granola Kozmetik Medikal ve Tekstil Sanayi Ticaret Pazarlama Limited Şirketi.
+429 E-PtAi nie jest wyrobem medycznym i nie udziela porad medycznych. Ekrany i przykłady z wersji rozwojowej.
+430 E-PtAi strona siłowni
+431 Kontrola ruchu AI
+432 Usuwanie konta i danych E-PtAi
