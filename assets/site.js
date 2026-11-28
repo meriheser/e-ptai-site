@@ -1,5 +1,52 @@
+// Shared move narration, also loaded by trainer and gym pages.
+(function () {
+  var ids = ['shoulder-press', 'warrior-2', 'bodyweight-squat', 'deadlift', 'tree', 'biceps-curl'];
+  var lang = document.documentElement.lang || 'tr';
+  if (['tr', 'en', 'es', 'ar', 'ru'].indexOf(lang) < 0) lang = 'en';
+  var voice = new Audio(), current = null, pending = false, visible = new WeakSet();
+  voice.volume = 1;
+  function muted() { try { return !!sessionStorage.getItem('e-muted'); } catch (e) { return false; } }
+  function stop() { voice.pause(); voice.currentTime = 0; current = null; pending = false; }
+  function start(v, retry) {
+    if (!visible.has(v) || v.paused || document.hidden || muted()) return;
+    if (current === v && !retry) return;
+    var src = v.querySelector('source'), match = (src ? src.getAttribute('src') : v.getAttribute('src') || '').match(/\/clips\/([\w-]+)\.mp4/);
+    if (!match || ids.indexOf(match[1]) < 0) { if (current === v) stop(); return; }
+    stop(); current = v;
+    document.querySelectorAll('video[data-lesson]').forEach(function (lesson) { lesson.pause(); });
+    var lesson = window.__lesson, welcome = lesson && lesson.wa();
+    if (welcome) welcome.pause();
+    v.currentTime = 0;
+    voice.src = '/assets/audio/moves/' + lang + '/' + match[1] + '.mp3';
+    var p = voice.play();
+    if (p) p.catch(function (e) { if (current === v && e.name === 'NotAllowedError') pending = true; });
+  }
+  document.querySelectorAll('video').forEach(function (v) {
+    if (v.hasAttribute('data-lesson')) {
+      v.addEventListener('play', stop);
+      v.addEventListener('volumechange', function () { if (!v.muted || muted()) stop(); });
+      return;
+    }
+    v.addEventListener('playing', function () { start(v); });
+    ['pause', 'ended', 'emptied'].forEach(function (type) { v.addEventListener(type, function () { if (current === v) stop(); }); });
+    if ('IntersectionObserver' in window) new IntersectionObserver(function (es) {
+      var on = es[0].isIntersecting && es[0].intersectionRatio >= .3;
+      if (on) { visible.add(v); if (!v.paused) start(v); }
+      else { visible.delete(v); if (current === v) stop(); }
+    }, { threshold: .3 }).observe(v);
+  });
+  ['pointerdown', 'pointerup', 'touchend', 'keydown', 'click'].forEach(function (type) {
+    document.addEventListener(type, function (e) {
+      if (e.target.closest && e.target.closest('.vctl')) return;
+      if (pending && current) start(current, true);
+    }, { passive: true });
+  });
+  document.addEventListener('visibilitychange', function () { if (document.hidden) stop(); });
+})();
+
 // E-PtAi site: hero carousel, move tabs, follow-class builder, entrances. No dependencies.
 (function () {
+  if (!document.querySelector('.stage')) return;
   var root = document.documentElement;
   var still = matchMedia('(prefers-reduced-motion: reduce)').matches;
   var dir = root.dir === 'rtl' ? -1 : 1;
