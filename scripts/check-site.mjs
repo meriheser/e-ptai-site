@@ -10,7 +10,7 @@ for(const l of langs)for(let f=0;f<6;f++){
  assert.match(html,new RegExp(`<html lang="${l}" dir="${l==='ar'?'rtl':'ltr'}">`),file);
  assert.equal((html.match(/rel="canonical"/g)||[]).length,1,file+' canonical count');
  assert.ok(html.includes(`rel="canonical" href="${base+route}"`),file);
- assert.equal((html.match(/href="\/assets\/languages.css"/g)||[]).length,1,file+' CSS count');
+ assert.equal((html.match(/href="\/assets\/languages.css(?:\?v=\d+)?"/g)||[]).length,1,file+' CSS count');
  const head=html.split('</head>')[0];
  for(const a of langs)assert.ok(head.includes(`hreflang="${a}" href="${base+routes[a][f]}"`),file+' alternate '+a);
  assert.ok(head.includes(`hreflang="x-default" href="${base+routes.tr[f]}"`),file);

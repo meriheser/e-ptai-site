@@ -114,13 +114,13 @@
 117 Une offre pour coachs et salles ?
 118 Pour iPhone et Android.
 119 Commencez gratuitement. Les vidéos sont gratuites. Sans publicité les 30 premiers jours ; ensuite, une publicité peut apparaître à la fin d’un bloc musculaire et une carte dans Progrès. Une vidéo récompensée facultative ouvre les fonctions IA du jour. Pas de publicité pour les membres Coach IA ; cours individuels IA vendus séparément.
-120 Premier mois ₺99.99, puis ₺129.99/mois. Un abonnement, sans essai. Résiliation dans votre compte de boutique. Cours séparés : une séance ₺49.90, 10 séances ₺340.99.
+120 Premier mois99, puis99/mois. Un abonnement, sans essai. Résiliation dans votre compte de boutique. Cours séparés : une séance90, 10 séances99.
 121 Non. E-PtAi n’est pas un dispositif médical et ne propose ni diagnostic ni traitement. Consultez votre médecin en cas de problème de santé.
 122 Non. Aucun cookie publicitaire ou analytique ni donnée de santé collectée ici. Pour l’app, consultez la politique de confidentialité.
 123 Turc, anglais, espagnol, russe, arabe, allemand, français, portugais, italien, polonais, chinois, japonais et indonésien. Le guidage vocal peut être en anglais faute d’enregistrement dans votre langue.
 124 Oui, dans l’app avec des offres séparées. Facturation à l’organisation.
 125 /mois
-126 Premier mois ₺99.99, puis ₺129.99/mois. Tarif initial réservé aux nouveaux abonnés.
+126 Premier mois99, puis99/mois. Tarif initial réservé aux nouveaux abonnés.
 127 Un abonnement. Sans essai. Commencez gratuitement, bougez, suivez vos progrès !
 128 Réponses générales sur le sport et la nutrition
 129 Programme reconstruit chaque semaine
@@ -135,7 +135,6 @@
 138 Indiquez vos disponibilités, validez les demandes
 139 Bilan hebdomadaire et habitudes avec accord de l’élève
 140 Discutez avec l’élève dans l’app
-141 ₺299/mois
 142 Premier mois gratuit
 143 50 élèves actifs
 144 Toutes les fonctions pour coachs sportifs
@@ -145,7 +144,6 @@
 148 Commandes Vitamin Bar portées au compte du membre
 149 Tableau du jour et liste « Qui appeler ? »
 150 Rôles gestionnaire, accueil et entraîneur
-151 ₺999/mois
 152 200 membres actifs
 153 Toutes les fonctions pour salles
 154 Extrait de la bibliothèque E-PtAi utilisé dans les programmes partagés par la salle
@@ -168,7 +166,7 @@
 172 Conditions d’utilisation
 173 Supprimer le compte
 174 Coach sportif : élèves, programmes et cours réunis | E-PtAi
-175 Invitez vos élèves, créez et partagez des programmes vidéo, gérez cours et messages avec E-PtAi. ₺299/mois, premier mois gratuit.
+175 Invitez vos élèves, créez et partagez des programmes vidéo, gérez cours et messages avec E-PtAi.
 176 Pages
 177 Pour les coachs sportifs
 178 Vos élèves, programmes et cours réunis.
@@ -182,7 +180,7 @@
 186 Infos du coach
 187 Saisissez nom affiché, spécialité, ville et téléphone.
 188 Offre
-189 ₺299/mois, premier mois gratuit. Aucun paiement ni carte à la configuration.
+189 Aucun paiement ni carte à la configuration.
 190 Inviter
 191 Votre code et QR d’invitation sont prêts pour vos élèves.
 192 Ajoutez vos élèves
@@ -250,13 +248,13 @@
 254 Consultez le résumé hebdomadaire, collez depuis Excel, exportez en CSV et préparez un WhatsApp. Partagez lien, code ou QR : numéros ajoutés connectés directement, inconnus soumis à validation. L’élève garde le contrôle des données partagées.
 255 Prix
 256 Offre Coach sportif
-257 Par tranche de 50 élèves supplémentaires +₺299/mois
+257 Par tranche de 50 élèves supplémentaires
 258 Élève actif : adhésion valide ou numéro ajouté pas encore inscrit. Facturation à l’organisation.
 259 Télécharger l’app
 260 Les badges identifient les plateformes ; utilisez la préinscription pour l’annonce du lancement.
 261 Suppression du compte
 262 Salle : membres, entrées, programmes et Vitamin Bar dans une app | E-PtAi
-263 QR d’entrée, programmes vidéo, cours, annonces et compte Vitamin Bar pour votre salle avec E-PtAi. ₺999/mois, premier mois gratuit.
+263 QR d’entrée, programmes vidéo, cours, annonces et compte Vitamin Bar pour votre salle avec E-PtAi.
 264 Pour les salles
 265 Votre salle, vos membres et votre bar dans une app.
 266 Entrées, programmes, cours, annonces et comptes Vitamin Bar dans la même E-PtAi que vos membres. Pas d’app séparée.
@@ -265,7 +263,7 @@
 269 Choisissez Salle à l’inscription. Configuration en trois étapes.
 270 Infos de la salle
 271 Nom, ville et téléphone facultatif de la salle.
-272 ₺999/mois, premier mois gratuit. Aucun paiement ni carte requis.
+272 Aucun paiement ni carte requis.
 273 Code d’invitation
 274 Code et QR prêts. Renouvelez à tout moment ; l’ancien devient immédiatement invalide.
 275 Ajoutez et suivez les membres
@@ -356,7 +354,7 @@
 360 Registres d’adhésion dans l’app
 361 Gardez au registre les membres sans app. Liez le paiement saisi au forfait pour prolonger l’échéance ; une attribution seule n’est pas un paiement. CSV membres, entrées et paiements sans santé. Accueil : entrées et commandes ; gestionnaire : prix, soldes, caisse, rapports et export.
 362 Offre Salle
-363 Par tranche de 200 membres supplémentaires +₺299/mois
+363 Par tranche de 200 membres supplémentaires
 364 Membre actif : adhésion valide ou numéro ajouté pas encore inscrit. Facturation à l’organisation.
 367 L’app E-PtAi est fournie par Granola Kozmetik Medikal ve Tekstil Sanayi Ticaret Pazarlama Limited Şirketi. Supprimez votre compte et vos données à tout moment.
 368 1. Supprimer dans l’app (le plus rapide)
@@ -424,3 +422,16 @@
 430 Page E-PtAi pour salles
 431 Contrôle des gestes par IA
 432 Suppression du compte et des données E-PtAi
+433 Caméra allumée. Vector vous montre d’abord chaque mouvement, puis il vous observe, compte et vous guide.
+434 Vector est le coach IA en direct de l’app. Caméra allumée, il vous voit et vous entend. Il montre d’abord chaque mouvement : « Je vous montre d’abord, puis vous continuez. » Ensuite il compte vos répétitions, vous guide et passe à l’exercice suivant quand vous le lui dites.
+435 La diffusion en direct ne démarre qu’avec votre autorisation explicite et peut être arrêtée à tout moment. Vector est un coach IA, pas une vraie personne, et ne donne pas de conseil médical.
+436 Vector, le robot coach IA de l’app
+437 Commencez gratuitement, bougez, suivez vos progrès !
+438 Cours en direct avec Vector
+439 Cours avec Lara ou Lukas
+440 Qu’est-ce que Vector ?
+441 Vector est le coach IA en direct de l’app. Avec votre autorisation caméra et micro, il vous voit et vous entend, montre d’abord chaque mouvement puis continue avec vous. Les prix sont affichés dans la boutique d’applications avant l’achat.
+442 Chaque repas du menu hebdomadaire a une alternative. Vos photos d’assiette s’additionnent en totaux quotidiens, hebdomadaires, mensuels et annuels.
+443 Annulez d’abord tout abonnement actif de votre boutique d’applications dans votre compte de boutique. Supprimer le compte ne le résilie pas (section 5).
+444 Nous ne détenons jamais vos données de carte ; achats conservés par votre boutique d’applications selon ses règles.
+445 l’abonnement de la boutique d’applications. Annulez séparément dans les réglages d’abonnement de la boutique pour éviter d’autres frais. Possible même après suppression, car l’abonnement reste lié au compte de boutique.

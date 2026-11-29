@@ -114,13 +114,13 @@
 117 Co dla trenerów i siłowni?
 118 Na iPhone i Androida.
 119 Zacznij bezpłatnie. Filmy są darmowe. Bez reklam przez pierwsze 30 dni; potem bezpłatni członkowie mogą zobaczyć reklamę po ukończeniu bloku danej partii mięśni i kartę w Postępach. Opcjonalny film z nagrodą otwiera AI na dzień. Abonenci Trenera AI bez reklam; indywidualne lekcje AI osobno.
-120 Pierwszy miesiąc ₺99.99, potem ₺129.99/miesiąc. Jeden abonament, bez okresu próbnego. Anuluj w sklepie. Lekcje osobno: jedna ₺49.90, 10 ₺340.99.
+120 Pierwszy miesiąc99, potem99/miesiąc. Jeden abonament, bez okresu próbnego. Anuluj w sklepie. Lekcje osobno: jedna90, 1099.
 121 Nie. E-PtAi nie jest wyrobem medycznym, nie diagnozuje ani nie leczy. Przy problemach zdrowotnych skonsultuj lekarza.
 122 Nie. Brak reklamowych lub analitycznych ciasteczek i danych zdrowotnych na stronie. Dane aplikacji opisuje Polityka prywatności.
 123 Turecki, angielski, hiszpański, rosyjski, arabski, niemiecki, francuski, portugalski, włoski, polski, chiński, japoński i indonezyjski. Bez nagrania w danym języku głos może być angielski.
 124 Tak, w aplikacji z osobnymi planami. Faktura dla organizacji.
 125 /miesiąc
-126 Pierwszy miesiąc ₺99.99, potem ₺129.99/miesiąc. Cena początkowa tylko dla nowych abonentów.
+126 Pierwszy miesiąc99, potem99/miesiąc. Cena początkowa tylko dla nowych abonentów.
 127 Jeden abonament, bez próby. Zacznij bezpłatnie, ruszaj się, śledź postępy!
 128 Ogólne odpowiedzi o treningu i żywieniu
 129 Plan tworzony co tydzień
@@ -135,7 +135,6 @@
 138 Wpisz wolne terminy, zatwierdzaj prośby
 139 Cotygodniowy kontakt i nawyki za zgodą ucznia
 140 Rozmawiaj z uczniem w aplikacji
-141 ₺299/miesiąc
 142 Pierwszy miesiąc bezpłatnie
 143 50 aktywnych uczniów
 144 Wszystkie funkcje dla trenerów
@@ -145,7 +144,6 @@
 148 Zamówienia Vitamin Bar obciążają konto członka
 149 Tablica dnia i lista „Do kogo zadzwonić?”
 150 Role kierownika, recepcji i trenera
-151 ₺999/miesiąc
 152 200 aktywnych członków
 153 Wszystkie funkcje dla siłowni
 154 Film z biblioteki E-PtAi w programach udostępnianych przez siłownię
@@ -168,7 +166,7 @@
 172 Warunki korzystania
 173 Usuń konto
 174 Trener: uczniowie, programy i zajęcia razem | E-PtAi
-175 Zapraszaj uczniów, twórz i dziel programy wideo, zarządzaj zajęciami i wiadomościami w E-PtAi. ₺299/miesiąc, pierwszy miesiąc gratis.
+175 Zapraszaj uczniów, twórz i dziel programy wideo, zarządzaj zajęciami i wiadomościami w E-PtAi.
 176 Strony
 177 Dla trenerów
 178 Uczniowie, programy i zajęcia razem.
@@ -182,7 +180,7 @@
 186 Dane trenera
 187 Nazwa wyświetlana, specjalność, miasto i telefon.
 188 Plan
-189 ₺299/miesiąc, pierwszy miesiąc gratis. Bez płatności lub karty przy konfiguracji.
+189 Bez płatności lub karty przy konfiguracji.
 190 Zaproś
 191 Kod i QR dla uczniów gotowe.
 192 Dodaj uczniów
@@ -250,13 +248,13 @@
 254 Podsumowanie tygodnia, listy z Excela, eksport CSV i wiadomość WhatsApp. Link, kod lub QR: dodane numery łączą się od razu, nieznane czekają. Uczeń kontroluje udostępniane dane.
 255 Cena
 256 Plan Trener
-257 Za każde kolejne 50 uczniów +₺299/miesiąc
+257 Za każde kolejne 50 uczniów
 258 Aktywny uczeń: ważne członkostwo lub dodany numer jeszcze bez dołączenia. Faktura organizacji.
 259 Pobierz aplikację
 260 Znaki sklepów wskazują platformy; wstępny zapis zapewnia informację o premierze.
 261 Usunięcie konta
 262 Siłownia: członkowie, wejścia, programy i Vitamin Bar | E-PtAi
-263 Wejścia QR, programy wideo, zajęcia, ogłoszenia i konta Vitamin Bar w E-PtAi. ₺999/miesiąc, pierwszy miesiąc gratis.
+263 Wejścia QR, programy wideo, zajęcia, ogłoszenia i konta Vitamin Bar w E-PtAi.
 264 Dla siłowni
 265 Siłownia, członkowie i bar w aplikacji.
 266 Wejścia, programy, zajęcia, ogłoszenia i konta baru w tej samej E-PtAi co członkowie. Bez osobnej aplikacji.
@@ -265,7 +263,7 @@
 269 Wybierz Siłownia przy rejestracji. Trzy kroki.
 270 Dane siłowni
 271 Nazwa, miasto i opcjonalny telefon.
-272 ₺999/miesiąc, pierwszy miesiąc gratis. Bez płatności i karty.
+272 Bez płatności i karty.
 273 Kod zaproszenia
 274 Kod i QR gotowe. Odnawiaj dowolnie; stary kod natychmiast wygasa.
 275 Dodaj i obserwuj członków
@@ -356,7 +354,7 @@
 360 Rejestry członkostwa w aplikacji
 361 Rejestruj członków bez aplikacji. Połącz płatność z pakietem dla przedłużenia; przydział nie jest zapłatą. CSV członków, wejść i płatności bez zdrowia. Recepcja: wejścia i zamówienia; kierownik: ceny, salda, kasa, raporty, eksport.
 362 Plan Siłownia
-363 Za każde kolejne 200 członków +₺299/miesiąc
+363 Za każde kolejne 200 członków
 364 Aktywny członek: ważne członkostwo lub dodany numer bez dołączenia. Faktura organizacji.
 367 Dostawca E-PtAi: Granola Kozmetik Medikal ve Tekstil Sanayi Ticaret Pazarlama Limited Şirketi. Konto i dane usuniesz w dowolnym momencie.
 368 1. Usuń w aplikacji (najszybciej)
@@ -424,3 +422,16 @@
 430 E-PtAi strona siłowni
 431 Kontrola ruchu AI
 432 Usuwanie konta i danych E-PtAi
+433 Włącz kamerę. Vector najpierw pokazuje każde ćwiczenie, potem obserwuje, liczy i prowadzi.
+434 Vector to trener AI na żywo w aplikacji. Przy włączonej kamerze widzi cię i słyszy. Najpierw pokazuje każde ćwiczenie: „Najpierw ja pokazuję, potem ty kontynuujesz.” Potem liczy powtórzenia, prowadzi cię i przechodzi do następnego ćwiczenia, gdy mu powiesz.
+435 Transmisja na żywo zaczyna się tylko za twoją wyraźną zgodą i możesz ją w każdej chwili zatrzymać. Vector to trener AI, nie prawdziwa osoba, i nie udziela porad medycznych.
+436 Vector, robot trener AI w aplikacji
+437 Zacznij za darmo, ruszaj się i śledź postępy!
+438 Lekcja na żywo z Vectorem
+439 Lekcja z Larą lub Lukasem
+440 Czym jest Vector?
+441 Vector to trener AI na żywo w aplikacji. Za twoją zgodą na kamerę i mikrofon widzi cię i słyszy, najpierw pokazuje każde ćwiczenie, a potem ćwiczy dalej z tobą. Ceny są widoczne w sklepie z aplikacjami przed zakupem.
+442 Każdy posiłek w tygodniowym menu ma zamiennik. Zdjęcia twoich talerzy sumują się w dzienne, tygodniowe, miesięczne i roczne podsumowania.
+443 Najpierw anuluj aktywny abonament w ustawieniach sklepu z aplikacjami. Usunięcie konta go nie anuluje (sekcja 5).
+444 Nie przechowujemy danych karty; zakupy pozostają w twoim sklepie z aplikacjami według jego zasad.
+445 abonamentu sklepu z aplikacjami. Anuluj osobno w sklepie, aby uniknąć opłat. Możliwe po usunięciu konta, bo abonament jest przypisany do konta sklepu.

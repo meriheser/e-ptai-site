@@ -114,13 +114,13 @@
 117 Há opções para treinadores e ginásios?
 118 Para iPhone e Android.
 119 Comece gratuitamente. Vídeos gratuitos. Sem anúncios nos primeiros 30 dias; depois, membros gratuitos podem ver um anúncio ao concluir um bloco muscular e um cartão em Progresso. Vídeo recompensado opcional abre a IA do dia. Membros Treinador IA sem anúncios; aulas individuais de IA vendidas à parte.
-120 Primeiro mês ₺99.99, depois ₺129.99/mês. Uma subscrição, sem teste. Cancele na conta da loja. Aulas à parte: uma ₺49.90, 10 ₺340.99.
+120 Primeiro mês99, depois99/mês. Uma subscrição, sem teste. Cancele na conta da loja. Aulas à parte: uma90, 1099.
 121 Não. E-PtAi não é um dispositivo médico nem oferece diagnóstico ou tratamento. Consulte o médico em caso de problemas de saúde.
 122 Não. Sem cookies publicitários ou analíticos nem recolha de dados de saúde no site. Para a app consulte a Política de Privacidade.
 123 Turco, inglês, espanhol, russo, árabe, alemão, francês, português, italiano, polaco, chinês, japonês e indonésio. Sem gravação no seu idioma, a voz pode ser em inglês.
 124 Sim, na app com planos separados. Faturação à organização.
 125 /mês
-126 Primeiro mês ₺99.99, depois ₺129.99/mês. Preço inicial só para novos subscritores.
+126 Primeiro mês99, depois99/mês. Preço inicial só para novos subscritores.
 127 Uma subscrição, sem teste. Comece gratuitamente, mova-se e acompanhe o progresso!
 128 Respostas gerais sobre treino e alimentação
 129 Plano reconstruído semanalmente
@@ -135,7 +135,6 @@
 138 Indique disponibilidades, aprove pedidos
 139 Acompanhamento semanal e hábitos com autorização do aluno
 140 Converse com o aluno na app
-141 ₺299/mês
 142 Primeiro mês gratuito
 143 50 alunos ativos
 144 Todas as funções para treinadores
@@ -145,7 +144,6 @@
 148 Pedidos Vitamin Bar debitados na conta do membro
 149 Painel do dia e lista “A quem ligar?”
 150 Papéis de gestor, receção e treinador
-151 ₺999/mês
 152 200 membros ativos
 153 Todas as funções para ginásios
 154 Vídeo da biblioteca E-PtAi usado nos programas partilhados pelo ginásio
@@ -168,7 +166,7 @@
 172 Termos de Utilização
 173 Eliminar conta
 174 Treinador: alunos, programas e aulas juntos | E-PtAi
-175 Convide alunos, crie e partilhe programas em vídeo, gira aulas e mensagens no E-PtAi. ₺299/mês, primeiro mês gratuito.
+175 Convide alunos, crie e partilhe programas em vídeo, gira aulas e mensagens no E-PtAi.
 176 Páginas
 177 Para treinadores
 178 Alunos, programas e aulas no mesmo lugar.
@@ -182,7 +180,7 @@
 186 Dados do treinador
 187 Nome apresentado, especialidade, cidade e telefone.
 188 Plano
-189 ₺299/mês, primeiro mês gratuito. Sem pagamento ou cartão na configuração.
+189 Sem pagamento ou cartão na configuração.
 190 Convidar
 191 Código e QR de convite prontos para os alunos.
 192 Adicione alunos
@@ -250,13 +248,13 @@
 254 Veja o resumo semanal, cole listas do Excel, exporte CSV e prepare WhatsApp. Partilhe ligação, código ou QR: números adicionados ligam logo, desconhecidos esperam aprovação. O aluno controla os dados partilhados.
 255 Preço
 256 Plano Treinador
-257 Por cada 50 alunos adicionais +₺299/mês
+257 Por cada 50 alunos adicionais
 258 Aluno ativo: adesão válida ou número adicionado ainda não inscrito. Fatura à organização.
 259 Descarregar a app
 260 Símbolos identificam plataformas; use a pré-inscrição para saber do lançamento.
 261 Eliminação da conta
 262 Ginásio: membros, entradas, programas e Vitamin Bar numa app | E-PtAi
-263 Entradas QR, programas em vídeo, aulas, avisos e contas Vitamin Bar no E-PtAi. ₺999/mês, primeiro mês gratuito.
+263 Entradas QR, programas em vídeo, aulas, avisos e contas Vitamin Bar no E-PtAi.
 264 Para ginásios
 265 Ginásio, membros e bar numa app.
 266 Entradas, programas, aulas, avisos e contas bar na mesma E-PtAi dos membros. Sem app separada.
@@ -265,7 +263,7 @@
 269 Escolha Ginásio no registo. Três passos.
 270 Dados do ginásio
 271 Nome, cidade e telefone opcional.
-272 ₺999/mês, primeiro mês gratuito. Sem pagamento ou cartão.
+272 Sem pagamento ou cartão.
 273 Código de convite
 274 Código e QR prontos. Renove quando quiser; o anterior deixa logo de funcionar.
 275 Adicione e acompanhe membros
@@ -356,7 +354,7 @@
 360 Registos de adesão na app
 361 Registe membros sem app. Ligue pagamento ao pacote para prolongar prazo; atribuição não é pagamento. CSV sem saúde para membros, entradas e pagamentos. Receção gere entradas e pedidos; gestor preços, saldos, caixa, relatórios e exportação.
 362 Plano Ginásio
-363 Por cada 200 membros adicionais +₺299/mês
+363 Por cada 200 membros adicionais
 364 Membro ativo: adesão válida ou número adicionado ainda não inscrito. Fatura à organização.
 367 A app E-PtAi é fornecida por Granola Kozmetik Medikal ve Tekstil Sanayi Ticaret Pazarlama Limited Şirketi. Pode eliminar conta e dados a qualquer momento.
 368 1. Eliminar na app (mais rápido)
@@ -424,3 +422,16 @@
 430 Página de ginásios E-PtAi
 431 Controlo de execução IA
 432 Eliminação de conta e dados E-PtAi
+433 Câmara ligada. O Vector mostra primeiro cada exercício e depois observa, conta e orienta.
+434 O Vector é o treinador de IA ao vivo da app. Com a câmara ligada, vê-te e ouve-te. Mostra primeiro cada exercício: «Primeiro mostro eu, depois continuas tu.» Depois conta as repetições, orienta-te e passa ao exercício seguinte quando lhe pedires.
+435 A transmissão ao vivo só começa com a tua autorização explícita e pode ser parada a qualquer momento. O Vector é um treinador de IA, não uma pessoa real, e não dá conselhos médicos.
+436 Vector, o robô treinador de IA da app
+437 Começa grátis, mexe-te e acompanha o teu progresso!
+438 Aula ao vivo com o Vector
+439 Aula com a Lara ou o Lukas
+440 O que é o Vector?
+441 O Vector é o treinador de IA ao vivo da app. Com a tua autorização de câmara e microfone, vê-te e ouve-te, mostra primeiro cada exercício e depois continua contigo. Os preços são mostrados na loja de aplicações antes da compra.
+442 Cada refeição do menu semanal tem uma alternativa. As fotos dos teus pratos somam totais diários, semanais, mensais e anuais.
+443 Cancele primeiro a subscrição ativa da loja de aplicações nas definições da loja. Eliminar a conta não a cancela (secção 5).
+444 Nunca guardamos dados do cartão; as compras permanecem na sua loja de aplicações pelas respetivas regras.
+445 uma subscrição da loja de aplicações. Cancele separadamente na loja para evitar cobranças. Pode fazê-lo após eliminar a conta, pois a subscrição está ligada à loja.

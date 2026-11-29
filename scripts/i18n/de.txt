@@ -114,13 +114,13 @@
 117 Gibt es Angebote für Trainer und Studios?
 118 Für iPhone und Android.
 119 Kostenlos starten. Bewegungsvideos sind kostenlos. In den ersten 30 Tagen keine Werbung; danach können kostenlose Mitglieder beim Abschluss eines Muskelbereichs Werbung und unter Fortschritt eine Karte sehen. Ein freiwilliges Belohnungsvideo schaltet KI-Funktionen für den Tag frei. KI-Coach-Mitglieder sehen keine Werbung; KI-Einzelstunden werden separat verkauft.
-120 Erster Monat ₺99.99, danach ₺129.99 monatlich. Ein Abo, keine Testphase. Im Store-Konto kündbar. Einzelstunden separat: eine Stunde ₺49.90, 10 Stunden ₺340.99.
+120 Erster Monat99, danach99 monatlich. Ein Abo, keine Testphase. Im Store-Konto kündbar. Einzelstunden separat: eine Stunde90, 10 Stunden99.
 121 Nein. E-PtAi ist kein Medizinprodukt und bietet weder Diagnose noch Behandlung. Bei Gesundheitsproblemen wende dich an deinen Arzt.
 122 Nein. Diese Website verwendet keine Werbe- oder Analyse-Cookies und sammelt keine Gesundheitsdaten. Für App-Daten siehe Datenschutzerklärung.
 123 Türkisch, Englisch, Spanisch, Russisch, Arabisch, Deutsch, Französisch, Portugiesisch, Italienisch, Polnisch, Chinesisch, Japanisch und Indonesisch. Ohne Aufnahme in deiner Sprache kann die Sprachausgabe Englisch verwenden.
 124 Ja, in der App mit separaten Tarifen. Die Rechnung geht an die Organisation.
 125 /Monat
-126 Erster Monat ₺99.99, danach ₺129.99/Monat. Der Erstmonatspreis gilt nur für neue Abonnenten.
+126 Erster Monat99, danach99/Monat. Der Erstmonatspreis gilt nur für neue Abonnenten.
 127 Ein Abo. Keine Testphase. Kostenlos starten, bewegen und Fortschritte verfolgen!
 128 Allgemeine Antworten zu Training und Ernährung
 129 Dein Plan wird jede Woche neu erstellt
@@ -135,7 +135,6 @@
 138 Freie Zeiten eintragen, Kursanfragen bestätigen
 139 Wöchentlicher Check-in und Gewohnheiten mit Zustimmung des Schülers
 140 Mit Schülern in der App chatten
-141 ₺299/Monat
 142 Erster Monat kostenlos
 143 50 aktive Schüler
 144 Alle Funktionen für Fitnesstrainer
@@ -145,7 +144,6 @@
 148 Vitamin-Bar-Bestellungen werden dem Mitgliedskonto belastet
 149 Tagesübersicht und Liste „Wen anrufen?“
 150 Rollen für Verwaltung, Empfang und Trainer
-151 ₺999/Monat
 152 200 aktive Mitglieder
 153 Alle Funktionen für Fitnessstudios
 154 Ein Clip aus der E-PtAi-Übungsbibliothek wird in vom Studio geteilten Plänen verwendet
@@ -168,7 +166,7 @@
 172 Nutzungsbedingungen
 173 Konto löschen
 174 Fitnesstrainer: Schüler, Pläne und Kurse an einem Ort | E-PtAi
-175 Lade als Fitnesstrainer Schüler ein, erstelle und teile Videopläne, verwalte Kurse und Nachrichten in E-PtAi. ₺299/Monat, erster Monat kostenlos.
+175 Lade als Fitnesstrainer Schüler ein, erstelle und teile Videopläne, verwalte Kurse und Nachrichten in E-PtAi.
 176 Seiten
 177 Für Fitnesstrainer
 178 Deine Schüler, Pläne und Kurse an einem Ort.
@@ -182,7 +180,7 @@
 186 Trainerdaten
 187 Anzeigename, Fachgebiet, Stadt und Telefonnummer eingeben.
 188 Tarif
-189 ₺299/Monat, erster Monat kostenlos. Bei der Einrichtung keine Zahlung oder Karte erforderlich.
+189 Bei der Einrichtung keine Zahlung oder Karte erforderlich.
 190 Einladen
 191 Einladungscode und QR-Code für deine Schüler stehen bereit.
 192 Schüler hinzufügen
@@ -250,13 +248,13 @@
 254 Wochenübersicht ansehen, Schülerlisten aus Excel einfügen, als CSV exportieren und WhatsApp-Nachrichten vorbereiten. Link, Code oder QR teilen: hinzugefügte Nummern verbinden sich sofort, unbekannte warten auf Zustimmung. Freigegebene Daten bleiben unter Kontrolle des Schülers.
 255 Preis
 256 Fitnesstrainer-Tarif
-257 Je weitere 50 Schüler +₺299/Monat
+257 Je weitere 50 Schüler
 258 Aktiver Schüler: gültige Mitgliedschaft oder hinzugefügte, noch nicht beigetretene Nummer. Die Rechnung geht an die Organisation.
 259 App herunterladen
 260 Store-Symbole kennzeichnen Plattformen; nutze die Voranmeldung für die Startankündigung.
 261 Kontolöschung
 262 Fitnessstudio: Mitglieder, Einlass, Pläne und Vitamin Bar in einer App | E-PtAi
-263 QR-Einlass, Videopläne, Kurse, Ankündigungen und Vitamin-Bar-Konten für dein Studio in E-PtAi. ₺999/Monat, erster Monat kostenlos.
+263 QR-Einlass, Videopläne, Kurse, Ankündigungen und Vitamin-Bar-Konten für dein Studio in E-PtAi.
 264 Für Fitnessstudios
 265 Dein Studio, deine Mitglieder und deine Bar in einer App.
 266 Einlass, Pläne, Kurse, Ankündigungen und Vitamin-Bar-Konten in derselben E-PtAi-App deiner Mitglieder. Keine separate Studio-App.
@@ -265,7 +263,7 @@
 269 Bei der Registrierung die Rolle Fitnessstudio wählen. Einrichtung in drei Schritten.
 270 Studiodaten
 271 Studioname, Stadt und optional Telefonnummer.
-272 ₺999/Monat, erster Monat kostenlos. Keine Zahlung oder Karte erforderlich.
+272 Keine Zahlung oder Karte erforderlich.
 273 Einladungscode
 274 Code und QR für Mitglieder stehen bereit. Jederzeit erneuerbar; der alte Code wird sofort ungültig.
 275 Mitglieder hinzufügen und betreuen
@@ -356,7 +354,7 @@
 360 Mitgliedschaftsverwaltung in der App
 361 Mitglieder ohne App im Journal führen. Erfasste Zahlung mit Paket verknüpfen, um das Ende zu verlängern; Zuweisung allein ist keine Zahlung. Mitglieder, Eintritte und Zahlungen ohne Gesundheitsdaten als CSV exportieren. Empfang erledigt Einlass und Bestellungen; Preise, Salden, Kasse, Berichte und Export bleiben der Verwaltung vorbehalten.
 362 Studiotarif
-363 Je weitere 200 Mitglieder +₺299/Monat
+363 Je weitere 200 Mitglieder
 364 Aktives Mitglied: gültige Mitgliedschaft oder hinzugefügte, noch nicht beigetretene Nummer. Rechnung an die Organisation.
 367 Anbieter der E-PtAi-App ist Granola Kozmetik Medikal ve Tekstil Sanayi Ticaret Pazarlama Limited Şirketi. Du kannst Konto und Daten jederzeit löschen.
 368 1. In der App löschen (am schnellsten)
@@ -424,3 +422,16 @@
 430 E-PtAi-Seite für Fitnessstudios
 431 KI-Ausführungskontrolle
 432 E-PtAi: Konto- und Datenlöschung
+433 Kamera an. Vector zeigt dir jede Übung zuerst, dann beobachtet, zählt und leitet er dich.
+434 Vector ist der Live-KI-Coach der App. Bei eingeschalteter Kamera sieht und hört er dich. Er zeigt jede Übung zuerst: „Erst zeige ich es dir, dann machst du weiter.“ Danach zählt er deine Wiederholungen, leitet dich an und geht auf dein Wort zur nächsten Übung.
+435 Die Live-Übertragung startet nur mit deiner ausdrücklichen Erlaubnis und lässt sich jederzeit beenden. Vector ist ein KI-Coach, keine echte Person, und gibt keinen medizinischen Rat.
+436 Vector, der KI-Coach-Roboter der App
+437 Starte kostenlos, beweg dich, verfolge deinen Fortschritt!
+438 Live-Lektion mit Vector
+439 Lektion mit Lara oder Lukas
+440 Was ist Vector?
+441 Vector ist der Live-KI-Coach der App. Mit deiner Kamera- und Mikrofonerlaubnis sieht und hört er dich, zeigt jede Übung zuerst und macht dann mit dir weiter. Preise werden vor dem Kauf im App-Store angezeigt.
+442 Jede Mahlzeit im Wochenmenü hat eine Alternative. Deine Tellerfotos ergeben Tages-, Wochen-, Monats- und Jahressummen.
+443 Aktives App-Store-Abo zuerst in den Abonnementeinstellungen des Store-Kontos kündigen. Kontolöschung kündigt es nicht (siehe Abschnitt 5).
+444 Wir speichern keine Kartendaten; Kaufbelege bleiben gemäß dessen Regeln bei deinem App-Store.
+445 ein App-Store-Abo. Kündige separat in den Store-Abonnementeinstellungen, um weitere Gebühren zu vermeiden. Das bleibt auch nach Kontolöschung möglich, da das Abo an das Store-Konto gebunden ist.

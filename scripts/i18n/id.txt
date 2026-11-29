@@ -114,13 +114,13 @@
 117 Ada fitur untuk pelatih dan pusat kebugaran?
 118 Untuk iPhone dan Android.
 119 Mulai gratis. Video gerakan gratis. Tanpa iklan selama 30 hari pertama; setelahnya anggota gratis dapat melihat iklan setelah blok area otot selesai dan kartu di Kemajuan. Video berhadiah opsional membuka AI untuk hari itu. Anggota Pelatih AI tanpa iklan; pelajaran privat AI dijual terpisah.
-120 Bulan pertama ₺99.99, lalu ₺129.99/bulan. Satu langganan, tanpa uji coba. Batalkan di akun toko. Pelajaran terpisah: satu ₺49.90, 10 ₺340.99.
+120 Bulan pertama99, lalu99/bulan. Satu langganan, tanpa uji coba. Batalkan di akun toko. Pelajaran terpisah: satu90, 1099.
 121 Tidak. E-PtAi bukan perangkat medis dan tidak mendiagnosis atau mengobati. Konsultasikan dokter bila ada masalah kesehatan.
 122 Tidak. Situs tanpa kuki iklan atau analitik dan tidak mengumpulkan data kesehatan. Untuk aplikasi lihat Kebijakan Privasi.
 123 Turki, Inggris, Spanyol, Rusia, Arab, Jerman, Prancis, Portugis, Italia, Polandia, Mandarin, Jepang dan Indonesia. Bila rekaman bahasa Anda tidak tersedia, suara dapat berbahasa Inggris.
 124 Ya, dalam aplikasi dengan paket terpisah. Tagihan untuk organisasi.
 125 /bulan
-126 Bulan pertama ₺99.99, lalu ₺129.99/bulan. Harga awal hanya untuk pelanggan baru.
+126 Bulan pertama99, lalu99/bulan. Harga awal hanya untuk pelanggan baru.
 127 Satu langganan, tanpa uji coba. Mulai gratis, bergerak, pantau kemajuan!
 128 Jawaban umum tentang latihan dan nutrisi
 129 Rencana disusun ulang tiap minggu
@@ -135,7 +135,6 @@
 138 Isi waktu luang, setujui permintaan
 139 Evaluasi mingguan dan kebiasaan dengan izin murid
 140 Mengobrol dengan murid dalam aplikasi
-141 ₺299/bulan
 142 Bulan pertama gratis
 143 50 murid aktif
 144 Semua fitur untuk pelatih
@@ -145,7 +144,6 @@
 148 Pesanan Vitamin Bar dibebankan ke akun anggota
 149 Papan hari ini dan daftar “Siapa dihubungi?”
 150 Peran pengelola, resepsionis dan pelatih
-151 ₺999/bulan
 152 200 anggota aktif
 153 Semua fitur untuk pusat kebugaran
 154 Cuplikan pustaka E-PtAi dipakai dalam program yang dibagikan pusat kebugaran
@@ -168,7 +166,7 @@
 172 Ketentuan Penggunaan
 173 Hapus akun
 174 Pelatih: murid, program dan kelas bersama | E-PtAi
-175 Undang murid, buat dan bagikan program video, kelola kelas dan pesan di E-PtAi. ₺299/bulan, bulan pertama gratis.
+175 Undang murid, buat dan bagikan program video, kelola kelas dan pesan di E-PtAi.
 176 Halaman
 177 Untuk pelatih
 178 Murid, program dan kelas di satu tempat.
@@ -182,7 +180,7 @@
 186 Data pelatih
 187 Nama tampilan, spesialisasi, kota dan telepon.
 188 Paket
-189 ₺299/bulan, bulan pertama gratis. Tanpa pembayaran atau kartu saat pengaturan.
+189 Tanpa pembayaran atau kartu saat pengaturan.
 190 Undang
 191 Kode undangan dan QR untuk murid siap.
 192 Tambahkan murid
@@ -250,13 +248,13 @@
 254 Rangkuman mingguan, tempel Excel, ekspor CSV dan pesan WhatsApp. Bagikan tautan, kode atau QR: nomor yang ditambahkan langsung terhubung, asing menunggu. Murid mengendalikan data yang dibagikan.
 255 Harga
 256 Paket Pelatih
-257 Tiap tambahan 50 murid +₺299/bulan
+257 Tiap tambahan 50 murid
 258 Murid aktif: keanggotaan berlaku atau nomor tambahan belum bergabung. Tagihan organisasi.
 259 Unduh aplikasi
 260 Lencana menunjukkan platform; gunakan prapendaftaran untuk pengumuman peluncuran.
 261 Penghapusan akun
 262 Pusat kebugaran: anggota, masuk, program dan Vitamin Bar | E-PtAi
-263 QR masuk, program video, kelas, pengumuman dan akun Vitamin Bar dalam E-PtAi. ₺999/bulan, bulan pertama gratis.
+263 QR masuk, program video, kelas, pengumuman dan akun Vitamin Bar dalam E-PtAi.
 264 Untuk pusat kebugaran
 265 Pusat kebugaran, anggota dan bar dalam aplikasi.
 266 Masuk, program, kelas, pengumuman dan akun bar di E-PtAi milik anggota. Tanpa aplikasi terpisah.
@@ -265,7 +263,7 @@
 269 Pilih Pusat Kebugaran saat daftar. Tiga langkah.
 270 Data pusat kebugaran
 271 Nama, kota dan telepon opsional.
-272 ₺999/bulan, bulan pertama gratis. Tanpa pembayaran atau kartu.
+272 Tanpa pembayaran atau kartu.
 273 Kode undangan
 274 Kode dan QR siap. Perbarui kapan saja; kode lama langsung mati.
 275 Tambah dan pantau anggota
@@ -356,7 +354,7 @@
 360 Catatan keanggotaan dalam aplikasi
 361 Catat anggota tanpa aplikasi. Kaitkan pembayaran ke paket untuk perpanjangan; penetapan bukan pembayaran. CSV anggota, masuk dan pembayaran tanpa kesehatan. Resepsionis urus masuk/pesanan; pengelola harga, saldo, kas, laporan, ekspor.
 362 Paket Pusat Kebugaran
-363 Tiap tambahan 200 anggota +₺299/bulan
+363 Tiap tambahan 200 anggota
 364 Anggota aktif: keanggotaan berlaku atau nomor tambahan belum bergabung. Tagihan organisasi.
 367 Penyedia E-PtAi: Granola Kozmetik Medikal ve Tekstil Sanayi Ticaret Pazarlama Limited Şirketi. Hapus akun dan data kapan saja.
 368 1. Hapus dalam aplikasi (tercepat)
@@ -424,3 +422,16 @@
 430 Halaman pusat kebugaran E-PtAi
 431 Pemeriksaan gerakan AI
 432 Penghapusan akun dan data E-PtAi
+433 Kamera aktif. Vector memperagakan setiap gerakan lebih dulu, lalu mengamati, menghitung, dan memandu Anda.
+434 Vector adalah pelatih AI langsung di aplikasi. Saat kamera aktif, Vector melihat dan mendengar Anda. Setiap gerakan diperagakan lebih dulu: “Saya peragakan dulu, lalu Anda lanjutkan.” Setelah itu Vector menghitung repetisi, memandu Anda, dan lanjut ke gerakan berikutnya saat Anda memintanya.
+435 Siaran langsung hanya dimulai dengan izin tegas Anda dan bisa dihentikan kapan saja. Vector adalah pelatih AI, bukan orang sungguhan, dan tidak memberi nasihat medis.
+436 Vector, robot pelatih AI di aplikasi
+437 Mulai gratis, bergerak, dan pantau kemajuan Anda!
+438 Kelas langsung dengan Vector
+439 Kelas dengan Lara atau Lukas
+440 Apa itu Vector?
+441 Vector adalah pelatih AI langsung di aplikasi. Dengan izin kamera dan mikrofon Anda, Vector melihat dan mendengar Anda, memperagakan setiap gerakan lebih dulu, lalu melanjutkan bersama Anda. Harga ditampilkan di toko aplikasi sebelum pembelian.
+442 Setiap makanan di menu mingguan punya alternatif. Foto piring Anda dijumlahkan menjadi total harian, mingguan, bulanan, dan tahunan.
+443 Batalkan dulu langganan aktif toko aplikasi di pengaturan toko. Menghapus akun tidak membatalkannya (bagian 5).
+444 Kami tak menyimpan data kartu; catatan pembelian tetap di toko aplikasi Anda sesuai aturannya.
+445 langganan toko aplikasi. Batalkan terpisah di pengaturan toko agar tak ditagih lagi. Bisa setelah akun dihapus karena langganan terkait akun toko.

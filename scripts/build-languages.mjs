@@ -29,13 +29,13 @@ function links(html,source,l){return html.replace(/(<a\b[^>]*\bhref=")([^"]+)(")
 function normalize(html,l,f,source){
  html=links(html,source,l);
  if(f===0){
-  html=html.replace(/<section\b[^>]*id="(?:kayitlar|kesfet)"[\s\S]*?<\/section>\s*/g,'');
+  html=html.replace(/<section\b[^>]*id="(?:kayitlar|kesfet|yeni)"[\s\S]*?<\/section>\s*/g,'');
   const c=updates[l];
   const panel=(id,offset)=>`<section class="sec pg ctr" id="${id}"><div class="pg-text"><h2 class="rv">${esc(c[offset])}</h2></div><div class="pg-vis free"><ul class="rows rv">${c.slice(offset+1,offset+4).map(t=>`<li>${esc(t)}</li>`).join('')}</ul></div></section>`;
-  html=html.replace(/<section\b(?=[^>]*id="sosyal")/,panel('kayitlar',0)+panel('kesfet',4)+'\n<section');
+  html=html.replace(/<section\b(?=[^>]*id="sosyal")/,panel('yeni',8)+panel('kayitlar',0)+panel('kesfet',4)+'\n<section');
  }
- html=html.replace(/<link\b[^>]*(?:rel="canonical"|hreflang="[^"]+"|href="\/assets\/languages.css")[^>]*>\s*/g,'');
- html=html.replace('</head>',`<link rel="canonical" href="${base+routes[l][f]}">\n${alternatives(f)}\n<link rel="stylesheet" href="/assets/languages.css">\n</head>`);
+ html=html.replace(/<link\b[^>]*(?:rel="canonical"|hreflang="[^"]+"|href="\/assets\/languages.css(?:\?[^"]*)?")[^>]*>\s*/g,'');
+ html=html.replace('</head>',`<link rel="canonical" href="${base+routes[l][f]}">\n${alternatives(f)}\n<link rel="stylesheet" href="/assets/languages.css?v=2911">\n</head>`);
  html=html.replace(/<html\b[^>]*>/,`<html lang="${l}" dir="${l==='ar'?'rtl':'ltr'}">`);
  let label=extras[l]?.[0]||({tr:'Dil',en:'Language',es:'Idioma',ru:'Язык',ar:'اللغة'})[l];
  html=html.replace(/<!-- languages -->|<nav\b(?=[^>]*(?:class="langs"|aria-label="(?:Language|Dil|Idioma|Язык|اللغة)"))[^>]*>[\s\S]*?<\/nav>/g,navigation(l,f,label));
@@ -48,7 +48,7 @@ if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.ur
   const rows=fs.readFileSync(`scripts/i18n/${l}.txt`,'utf8').trim().split(/\r?\n/);
   const map=new Map(rows.map(row=>{const m=row.match(/^(\d+) (.+)$/);if(!m)throw Error(row);return [Number(m[1]),m[2]];}));
   const extra=extras[l];
-  function translate(s){const word=common.keys.indexOf(s);if(word>=0)return esc(common[l][word]);if(invariant(s))return s;const i=keys.indexOf(s);if(!map.has(i))throw Error(`${l}: missing ${i}: ${s}`);return esc(map.get(i));}
+  function translate(s){s=s.replace(/EPtAi/g,'E-PtAi');const word=common.keys.indexOf(s);if(word>=0)return esc(common[l][word]);if(invariant(s))return s;const i=keys.indexOf(s);if(!map.has(i))throw Error(`${l}: missing ${i}: ${s}`);return esc(map.get(i));}
   for(const [i,source] of sourceFiles.entries()){
    const f=i===3?5:i;
    let html=transform(fs.readFileSync(source,'utf8'),translate);
@@ -59,14 +59,14 @@ if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.ur
    html=html.replace(/(<meta property="og:locale" content=")en_US/,`$1${({de:'de_DE',fr:'fr_FR',pt:'pt_PT',it:'it_IT',pl:'pl_PL',zh:'zh_CN',ja:'ja_JP',id:'id_ID'})[l]}`);
    html=html.replace(/(<p class="note cap-n">)[\s\S]*?(<\/p>)/,'$1'+esc(extra[7])+'$2');
    html=html.replace(' · Privacy Policy: e-ptai.com/privacy',' · '+map.get(165)+': e-ptai.com/privacy');
-   html=normalize(html,l,f,source);
+   html=normalize(html,l,f,source).replace(/E-PtAi/g,'EPtAi');
    const file=fileFor(routes[l][f]);fs.mkdirSync(file.slice(0,file.lastIndexOf('/')),{recursive:true});fs.writeFileSync(file,html);
   }
   for(const f of [3,4]){
    const title=translate(f===3?'Privacy Policy':'Terms of Use');
-   const html=`<!doctype html>\n<html lang="${l}" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${title} | E-PtAi</title><link rel="icon" href="/assets/img/icon-64.png"><link rel="stylesheet" href="/assets/legal.css"></head><body><header><a class="brand" href="/${l}/">E-<span>PtAi</span></a><!-- languages --></header><main><h1>${title}</h1><p>${esc(extra[1])}</p><p><a href="${routes.en[f]}" lang="en">${esc(extra[2])}</a></p></main><footer><a href="/${l}/">${translate('Home')}</a><a href="${routes[l][5]}">${translate('Delete Account')}</a><a href="mailto:destek@e-ptai.com" dir="ltr">destek@e-ptai.com</a><a href="https://wa.me/905303648925" dir="ltr">WhatsApp +90 530 364 89 25</a></footer></body></html>`;
+   const html=`<!doctype html>\n<html lang="${l}" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${title} | E-PtAi</title><link rel="icon" href="/assets/img/icon-64.png"><link rel="stylesheet" href="/assets/legal.css"></head><body><header><a class="brand" href="/${l}/">EPt<span>Ai</span></a><!-- languages --></header><main><h1>${title}</h1><p>${esc(extra[1])}</p><p><a href="${routes.en[f]}" lang="en">${esc(extra[2])}</a></p></main><footer><a href="/${l}/">${translate('Home')}</a><a href="${routes[l][5]}">${translate('Delete Account')}</a><a href="mailto:destek@e-ptai.com" dir="ltr">destek@e-ptai.com</a><a href="https://wa.me/905303648925" dir="ltr">WhatsApp +90 530 364 89 25</a></footer></body></html>`;
    // The binding English link deliberately stays English.
-   const final=normalize(html,l,f,fileFor(routes[l][f])).replace(`<a href="${routes[l][f]}" lang="en">`,`<a href="${routes.en[f]}" lang="en">`);
+   const final=normalize(html,l,f,fileFor(routes[l][f])).replace(/E-PtAi/g,'EPtAi').replace(`<a href="${routes[l][f]}" lang="en">`,`<a href="${routes.en[f]}" lang="en">`);
    fs.mkdirSync(fileFor(routes[l][f]).replace(/\/index.html$/,''),{recursive:true});fs.writeFileSync(fileFor(routes[l][f]),final);
   }
  }

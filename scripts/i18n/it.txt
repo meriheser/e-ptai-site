@@ -114,13 +114,13 @@
 117 Ci sono offerte per allenatori e palestre?
 118 Per iPhone e Android.
 119 Inizia gratis. I video sono gratuiti. Nessuna pubblicità nei primi 30 giorni; poi i membri gratuiti possono vedere un annuncio al termine di un blocco muscolare e una scheda in Progressi. Un video premiato facoltativo apre l’IA per il giorno. Nessun annuncio per Coach IA; lezioni individuali IA vendute a parte.
-120 Primo mese ₺99.99, poi ₺129.99 al mese. Un abbonamento, nessuna prova. Annulla nell’account dello store. Lezioni separate: una ₺49.90, 10 ₺340.99.
+120 Primo mese99, poi99 al mese. Un abbonamento, nessuna prova. Annulla nell’account dello store. Lezioni separate: una90, 1099.
 121 No. E-PtAi non è un dispositivo medico e non offre diagnosi o cure. Rivolgiti al medico per problemi di salute.
 122 No. Nessun cookie pubblicitario o analitico né dati sanitari qui. Per l’app consulta l’informativa privacy.
 123 Turco, inglese, spagnolo, russo, arabo, tedesco, francese, portoghese, italiano, polacco, cinese, giapponese e indonesiano. Senza registrazioni nella tua lingua, la voce può essere inglese.
 124 Sì, nell’app con piani separati. Fattura all’organizzazione.
 125 /mese
-126 Primo mese ₺99.99, poi ₺129.99/mese. Prezzo iniziale solo per nuovi abbonati.
+126 Primo mese99, poi99/mese. Prezzo iniziale solo per nuovi abbonati.
 127 Un abbonamento, nessuna prova. Inizia gratis, muoviti e segui i progressi!
 128 Risposte generali su allenamento e alimentazione
 129 Piano ricostruito ogni settimana
@@ -135,7 +135,6 @@
 138 Inserisci disponibilità, approva richieste
 139 Verifica settimanale e abitudini con consenso dell’allievo
 140 Chatta con l’allievo nell’app
-141 ₺299/mese
 142 Primo mese gratis
 143 50 allievi attivi
 144 Tutte le funzioni per allenatori
@@ -145,7 +144,6 @@
 148 Ordini Vitamin Bar addebitati al conto del membro
 149 Pannello del giorno e lista “Chi chiamare?”
 150 Ruoli responsabile, reception e allenatore
-151 ₺999/mese
 152 200 membri attivi
 153 Tutte le funzioni per palestre
 154 Video della libreria E-PtAi usato nei programmi condivisi dalla palestra
@@ -168,7 +166,7 @@
 172 Condizioni d’uso
 173 Elimina account
 174 Allenatore: allievi, programmi e lezioni insieme | E-PtAi
-175 Invita allievi, crea e condividi programmi video, gestisci lezioni e messaggi su E-PtAi. ₺299/mese, primo mese gratis.
+175 Invita allievi, crea e condividi programmi video, gestisci lezioni e messaggi su E-PtAi.
 176 Pagine
 177 Per allenatori
 178 Allievi, programmi e lezioni nello stesso posto.
@@ -182,7 +180,7 @@
 186 Dati allenatore
 187 Inserisci nome visualizzato, specialità, città e telefono.
 188 Piano
-189 ₺299/mese, primo mese gratis. Nessun pagamento o carta alla configurazione.
+189 Nessun pagamento o carta alla configurazione.
 190 Invita
 191 Codice e QR d’invito per gli allievi sono pronti.
 192 Aggiungi allievi
@@ -250,13 +248,13 @@
 254 Riepilogo settimanale, liste da Excel, export CSV e messaggio WhatsApp. Condividi link, codice o QR: numeri aggiunti subito connessi, sconosciuti in attesa. L’allievo controlla i dati condivisi.
 255 Prezzo
 256 Piano Allenatore
-257 Ogni 50 allievi aggiuntivi +₺299/mese
+257 Ogni 50 allievi aggiuntivi
 258 Allievo attivo: iscrizione valida o numero aggiunto non ancora iscritto. Fattura all’organizzazione.
 259 Scarica l’app
 260 I simboli indicano le piattaforme; usa la preiscrizione per l’annuncio del lancio.
 261 Eliminazione account
 262 Palestra: membri, ingressi, programmi e Vitamin Bar in un’app | E-PtAi
-263 QR d’ingresso, programmi video, corsi, avvisi e conti Vitamin Bar su E-PtAi. ₺999/mese, primo mese gratis.
+263 QR d’ingresso, programmi video, corsi, avvisi e conti Vitamin Bar su E-PtAi.
 264 Per palestre
 265 Palestra, membri e bar in un’app.
 266 Ingressi, programmi, corsi, avvisi e conti bar nella stessa E-PtAi dei membri. Nessuna app separata.
@@ -265,7 +263,7 @@
 269 Scegli Palestra all’iscrizione. Tre passaggi.
 270 Dati palestra
 271 Nome, città e telefono facoltativo.
-272 ₺999/mese, primo mese gratis. Nessun pagamento o carta richiesti.
+272 Nessun pagamento o carta richiesti.
 273 Codice d’invito
 274 Codice e QR pronti. Rinnovabili sempre; quello vecchio smette subito di funzionare.
 275 Aggiungi e segui i membri
@@ -356,7 +354,7 @@
 360 Registri iscrizioni nell’app
 361 Registra membri senza app. Collega un pagamento al pacchetto per estendere la scadenza; assegnare non è pagare. CSV senza salute per membri, ingressi e pagamenti. Reception gestisce ingressi e ordini; responsabile prezzi, saldi, cassa, rapporti ed export.
 362 Piano Palestra
-363 Ogni 200 membri aggiuntivi +₺299/mese
+363 Ogni 200 membri aggiuntivi
 364 Membro attivo: iscrizione valida o numero aggiunto non ancora iscritto. Fattura all’organizzazione.
 367 E-PtAi è fornita da Granola Kozmetik Medikal ve Tekstil Sanayi Ticaret Pazarlama Limited Şirketi. Puoi eliminare account e dati quando vuoi.
 368 1. Elimina nell’app (più rapido)
@@ -424,3 +422,16 @@
 430 Pagina palestre E-PtAi
 431 Controllo dei gesti IA
 432 Eliminazione account e dati E-PtAi
+433 Fotocamera attiva. Vector ti mostra prima ogni esercizio, poi ti osserva, conta e ti guida.
+434 Vector è il coach IA dal vivo dell’app. Con la fotocamera attiva ti vede e ti sente. Mostra prima ogni esercizio: «Prima te lo mostro io, poi continui tu.» Poi conta le ripetizioni, ti guida e passa all’esercizio successivo quando glielo dici.
+435 La trasmissione dal vivo parte solo con il tuo consenso esplicito e puoi fermarla in qualsiasi momento. Vector è un coach IA, non una persona reale, e non dà consigli medici.
+436 Vector, il robot coach IA dell’app
+437 Inizia gratis, muoviti e segui i tuoi progressi!
+438 Lezione dal vivo con Vector
+439 Lezione con Lara o Lukas
+440 Che cos’è Vector?
+441 Vector è il coach IA dal vivo dell’app. Con il permesso per fotocamera e microfono ti vede e ti sente, mostra prima ogni esercizio e poi continua con te. I prezzi sono indicati nello store delle app prima dell’acquisto.
+442 Ogni pasto del menu settimanale ha un’alternativa. Le foto dei tuoi piatti formano totali giornalieri, settimanali, mensili e annuali.
+443 Annulla prima l’abbonamento attivo dello store delle app nelle impostazioni dello store. Eliminare l’account non lo annulla (sezione 5).
+444 Non conserviamo dati carta; gli acquisti restano presso il tuo store delle app secondo le sue regole.
+445 un abbonamento dello store delle app. Annullalo separatamente nello store per evitare addebiti. Puoi farlo anche dopo l’eliminazione, essendo legato all’account dello store.
