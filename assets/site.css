@@ -51,16 +51,11 @@ b{font-weight:800}
 
 /* intro: the logo, once */
 .intro{display:none}
-.js:not(.no-intro):not(.still) .intro{position:fixed;inset:0;z-index:100;display:grid;place-items:center;background:#000;pointer-events:none;overflow:hidden;animation:intro-out .5s var(--ease) 2.3s forwards}
-.intro-burst,.intro-line{position:absolute;left:50%;top:50%;pointer-events:none}
-.intro-burst{width:140vmax;height:140vmax;margin:-70vmax 0 0 -70vmax;background:radial-gradient(circle,rgba(var(--cyc),.55) 0,rgba(var(--cyc),.12) 18%,transparent 45%);opacity:0;animation:intro-burst 2.3s var(--ease) .2s both}
-.intro-line{width:120vw;height:2px;margin:-1px 0 0 -60vw;background:linear-gradient(90deg,transparent,rgba(var(--cyc),1),#fff,rgba(var(--cyc),1),transparent);transform:scaleX(0);animation:intro-line 1.4s var(--ease) .9s both}
-.intro-logo{position:relative;z-index:1;display:inline-flex;align-items:center;gap:.3em;font-size:clamp(2.6rem,1.8rem + 4vw,5rem);font-weight:800;letter-spacing:-.03em;filter:drop-shadow(0 0 24px rgba(var(--cyc),.6));animation:intro-logo 2.8s cubic-bezier(.2,.7,.2,1) both}
+.js:not(.no-intro):not(.still) .intro{position:fixed;inset:0;z-index:100;display:grid;place-items:center;background:#000;pointer-events:none;animation:intro-out .5s ease 2.9s forwards}
+.intro-logo{display:inline-flex;align-items:center;gap:.3em;font-size:clamp(2.6rem,1.8rem + 4vw,5rem);font-weight:800;letter-spacing:-.03em;opacity:0;animation:intro-logo 3s ease-in-out both}
 .intro-logo img{width:1.2em;height:1.2em}
 .intro-logo .word{font-size:inherit}
-@keyframes intro-logo{0%{opacity:0;transform:scale(2.4);filter:blur(18px) drop-shadow(0 0 0 rgba(var(--cyc),0))}30%{opacity:1;transform:scale(1);filter:blur(0) drop-shadow(0 0 40px rgba(var(--cyc),.9))}70%{opacity:1;transform:scale(1.04);filter:blur(0) drop-shadow(0 0 24px rgba(var(--cyc),.6))}100%{opacity:0;transform:scale(1.5);filter:blur(6px) drop-shadow(0 0 60px rgba(var(--cyc),1))}}
-@keyframes intro-burst{0%{opacity:0;transform:scale(.2)}35%{opacity:1}100%{opacity:0;transform:scale(1.2)}}
-@keyframes intro-line{0%{transform:scaleX(0);opacity:1}60%{transform:scaleX(1);opacity:1}100%{transform:scaleX(1);opacity:0}}
+@keyframes intro-logo{0%{opacity:0;transform:scale(.97)}40%,63%{opacity:1;transform:scale(1)}100%{opacity:0;transform:scale(1)}}
 @keyframes intro-out{to{opacity:0;visibility:hidden}}
 
 /* page frames: without script a normal vertical page, with script one page per screen, side by side */
