@@ -35,7 +35,7 @@ function normalize(html,l,f,source){
   html=html.replace(/<section\b(?=[^>]*id="sosyal")/,panel('yeni',8)+panel('kayitlar',0)+panel('kesfet',4)+'\n<section');
  }
  html=html.replace(/<link\b[^>]*(?:rel="canonical"|hreflang="[^"]+"|href="\/assets\/languages.css(?:\?[^"]*)?")[^>]*>\s*/g,'');
- html=html.replace('</head>',`<link rel="canonical" href="${base+routes[l][f]}">\n${alternatives(f)}\n<link rel="stylesheet" href="/assets/languages.css?v=2911">\n</head>`);
+ html=html.replace('</head>',`<link rel="canonical" href="${base+routes[l][f]}">\n${alternatives(f)}\n<link rel="stylesheet" href="/assets/languages.css?v=1912">\n</head>`);
  html=html.replace(/<html\b[^>]*>/,`<html lang="${l}" dir="${l==='ar'?'rtl':'ltr'}">`);
  let label=extras[l]?.[0]||({tr:'Dil',en:'Language',es:'Idioma',ru:'Язык',ar:'اللغة'})[l];
  html=html.replace(/<!-- languages -->|<nav\b(?=[^>]*(?:class="langs"|aria-label="(?:Language|Dil|Idioma|Язык|اللغة)"))[^>]*>[\s\S]*?<\/nav>/g,navigation(l,f,label));

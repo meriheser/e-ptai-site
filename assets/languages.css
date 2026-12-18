@@ -1,15 +1,14 @@
-/* A native disclosure keeps every language available without crowding the header. */
+/* Language menu: a native disclosure, so every language stays available without crowding the header. Black glass, white type. */
 .language-menu{position:relative;font-family:inherit;font-size:.875rem;color:inherit;z-index:30;max-width:100%}
-.language-menu summary{display:flex;align-items:center;gap:8px;min-height:44px;padding:8px 12px;border:1px solid rgba(0,245,122,.3);border-radius:12px;cursor:pointer;list-style:none;background:#08130d;color:#eef9fa}
+.language-menu summary{display:flex;align-items:center;gap:8px;min-height:44px;padding:8px 16px;border-radius:999px;cursor:pointer;list-style:none;background:rgba(10,10,10,.6);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:inset 0 0 0 1px rgba(255,255,255,.18);color:#fff;font-weight:700;transition:box-shadow .2s}
+.language-menu summary:hover{box-shadow:inset 0 0 0 1px rgba(255,255,255,.5)}
 .language-menu summary::-webkit-details-marker{display:none}
-.language-menu .langs{position:absolute;inset-inline-end:0;top:calc(100% + 6px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;width:min(340px,calc(100vw - 32px));padding:8px;margin:0;background:#08130d;border:1px solid rgba(0,245,122,.3);border-radius:14px;box-shadow:0 8px 30px #000a;max-height:70svh;overflow:auto}
+.language-menu .langs{position:absolute;inset-inline-end:0;top:calc(100% + 8px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px;width:min(340px,calc(100vw - 32px));padding:8px;margin:0;background:rgba(8,8,8,.92);-webkit-backdrop-filter:blur(22px);backdrop-filter:blur(22px);border-radius:22px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.16),0 30px 60px -20px #000}
 .language-menu:not([open]) .langs{display:none}
-.language-menu .langs a{display:flex;align-items:center;justify-content:flex-start;min-width:0;min-height:44px;padding:6px 10px;margin:0;border-radius:8px;color:#b4cdd1;text-decoration:none;overflow-wrap:anywhere;font-size:.875rem}
-.language-menu .langs a:hover,.language-menu .langs a[aria-current]{color:#7dffb8;background:rgba(0,245,122,.12)}
-.language-menu :focus-visible{outline:3px solid #7dffb8;outline-offset:2px}
-/* Long translations stay readable in the existing horizontal page flow. */
-.js .hero,.js .sec,.js .foot{overflow-y:auto;overscroll-behavior-y:contain}
+.language-menu .langs a{display:flex;align-items:center;justify-content:flex-start;min-width:0;min-height:44px;padding:6px 12px;margin:0;border-radius:14px;color:rgba(255,255,255,.66);text-decoration:none;overflow-wrap:anywhere;font-size:.875rem}
+.language-menu .langs a:hover,.language-menu .langs a[aria-current]{color:#fff;background:rgba(255,255,255,.1)}
+.language-menu :focus-visible{outline:2px solid #fff;outline-offset:2px}
+/* Long translations stay inside their page; the safety net scrolls without a bar. */
+.js .hero,.js .sec,.js .foot{overflow-y:auto;overscroll-behavior-y:contain;scrollbar-width:none}
+.js .hero::-webkit-scrollbar,.js .sec::-webkit-scrollbar,.js .foot::-webkit-scrollbar{display:none}
 .pp h1,.pp h2,.pp h3,.pp p{overflow-wrap:anywhere}
-/* Vector card in the lessons section (29.11.2026). */
-.vec{margin:0;padding:clamp(6px,2.5%,14px);border-radius:28px;width:min(100cqw,calc(100cqh * 1.25),520px);aspect-ratio:600/480;box-sizing:border-box}
-.vec img{display:block;width:100%;height:100%;object-fit:contain;border-radius:20px}

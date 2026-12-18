@@ -296,9 +296,9 @@
     var hs = $('#hs'); if (!hs) return;
     var panels = $$('.hero,.sec,.foot', hs), cur = 0, last = 0, line = $('.scrollbar');
     var nav = document.createElement('nav'); nav.className = 'pager'; nav.setAttribute('aria-label', document.title);
-    nav.innerHTML = '<button type="button" class="pg-prev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><span class="pg-n" aria-live="polite"></span><button type="button" class="pg-auto"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="ic-pause" d="M8 5v14M16 5v14"/><path class="ic-play" d="M8 5l11 7-11 7z"/></svg></button><button type="button" class="pg-next"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>';
+    nav.innerHTML = '<span class="pg-ring halka" data-rings="1" aria-hidden="true"></span><button type="button" class="pg-prev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><span class="pg-n" aria-live="polite"></span><button type="button" class="pg-auto"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="ic-pause" d="M8 5v14M16 5v14"/><path class="ic-play" d="M8 5l11 7-11 7z"/></svg></button><button type="button" class="pg-next"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>';
     document.body.appendChild(nav);
-    var pv = $('.pg-prev', nav), nx = $('.pg-next', nav), num = $('.pg-n', nav);
+    var ringEl = $('.pg-ring', nav), pv = $('.pg-prev', nav), nx = $('.pg-next', nav), num = $('.pg-n', nav);
     pv.setAttribute('aria-label', $('.arrow.prev').getAttribute('aria-label'));
     nx.setAttribute('aria-label', $('.arrow.next').getAttribute('aria-label'));
     // Pictures load for the page on screen and the next three; the first screen stays light.
@@ -308,6 +308,7 @@
       num.textContent = (cur + 1) + ' / ' + panels.length;
       root.dataset.pg = cur;
       pv.disabled = cur === 0; nx.disabled = cur === panels.length - 1;
+      if (window.EPHalka) EPHalka.set(ringEl, [(cur + 1) / panels.length]);
       if (line) line.style.transform = 'scaleX(' + ((cur + 1) / panels.length).toFixed(3) + ')';
     }
     function to(i) {
