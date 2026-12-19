@@ -221,7 +221,7 @@
 227 Lista di chi non spunta il programma da tempo; prepara un messaggio con un tocco. Solo spunte del programma, non dati sanitari.
 228 Allievi in numeri
 229 Attivi e sospesi negli ultimi 7 o 30 giorni e occupazione corsi.
-230 Monitoraggio: verifica, questionario, abitudini, compiti
+230 Verifica, questionario, abitudini e compiti
 231 Scheda “Monitoraggio” nell’app. Nessun prezzo, pagamento o commissione.
 232 Verifica settimanale
 233 Quattro domande settimanali da 1 a 5 su energia, sonno, stress e adesione, nota facoltativa. Numero e media visibili solo con consenso.

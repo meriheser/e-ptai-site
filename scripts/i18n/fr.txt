@@ -256,7 +256,7 @@
 262 Salle : membres, entrées, programmes et Vitamin Bar dans une app | E-PtAi
 263 QR d’entrée, programmes vidéo, cours, annonces et compte Vitamin Bar pour votre salle avec E-PtAi.
 264 Pour les salles
-265 Votre salle, vos membres et votre bar dans une app.
+265 Votre salle, vos membres, votre bar : une app.
 266 Entrées, programmes, cours, annonces et comptes Vitamin Bar dans la même E-PtAi que vos membres. Pas d’app séparée.
 267 Vous travaillez en individuel ? Consultez la page Coachs.
 268 Configurez la salle

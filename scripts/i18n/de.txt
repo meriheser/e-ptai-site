@@ -221,7 +221,7 @@
 227 Liste von Schülern, die lange keinen Plan abgehakt haben; Nachricht mit einem Tipp vorbereiten. Nur Planmarkierungen werden ausgewertet, keine Gesundheitsdaten.
 228 Schüler in Zahlen
 229 Aktive und pausierte Schüler in den letzten 7 oder 30 Tagen sowie Kursauslastung.
-230 Schülerbetreuung: Check-in, Umfrage, Gewohnheiten, Aufgaben
+230 Schüler: Check-in, Umfrage, Routinen, Aufgaben
 231 Unter „Betreuung“ in der App. Keine Preise, Zahlungen oder Provisionen.
 232 Wöchentlicher Check-in
 233 Wöchentlich vier Fragen mit 1 bis 5 bewerten: Energie, Schlaf, Stress, Plantreue; optional eine Notiz. Du siehst Anzahl und Durchschnitt dieser Woche nur mit Zustimmung.
@@ -256,7 +256,7 @@
 262 Fitnessstudio: Mitglieder, Einlass, Pläne und Vitamin Bar in einer App | E-PtAi
 263 QR-Einlass, Videopläne, Kurse, Ankündigungen und Vitamin-Bar-Konten für dein Studio in E-PtAi.
 264 Für Fitnessstudios
-265 Dein Studio, deine Mitglieder und deine Bar in einer App.
+265 Dein Studio, Mitglieder und Bar in einer App.
 266 Einlass, Pläne, Kurse, Ankündigungen und Vitamin-Bar-Konten in derselben E-PtAi-App deiner Mitglieder. Keine separate Studio-App.
 267 Du arbeitest im Einzeltraining? Zur Seite für Fitnesstrainer.
 268 Studio einrichten
@@ -276,7 +276,7 @@
 282 Um +30 Tage verlängern. Für 7 bis 60 Tage pausieren (maximal 90 Tage im Jahr); Einlass und Kurse bleiben währenddessen gesperrt.
 283 Tagesdashboard
 284 Vier Zahlen: heutige Eintritte, heute endende Mitgliedschaften, Bestellungen, offene Bestätigungen. Antippen öffnet die Liste. „Wen anrufen?“ zeigt lange Abwesende und in 7 Tagen endende Mitgliedschaften. Nur Lesezugriff; Anrufe und Nachrichten entscheidest du.
-285 Mitgliedschaftspakete, Interessenten und Aufzeichnungen
+285 Pakete, Interessenten und Aufzeichnungen
 286 Kleine Werkzeuge für den Studioalltag. Zahlung im Studio; die App kassiert nicht.
 287 Mitgliedschaftspakete und Verlängerung
 288 Paketname, Tage und Preis eingeben. Zuweisung verlängert das Ende. Zahlungen als bar, Karte oder Überweisung erfassen; keine Zahlung oder Kartendaten in der App. In 7 Tagen endende Pakete stehen auf der Verlängerungsliste; App-Benachrichtigung möglich.

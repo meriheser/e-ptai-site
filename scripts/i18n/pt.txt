@@ -221,7 +221,7 @@
 227 Lista de alunos sem marcar o programa há muito; prepare mensagem com um toque. Só marcas do programa, sem dados de saúde.
 228 Alunos em números
 229 Ativos e suspensos nos últimos 7 ou 30 dias e ocupação das aulas.
-230 Acompanhamento: balanço, questionário, hábitos e tarefas
+230 Aluno: balanço, questionário, hábitos, tarefas
 231 Separador “Acompanhamento” na app. Sem preço, pagamento ou comissão.
 232 Balanço semanal
 233 Quatro perguntas semanais de 1 a 5: energia, sono, stress e adesão; nota opcional. Quantidade e média visíveis com autorização apenas.
