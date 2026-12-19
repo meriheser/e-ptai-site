@@ -1,0 +1,20 @@
+/* EPtAi TEK YAZI STANDARDI (sahip 19.12 KESİN). Referans: aikoc-ders-ici.html (Squat ders içi ekranı).
+   Her _oneri sayfası bunu ve eptai-yazi.js'i bağlar; sayfa içinde ayrı font ya da neon tanımlanmaz.
+   Uygulama karşılığı: fitlife-app components/r3/ui.tsx (Tx) + theme.tsx. */
+/* Site kopyasi: yalniz font kaynagi farkli (sitenin kendi Manrope dosyalari). Kaynak: onay-1112/_oneri/eptai-yazi.css */
+@font-face{font-family:M;src:url(/assets/fonts/manrope-latin.woff2) format("woff2");font-weight:200 800;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:M;src:url(/assets/fonts/manrope-latin-ext.woff2) format("woff2");font-weight:200 800;font-display:swap;unicode-range:U+0100-0130,U+0132-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:M;src:url(/assets/fonts/manrope-cyrillic.woff2) format("woff2");font-weight:200 800;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+:root{
+  --yazi-aile:M,sans-serif;
+  --neon-ana:0 0 1px rgba(255,255,255,.85),0 0 6px rgba(255,255,255,.45),0 0 16px rgba(255,255,255,.22); /* başlık, ana beyaz yazı */
+  --neon-ikincil:0 0 4px rgba(255,255,255,.16);  /* küçük 600 alt satır: dengeli, başlıkla yarışmaz */
+  --murekkep:#0A0A0C;                             /* beyaz tema: ışıma yok, net koyu */
+  --ara-buyuk:1.5px;                              /* küçük BÜYÜK HARF etiketler (SET 2/3, KOÇ) */
+  --ara-baslik:.2px;                              /* 20 px üstü 800 başlık */
+}
+body{font-family:var(--yazi-aile)}
+/* YÖN VE GERİ OKU (sahip 19.12 KESİN, global-kilit.css data-yd neon): eptai-yazi.js okları .yon-ok ile işaretler. Düz/soluk ok yok. */
+:root{--yon-neon:#F4F8FF;--yon-isik:drop-shadow(0 0 2px rgba(235,244,255,.8)) drop-shadow(0 0 6px rgba(235,244,255,.45))}
+svg.yon-ok{stroke:var(--yon-neon)!important;color:var(--yon-neon)!important;filter:var(--yon-isik)!important;opacity:1!important}
+svg.yon-ok.acik{stroke:var(--murekkep)!important;color:var(--murekkep)!important;filter:none!important}
