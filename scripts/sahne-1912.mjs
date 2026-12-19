@@ -8,11 +8,11 @@ import {normalize} from './build-languages.mjs';
 const V='1912c', A='/assets/img/app/', S='/assets/video/sahne/', H='/assets/video/hareket/';
 const VA='muted loop playsinline preload="none" disablepictureinpicture aria-hidden="true" tabindex="-1"';
 const video=(dir,n,w,h)=>`<video ${VA} width="${w}" height="${h}" poster="${dir+n}.webp"><source src="${dir+n}.mp4" type="video/mp4"></video>`;
-// One showcase item. "planim" = app screen in a phone, "V:karsilama" = video in a phone, "v:kamp-celik" = 3:4 video card.
+// One showcase item. "planim" = app screen in a phone, "V:aikoc-ders" = video in a phone, "v:kamp-celik" = 3:4 video card.
 // "@1" ties the item to tab pane 1 of its scene.
 function item(spec,i,alt){
  const [name,pane]=spec.split('@'), st=` style="--i:${i};--a:${Math.abs(i)}"`+(pane?` data-p="${pane}"`:'');
- if(name.startsWith('V:'))return `<figure class="tel"${st}>${video(S,name.slice(2),720,1280)}</figure>`;
+ if(name.startsWith('V:'))return `<figure class="tel"${st}>${video(S,name.slice(2),720,1558)}</figure>`;
  if(name.startsWith('v:'))return `<figure class="kart"${st}>${video(S,name.slice(2),600,800)}</figure>`;
  return `<figure class="tel"${st}><img src="${A+name}.webp" width="750" height="1624" loading="lazy" decoding="async" alt="${alt}"></figure>`;
 }
@@ -51,9 +51,9 @@ function patch(html,file){
  const sample=must(html,/<div class="tx mb"[^>]*>[\s\S]*?<p class="note[^"]*">([^<]+)<\/p>/)[1];
  html=html.replace(hero,()=>`<section class="hero"><div class="h-pin">
 <video class="h-bg h-bg-d" ${VA} width="1280" height="720" poster="${S}vitrin-band.webp"><source src="${S}vitrin-band.mp4" type="video/mp4"></video>
-<video class="h-bg h-bg-m" ${VA} width="720" height="1280" poster="${S}karsilama.webp"><source src="${S}karsilama.mp4" type="video/mp4"></video>
+<video class="h-bg h-bg-m" ${VA} width="720" height="1558" poster="${S}aikoc-kamera.webp"><source src="${S}aikoc-kamera.mp4" type="video/mp4"></video>
 <div class="hero-text">${h1}${lead}${get}</div>
-${fan(['planim','ozet','V:karsilama','oynat','beslenme'],'',' h-fan')}
+${fan(['planim','ozet','V:aikoc-ders','oynat','beslenme'],'',' h-fan')}
 <div class="hero-alt">${sub}<p class="note">${sample}</p></div>
 </div></section>`);
  html=html.replace('<div class="bar-r">',()=>`<div class="bar-r"><a class="bar-cta" href="#haber-ver">${cta}</a>`);
