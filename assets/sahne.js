@@ -53,7 +53,7 @@
   var hs = all('h1, .bas'), rng = d.createRange();
   function textW(h) { rng.selectNodeContents(h); return rng.getBoundingClientRect().width; }
   function fit() {
-    var floor = wide.matches ? 26 : 21;
+    var floor = wide.matches ? 26 : 13;
     hs.forEach(function (h) {
       h.classList.remove('sar'); h.style.fontSize = '';
       var w = h.clientWidth, s = parseFloat(getComputedStyle(h).fontSize);
@@ -62,7 +62,7 @@
       s = Math.max(fl, Math.floor(s * w / textW(h)));
       h.style.fontSize = s + 'px';
       while (textW(h) > w && s > fl) h.style.fontSize = --s + 'px';
-      if (textW(h) > w) h.classList.add('sar');
+      if (textW(h) > w) { h.classList.add('sar'); if (!wide.matches) h.style.fontSize = '18px'; } // too long even at the floor: two readable lines
     });
   }
   fit(); addEventListener('resize', fit); addEventListener('load', fit);
@@ -88,8 +88,12 @@
     all('.sec').forEach(function (s) { sio.observe(s); });
   }
 
-  // Desktop hero: scroll progress 0..1 drives the pinned scene (CSS reads --p).
   var hero = d.querySelector('.hero');
+  // The top bar turns solid once content scrolls under it, so no heading shows half-cut behind it.
+  function bar() { root.classList.toggle('kay', wide.matches && hero ? hero.getBoundingClientRect().bottom <= innerHeight + 1 : scrollY > 24); }
+  addEventListener('scroll', bar, { passive: true }); addEventListener('resize', bar); bar();
+
+  // Desktop hero: scroll progress 0..1 drives the pinned scene (CSS reads --p).
   if (hero && !still) {
     var wait = false;
     var upd = function () {

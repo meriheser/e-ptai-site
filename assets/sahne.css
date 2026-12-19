@@ -5,7 +5,8 @@
 @property --ry{syntax:"<angle>";inherits:true;initial-value:15deg}
 :root{--g:#00F57A;--gn:0 0 1px rgba(0,245,122,.95),0 0 9px rgba(0,245,122,.5),0 0 26px rgba(0,245,122,.22);--gk:0 0 0 1px rgba(0,245,122,.45),0 0 24px rgba(0,245,122,.16);--mut:rgba(255,255,255,.6);--soft:rgba(255,255,255,.8);--hair:rgba(255,255,255,.16);--ease:cubic-bezier(.2,.7,.2,1);--pad:clamp(20px,6vw,112px)}
 *,*::before,*::after{box-sizing:border-box}
-html{background:#000;color-scheme:dark;scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:72px}
+html{background:#000;color-scheme:dark;scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+.sec,.p-sec,.p-price,.p-close,.foot{scroll-margin-top:64px}
 body.sahne{margin:0;background:#000;color:#fff;font-family:M,Cairo,system-ui,sans-serif;font-weight:600;font-size:17px;line-height:1.5;overflow-x:clip;-webkit-font-smoothing:antialiased}
 .sahne img,.sahne video{display:block;max-width:100%}
 .sahne [hidden]{display:none!important}
@@ -30,6 +31,8 @@ body.sahne{margin:0;background:#000;color:#fff;font-family:M,Cairo,system-ui,san
 
 /* bar: logo, language, pre-register */
 .bar{position:fixed;inset:0 0 auto;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px var(--pad);background:linear-gradient(rgba(0,0,0,.82),rgba(0,0,0,0));pointer-events:none}
+.bar::before{content:"";position:absolute;inset:0;z-index:-1;background:rgba(0,0,0,.9);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);opacity:0;transition:opacity .3s}
+.kay .bar::before{opacity:1}
 .bar>*{pointer-events:auto}
 .sahne .brand{display:inline-flex;align-items:center;gap:.42em;min-height:44px;color:var(--g);font-weight:800;font-size:22px;letter-spacing:.2px;text-decoration:none;text-shadow:var(--gn)}
 .brand .mark{width:1.5em;height:1.5em;filter:drop-shadow(0 0 6px rgba(0,245,122,.6))}
