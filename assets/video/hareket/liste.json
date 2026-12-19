@@ -1,0 +1,70 @@
+{
+ "fitness": [
+  "machine-shoulder-press",
+  "pec-deck-fly",
+  "cable-face-pull",
+  "arnold-press",
+  "lateral-raise",
+  "goblet-squat"
+ ],
+ "yoga": [],
+ "pilates": [],
+ "evde": [
+  "bodyweight-squat",
+  "push-up",
+  "jumping-jack",
+  "glute-bridge",
+  "reverse-lunge",
+  "fitness-plank"
+ ],
+ "boyut": {
+  "machine-shoulder-press": [
+   400,
+   712
+  ],
+  "pec-deck-fly": [
+   400,
+   712
+  ],
+  "cable-face-pull": [
+   400,
+   712
+  ],
+  "arnold-press": [
+   400,
+   712
+  ],
+  "lateral-raise": [
+   400,
+   712
+  ],
+  "goblet-squat": [
+   400,
+   712
+  ],
+  "bodyweight-squat": [
+   400,
+   712
+  ],
+  "push-up": [
+   400,
+   712
+  ],
+  "jumping-jack": [
+   400,
+   712
+  ],
+  "glute-bridge": [
+   400,
+   712
+  ],
+  "reverse-lunge": [
+   400,
+   712
+  ],
+  "fitness-plank": [
+   400,
+   712
+  ]
+ }
+}

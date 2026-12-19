@@ -422,16 +422,16 @@
 430 Pagina palestre E-PtAi
 431 Controllo dei gesti IA
 432 Eliminazione account e dati E-PtAi
-433 Fotocamera attiva. Vector ti mostra prima ogni esercizio, poi ti osserva, conta e ti guida.
-434 Vector è il coach IA dal vivo dell’app. Con la fotocamera attiva ti vede e ti sente. Mostra prima ogni esercizio: «Prima te lo mostro io, poi continui tu.» Poi conta le ripetizioni, ti guida e passa all’esercizio successivo quando glielo dici.
-435 La trasmissione dal vivo parte solo con il tuo consenso esplicito e puoi fermarla in qualsiasi momento. Vector è un coach IA, non una persona reale, e non dà consigli medici.
-436 Vector, il robot coach IA dell’app
+433 Fotocamera attiva. Il tuo coach IA osserva i tuoi gesti dal vivo, conta le ripetizioni e ti guida a voce.
+434 Con la fotocamera attiva, il tuo coach IA osserva i tuoi gesti dal vivo e conta le ripetizioni. Il Coach IA ti guida a voce.
+435 La trasmissione dal vivo parte solo con il tuo consenso esplicito e puoi fermarla in qualsiasi momento. I coach IA sono personaggi IA, non persone reali, e non danno consigli medici.
+436 Schermata della lezione dal vivo con fotocamera
 437 Inizia gratis, muoviti e segui i tuoi progressi!
-438 Lezione dal vivo con Vector
+438 Lezione dal vivo
 439 Lezione con Lara o Lukas
-440 Che cos’è Vector?
-441 Vector è il coach IA dal vivo dell’app. Con il permesso per fotocamera e microfono ti vede e ti sente, mostra prima ogni esercizio e poi continua con te. I prezzi sono indicati nello store delle app prima dell’acquisto.
-442 Ogni pasto del menu settimanale ha un’alternativa. Le foto dei tuoi piatti formano totali giornalieri, settimanali, mensili e annuali.
+440 Che cos’è una lezione dal vivo?
+441 Con il permesso per fotocamera e microfono, il tuo coach IA osserva i tuoi gesti dal vivo, conta le ripetizioni e ti guida a voce. I prezzi sono indicati nello store delle app prima dell’acquisto.
+442 Ogni pasto del menu settimanale ha un’alternativa. Le foto dei tuoi piatti formano totali giornalieri, settimanali, mensili e annuali. La Scansione del piatto con IA è Premium; nulla viene salvato senza la tua conferma. I membri gratuiti inseriscono i pasti a mano.
 443 Annulla prima l’abbonamento attivo dello store delle app nelle impostazioni dello store. Eliminare l’account non lo annulla (sezione 5).
 444 Non conserviamo dati carta; gli acquisti restano presso il tuo store delle app secondo le sue regole.
 445 un abbonamento dello store delle app. Annullalo separatamente nello store per evitare addebiti. Puoi farlo anche dopo l’eliminazione, essendo legato all’account dello store.

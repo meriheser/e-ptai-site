@@ -422,16 +422,16 @@
 430 E-PtAi-Seite für Fitnessstudios
 431 KI-Ausführungskontrolle
 432 E-PtAi: Konto- und Datenlöschung
-433 Kamera an. Vector zeigt dir jede Übung zuerst, dann beobachtet, zählt und leitet er dich.
-434 Vector ist der Live-KI-Coach der App. Bei eingeschalteter Kamera sieht und hört er dich. Er zeigt jede Übung zuerst: „Erst zeige ich es dir, dann machst du weiter.“ Danach zählt er deine Wiederholungen, leitet dich an und geht auf dein Wort zur nächsten Übung.
-435 Die Live-Übertragung startet nur mit deiner ausdrücklichen Erlaubnis und lässt sich jederzeit beenden. Vector ist ein KI-Coach, keine echte Person, und gibt keinen medizinischen Rat.
-436 Vector, der KI-Coach-Roboter der App
+433 Kamera an. Dein KI-Coach beobachtet deine Ausführung live, zählt deine Wiederholungen und leitet dich per Stimme an.
+434 Bei eingeschalteter Kamera beobachtet dein KI-Coach deine Ausführung live und zählt deine Wiederholungen. Der KI-Coach leitet dich per Stimme an.
+435 Die Live-Übertragung startet nur mit deiner ausdrücklichen Erlaubnis und lässt sich jederzeit beenden. Die KI-Coaches sind KI-Charaktere, keine echten Personen, und geben keinen medizinischen Rat.
+436 Bildschirm der Live-Lektion mit Kamera
 437 Starte kostenlos, beweg dich, verfolge deinen Fortschritt!
-438 Live-Lektion mit Vector
+438 Live-Lektion
 439 Lektion mit Lara oder Lukas
-440 Was ist Vector?
-441 Vector ist der Live-KI-Coach der App. Mit deiner Kamera- und Mikrofonerlaubnis sieht und hört er dich, zeigt jede Übung zuerst und macht dann mit dir weiter. Preise werden vor dem Kauf im App-Store angezeigt.
-442 Jede Mahlzeit im Wochenmenü hat eine Alternative. Deine Tellerfotos ergeben Tages-, Wochen-, Monats- und Jahressummen.
+440 Was ist eine Live-Lektion?
+441 Mit deiner Kamera- und Mikrofonerlaubnis beobachtet dein KI-Coach deine Ausführung live, zählt deine Wiederholungen und leitet dich per Stimme an. Preise werden vor dem Kauf im App-Store angezeigt.
+442 Jede Mahlzeit im Wochenmenü hat eine Alternative. Deine Tellerfotos ergeben Tages-, Wochen-, Monats- und Jahressummen. Der KI-Teller-Scan ist Premium; nichts wird ohne deine Bestätigung gespeichert. Kostenlose Mitglieder tragen Mahlzeiten von Hand ein.
 443 Aktives App-Store-Abo zuerst in den Abonnementeinstellungen des Store-Kontos kündigen. Kontolöschung kündigt es nicht (siehe Abschnitt 5).
 444 Wir speichern keine Kartendaten; Kaufbelege bleiben gemäß dessen Regeln bei deinem App-Store.
 445 ein App-Store-Abo. Kündige separat in den Store-Abonnementeinstellungen, um weitere Gebühren zu vermeiden. Das bleibt auch nach Kontolöschung möglich, da das Abo an das Store-Konto gebunden ist.

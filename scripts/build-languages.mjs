@@ -26,13 +26,14 @@ function links(html,source,l){return html.replace(/(<a\b[^>]*\bhref=")([^"]+)(")
  const family=Object.values(routes).flatMap(rs=>rs.map((r,i)=>[r,i])).find(([r])=>r===u.pathname)?.[1];
  return family===undefined?all:a+routes[l][family]+u.search+u.hash+z;
  });}
-function normalize(html,l,f,source){
+export function normalize(html,l,f,source){
  html=links(html,source,l);
  if(f===0){
   html=html.replace(/<section\b[^>]*id="(?:kayitlar|kesfet|yeni)"[\s\S]*?<\/section>\s*/g,'');
   const c=updates[l];
-  const panel=(id,offset)=>`<section class="sec pg ctr" id="${id}"><div class="pg-text"><h2 class="rv">${esc(c[offset])}</h2></div><div class="pg-vis free"><ul class="rows rv">${c.slice(offset+1,offset+4).map(t=>`<li>${esc(t)}</li>`).join('')}</ul></div></section>`;
-  html=html.replace(/<section\b(?=[^>]*id="sosyal")/,panel('yeni',8)+panel('kayitlar',0)+panel('kesfet',4)+'\n<section');
+  // 19.12.2026 scene layout: three short news scenes side by side, each under a current app screen.
+  const panel=(id,offset,img)=>`<section class="sec uc" id="${id}"><figure class="tel"><img src="/assets/img/app/${img}.webp" width="750" height="1624" loading="lazy" decoding="async" alt=""></figure><h2 class="bas">${esc(c[offset])}</h2><ul class="rows">${c.slice(offset+1,offset+4).map(t=>`<li>${esc(t)}</li>`).join('')}</ul></section>`;
+  html=html.replace(/<section\b(?=[^>]*id="sosyal")/,panel('yeni',8,'su')+panel('kayitlar',0,'gunluk')+panel('kesfet',4,'salonlar')+'\n<section');
  }
  html=html.replace(/<link\b[^>]*(?:rel="canonical"|hreflang="[^"]+"|href="\/assets\/languages.css(?:\?[^"]*)?")[^>]*>\s*/g,'');
  html=html.replace('</head>',`<link rel="canonical" href="${base+routes[l][f]}">\n${alternatives(f)}\n<link rel="stylesheet" href="/assets/languages.css?v=1912">\n</head>`);
@@ -64,7 +65,7 @@ if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.ur
   }
   for(const f of [3,4]){
    const title=translate(f===3?'Privacy Policy':'Terms of Use');
-   const html=`<!doctype html>\n<html lang="${l}" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${title} | E-PtAi</title><link rel="icon" href="/assets/img/icon-64.png"><link rel="stylesheet" href="/assets/legal.css"></head><body><header><a class="brand" href="/${l}/">EPt<span>Ai</span></a><!-- languages --></header><main><h1>${title}</h1><p>${esc(extra[1])}</p><p><a href="${routes.en[f]}" lang="en">${esc(extra[2])}</a></p></main><footer><a href="/${l}/">${translate('Home')}</a><a href="${routes[l][5]}">${translate('Delete Account')}</a><a href="mailto:destek@e-ptai.com" dir="ltr">destek@e-ptai.com</a><a href="https://wa.me/905303648925" dir="ltr">WhatsApp +90 530 364 89 25</a></footer></body></html>`;
+   const html=`<!doctype html>\n<html lang="${l}" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${title} | E-PtAi</title><link rel="icon" href="/assets/img/icon-64.png"><link rel="stylesheet" href="/assets/legal.css?v=1912"></head><body><header><a class="brand" href="/${l}/">EPt<span>Ai</span></a><!-- languages --></header><main><h1>${title}</h1><p>${esc(extra[1])}</p><p><a href="${routes.en[f]}" lang="en">${esc(extra[2])}</a></p></main><footer><a href="/${l}/">${translate('Home')}</a><a href="${routes[l][5]}">${translate('Delete Account')}</a><a href="mailto:destek@e-ptai.com" dir="ltr">destek@e-ptai.com</a><a href="https://wa.me/905303648925" dir="ltr">WhatsApp +90 530 364 89 25</a></footer></body></html>`;
    // The binding English link deliberately stays English.
    const final=normalize(html,l,f,fileFor(routes[l][f])).replace(/E-PtAi/g,'EPtAi').replace(`<a href="${routes[l][f]}" lang="en">`,`<a href="${routes.en[f]}" lang="en">`);
    fs.mkdirSync(fileFor(routes[l][f]).replace(/\/index.html$/,''),{recursive:true});fs.writeFileSync(fileFor(routes[l][f]),final);

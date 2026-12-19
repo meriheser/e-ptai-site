@@ -422,16 +422,16 @@
 430 Page E-PtAi pour salles
 431 Contrôle des gestes par IA
 432 Suppression du compte et des données E-PtAi
-433 Caméra allumée. Vector vous montre d’abord chaque mouvement, puis il vous observe, compte et vous guide.
-434 Vector est le coach IA en direct de l’app. Caméra allumée, il vous voit et vous entend. Il montre d’abord chaque mouvement : « Je vous montre d’abord, puis vous continuez. » Ensuite il compte vos répétitions, vous guide et passe à l’exercice suivant quand vous le lui dites.
-435 La diffusion en direct ne démarre qu’avec votre autorisation explicite et peut être arrêtée à tout moment. Vector est un coach IA, pas une vraie personne, et ne donne pas de conseil médical.
-436 Vector, le robot coach IA de l’app
+433 Caméra allumée. Votre coach IA observe votre technique en direct, compte vos répétitions et vous guide à la voix.
+434 Avec la caméra allumée, votre coach IA observe votre technique en direct et compte vos répétitions. Le Coach IA vous guide à la voix.
+435 La diffusion en direct ne démarre qu’avec votre autorisation explicite et peut être arrêtée à tout moment. Les coachs IA sont des personnages IA, pas de vraies personnes, et ne donnent aucun conseil médical.
+436 Écran de cours en direct avec caméra
 437 Commencez gratuitement, bougez, suivez vos progrès !
-438 Cours en direct avec Vector
+438 Cours en direct
 439 Cours avec Lara ou Lukas
-440 Qu’est-ce que Vector ?
-441 Vector est le coach IA en direct de l’app. Avec votre autorisation caméra et micro, il vous voit et vous entend, montre d’abord chaque mouvement puis continue avec vous. Les prix sont affichés dans la boutique d’applications avant l’achat.
-442 Chaque repas du menu hebdomadaire a une alternative. Vos photos d’assiette s’additionnent en totaux quotidiens, hebdomadaires, mensuels et annuels.
+440 Qu’est-ce qu’un cours en direct ?
+441 Avec votre autorisation caméra et micro, votre coach IA observe votre technique en direct, compte vos répétitions et vous guide à la voix. Les prix sont affichés dans la boutique d’applications avant l’achat.
+442 Chaque repas du menu hebdomadaire a une alternative. Vos photos d’assiette s’additionnent en totaux quotidiens, hebdomadaires, mensuels et annuels. L’analyse d’assiette par IA est Premium ; rien n’est enregistré sans votre confirmation. Les membres gratuits saisissent leurs repas manuellement.
 443 Annulez d’abord tout abonnement actif de votre boutique d’applications dans votre compte de boutique. Supprimer le compte ne le résilie pas (section 5).
 444 Nous ne détenons jamais vos données de carte ; achats conservés par votre boutique d’applications selon ses règles.
 445 l’abonnement de la boutique d’applications. Annulez séparément dans les réglages d’abonnement de la boutique pour éviter d’autres frais. Possible même après suppression, car l’abonnement reste lié au compte de boutique.

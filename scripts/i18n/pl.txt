@@ -422,16 +422,16 @@
 430 E-PtAi strona siłowni
 431 Kontrola ruchu AI
 432 Usuwanie konta i danych E-PtAi
-433 Włącz kamerę. Vector najpierw pokazuje każde ćwiczenie, potem obserwuje, liczy i prowadzi.
-434 Vector to trener AI na żywo w aplikacji. Przy włączonej kamerze widzi cię i słyszy. Najpierw pokazuje każde ćwiczenie: „Najpierw ja pokazuję, potem ty kontynuujesz.” Potem liczy powtórzenia, prowadzi cię i przechodzi do następnego ćwiczenia, gdy mu powiesz.
-435 Transmisja na żywo zaczyna się tylko za twoją wyraźną zgodą i możesz ją w każdej chwili zatrzymać. Vector to trener AI, nie prawdziwa osoba, i nie udziela porad medycznych.
-436 Vector, robot trener AI w aplikacji
+433 Kamera włączona. Twój trener AI obserwuje na żywo twoją technikę, liczy powtórzenia i prowadzi cię głosem.
+434 Przy włączonej kamerze twój trener AI obserwuje na żywo twoją technikę i liczy powtórzenia. Trener AI prowadzi cię głosem.
+435 Transmisja na żywo zaczyna się tylko za twoją wyraźną zgodą i możesz ją w każdej chwili zatrzymać. Trenerzy AI to postacie AI, a nie prawdziwe osoby, i nie udzielają porad medycznych.
+436 Ekran lekcji na żywo z kamerą
 437 Zacznij za darmo, ruszaj się i śledź postępy!
-438 Lekcja na żywo z Vectorem
+438 Lekcja na żywo
 439 Lekcja z Larą lub Lukasem
-440 Czym jest Vector?
-441 Vector to trener AI na żywo w aplikacji. Za twoją zgodą na kamerę i mikrofon widzi cię i słyszy, najpierw pokazuje każde ćwiczenie, a potem ćwiczy dalej z tobą. Ceny są widoczne w sklepie z aplikacjami przed zakupem.
-442 Każdy posiłek w tygodniowym menu ma zamiennik. Zdjęcia twoich talerzy sumują się w dzienne, tygodniowe, miesięczne i roczne podsumowania.
+440 Czym jest lekcja na żywo?
+441 Za twoją zgodą na kamerę i mikrofon twój trener AI obserwuje na żywo twoją technikę, liczy powtórzenia i prowadzi cię głosem. Ceny są widoczne w sklepie z aplikacjami przed zakupem.
+442 Każdy posiłek w tygodniowym menu ma zamiennik. Zdjęcia twoich talerzy sumują się w dzienne, tygodniowe, miesięczne i roczne podsumowania. Skan talerza AI jest funkcją Premium; nic nie jest zapisywane bez twojego potwierdzenia. Bezpłatni członkowie wpisują posiłki ręcznie.
 443 Najpierw anuluj aktywny abonament w ustawieniach sklepu z aplikacjami. Usunięcie konta go nie anuluje (sekcja 5).
 444 Nie przechowujemy danych karty; zakupy pozostają w twoim sklepie z aplikacjami według jego zasad.
 445 abonamentu sklepu z aplikacjami. Anuluj osobno w sklepie, aby uniknąć opłat. Możliwe po usunięciu konta, bo abonament jest przypisany do konta sklepu.

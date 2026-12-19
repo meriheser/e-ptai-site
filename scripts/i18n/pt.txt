@@ -422,16 +422,16 @@
 430 Página de ginásios E-PtAi
 431 Controlo de execução IA
 432 Eliminação de conta e dados E-PtAi
-433 Câmara ligada. O Vector mostra primeiro cada exercício e depois observa, conta e orienta.
-434 O Vector é o treinador de IA ao vivo da app. Com a câmara ligada, vê-te e ouve-te. Mostra primeiro cada exercício: «Primeiro mostro eu, depois continuas tu.» Depois conta as repetições, orienta-te e passa ao exercício seguinte quando lhe pedires.
-435 A transmissão ao vivo só começa com a tua autorização explícita e pode ser parada a qualquer momento. O Vector é um treinador de IA, não uma pessoa real, e não dá conselhos médicos.
-436 Vector, o robô treinador de IA da app
+433 Câmara ligada. O teu treinador de IA observa a tua execução ao vivo, conta as repetições e orienta-te por voz.
+434 Com a câmara ligada, o teu treinador de IA observa a tua execução ao vivo e conta as repetições. O Treinador IA orienta-te por voz.
+435 A transmissão ao vivo só começa com a tua autorização explícita e pode ser parada a qualquer momento. Os treinadores de IA são personagens de IA, não pessoas reais, e não dão conselhos médicos.
+436 Ecrã da aula ao vivo com câmara
 437 Começa grátis, mexe-te e acompanha o teu progresso!
-438 Aula ao vivo com o Vector
+438 Aula ao vivo
 439 Aula com a Lara ou o Lukas
-440 O que é o Vector?
-441 O Vector é o treinador de IA ao vivo da app. Com a tua autorização de câmara e microfone, vê-te e ouve-te, mostra primeiro cada exercício e depois continua contigo. Os preços são mostrados na loja de aplicações antes da compra.
-442 Cada refeição do menu semanal tem uma alternativa. As fotos dos teus pratos somam totais diários, semanais, mensais e anuais.
+440 O que é uma aula ao vivo?
+441 Com a tua autorização de câmara e microfone, o teu treinador de IA observa a tua execução ao vivo, conta as repetições e orienta-te por voz. Os preços são mostrados na loja de aplicações antes da compra.
+442 Cada refeição do menu semanal tem uma alternativa. As fotos dos teus pratos somam totais diários, semanais, mensais e anuais. A Leitura de Prato com IA é Premium; nada é guardado sem a tua confirmação. Os membros gratuitos introduzem as refeições manualmente.
 443 Cancele primeiro a subscrição ativa da loja de aplicações nas definições da loja. Eliminar a conta não a cancela (secção 5).
 444 Nunca guardamos dados do cartão; as compras permanecem na sua loja de aplicações pelas respetivas regras.
 445 uma subscrição da loja de aplicações. Cancele separadamente na loja para evitar cobranças. Pode fazê-lo após eliminar a conta, pois a subscrição está ligada à loja.

@@ -422,16 +422,16 @@
 430 Halaman pusat kebugaran E-PtAi
 431 Pemeriksaan gerakan AI
 432 Penghapusan akun dan data E-PtAi
-433 Kamera aktif. Vector memperagakan setiap gerakan lebih dulu, lalu mengamati, menghitung, dan memandu Anda.
-434 Vector adalah pelatih AI langsung di aplikasi. Saat kamera aktif, Vector melihat dan mendengar Anda. Setiap gerakan diperagakan lebih dulu: “Saya peragakan dulu, lalu Anda lanjutkan.” Setelah itu Vector menghitung repetisi, memandu Anda, dan lanjut ke gerakan berikutnya saat Anda memintanya.
-435 Siaran langsung hanya dimulai dengan izin tegas Anda dan bisa dihentikan kapan saja. Vector adalah pelatih AI, bukan orang sungguhan, dan tidak memberi nasihat medis.
-436 Vector, robot pelatih AI di aplikasi
+433 Kamera aktif. Pelatih AI Anda mengamati teknik gerakan Anda secara langsung, menghitung repetisi, dan memandu Anda dengan suara.
+434 Dengan kamera aktif, pelatih AI Anda mengamati teknik gerakan Anda secara langsung dan menghitung repetisi. Pelatih AI memandu Anda dengan suara.
+435 Siaran langsung hanya dimulai dengan izin tegas Anda dan bisa dihentikan kapan saja. Para pelatih AI adalah karakter AI, bukan orang sungguhan, dan tidak memberi nasihat medis.
+436 Layar kelas langsung lewat kamera
 437 Mulai gratis, bergerak, dan pantau kemajuan Anda!
-438 Kelas langsung dengan Vector
+438 Kelas langsung
 439 Kelas dengan Lara atau Lukas
-440 Apa itu Vector?
-441 Vector adalah pelatih AI langsung di aplikasi. Dengan izin kamera dan mikrofon Anda, Vector melihat dan mendengar Anda, memperagakan setiap gerakan lebih dulu, lalu melanjutkan bersama Anda. Harga ditampilkan di toko aplikasi sebelum pembelian.
-442 Setiap makanan di menu mingguan punya alternatif. Foto piring Anda dijumlahkan menjadi total harian, mingguan, bulanan, dan tahunan.
+440 Apa itu kelas langsung?
+441 Dengan izin kamera dan mikrofon Anda, pelatih AI Anda mengamati teknik gerakan Anda secara langsung, menghitung repetisi, dan memandu Anda dengan suara. Harga ditampilkan di toko aplikasi sebelum pembelian.
+442 Setiap makanan di menu mingguan punya alternatif. Foto piring Anda dijumlahkan menjadi total harian, mingguan, bulanan, dan tahunan. Pindai Piring AI adalah fitur Premium; tidak ada yang disimpan tanpa konfirmasi Anda. Anggota gratis memasukkan makanan secara manual.
 443 Batalkan dulu langganan aktif toko aplikasi di pengaturan toko. Menghapus akun tidak membatalkannya (bagian 5).
 444 Kami tak menyimpan data kartu; catatan pembelian tetap di toko aplikasi Anda sesuai aturannya.
 445 langganan toko aplikasi. Batalkan terpisah di pengaturan toko agar tak ditagih lagi. Bisa setelah akun dihapus karena langganan terkait akun toko.
