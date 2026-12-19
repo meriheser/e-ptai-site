@@ -31,7 +31,7 @@ body.sahne{margin:0;background:#000;color:#fff;font-family:M,Cairo,system-ui,san
 /* bar: logo, language, pre-register */
 .bar{position:fixed;inset:0 0 auto;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px var(--pad);background:linear-gradient(rgba(0,0,0,.82),rgba(0,0,0,0));pointer-events:none}
 .bar>*{pointer-events:auto}
-.brand{display:inline-flex;align-items:center;gap:.42em;min-height:44px;color:var(--g);font-weight:800;font-size:22px;letter-spacing:.2px;text-decoration:none;text-shadow:var(--gn)}
+.sahne .brand{display:inline-flex;align-items:center;gap:.42em;min-height:44px;color:var(--g);font-weight:800;font-size:22px;letter-spacing:.2px;text-decoration:none;text-shadow:var(--gn)}
 .brand .mark{width:1.5em;height:1.5em;filter:drop-shadow(0 0 6px rgba(0,245,122,.6))}
 .bar-r{display:flex;align-items:center;gap:12px}
 .bar-cta{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;border:1.5px solid var(--g);box-shadow:var(--gk);font-size:14px;font-weight:700;text-decoration:none;white-space:nowrap;background:rgba(0,0,0,.5)}
@@ -144,6 +144,7 @@ body.sahne{margin:0;background:#000;color:#fff;font-family:M,Cairo,system-ui,san
 .foot-links a:hover{color:#fff}
 /* languages.css still turns every scene into a scroll box for the old deck; scenes here grow with their content. */
 body.sahne .hero,body.sahne .sec,body.sahne .foot{overflow:visible}
+body.sahne .sec.cine{overflow:clip}
 
 /* ───────── MASAÜSTÜ: geniş sinema sahnesi, ferah yazı, çoklu perspektif vitrin ───────── */
 @media (min-width:980px){
@@ -153,12 +154,12 @@ body.sahne .hero,body.sahne .sec,body.sahne .foot{overflow:visible}
  .vit.n2{--ks:1.45;--sk:0}
  .vit.n1{--ry:0deg}
  .vit>*{position:absolute;top:50%;left:50%;width:var(--w);transform:translate(calc(-50% + var(--i)*var(--dx)),-50%) rotateY(calc(var(--i)*-1*var(--ry))) scale(calc(1 - var(--a)*var(--sk)));z-index:calc(9 - var(--a)*2);transition:opacity .45s,filter .45s}
- .vit>[data-p]{opacity:.38;filter:saturate(.6)}
- [data-akt="0"] .vit>[data-p="0"],[data-akt="1"] .vit>[data-p="1"],[data-akt="2"] .vit>[data-p="2"]{opacity:1;filter:none;z-index:12}
+ .vit>[data-p]{filter:brightness(.4) saturate(.6)}
+ [data-akt="0"] .vit>[data-p="0"],[data-akt="1"] .vit>[data-p="1"],[data-akt="2"] .vit>[data-p="2"]{filter:none;z-index:12}
 
  .h-pin{height:100vh;min-height:640px;overflow:hidden}
  .h-bg-d{inset:0;width:100%;height:100%;object-position:100% 30%;transform:scale(calc(1.06 + .1*var(--p,0)));transform-origin:100% 35%;filter:brightness(calc(1 - .45*var(--p,0)))}
- .h-bg-m{display:none}
+ .sahne .h-bg-m{display:none}
  .h-pin::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#000 3%,rgba(0,0,0,.62) 34%,rgba(0,0,0,.12) 64%,rgba(0,0,0,.5)),linear-gradient(90deg,rgba(0,0,0,.55),rgba(0,0,0,0) 50%)}
  .hero-text{position:absolute;inset-inline:var(--pad);bottom:clamp(28px,5.5vh,60px);opacity:calc(1 - var(--p,0)*2.8);transform:translateY(calc(var(--p,0)*-48px))}
  .hero.b .hero-text{pointer-events:none}
@@ -188,20 +189,18 @@ body.sahne .hero,body.sahne .sec,body.sahne .foot{overflow:visible}
  .sec.cine.alt{grid-template-columns:minmax(0,640px);grid-template-areas:"h" "t";align-content:end;padding-bottom:12vh}
  .sec.cine.alt .bas{font-size:min(5.6vw,10vh)}
 
- main>.uc{flex:0 0 33.333%;display:flex;flex-direction:column;min-height:0;padding:10vh clamp(20px,2.6vw,44px) 12vh}
+ main>.uc{flex:0 0 calc((100% - 2*var(--pad))/3);display:flex;flex-direction:column;min-height:0;padding:10vh clamp(14px,1.6vw,28px) 12vh}
+ #yeni{margin-inline-start:var(--pad)}
  .uc .tel{--w:min(15vw,25vh);width:var(--w);margin:0 auto 34px}
- .uc .bas{font-size:clamp(22px,2.1vw,34px);margin-bottom:18px}
- .uc:nth-of-type(odd) .tel{transform:rotate(-2.5deg)}
- .uc:nth-of-type(even) .tel{transform:rotate(2.5deg)}
+ .uc .bas{font-size:clamp(19px,1.7vw,28px);margin-bottom:18px}
 
  #ai-koc{grid-template-areas:"h h" "t y" "v y";grid-template-rows:auto auto 1fr;row-gap:20px}
  #ai-koc .tabs{margin:0}
  #ai-koc .pg-vis{align-self:start}
  .pg-yan{grid-area:y;min-width:0}
- .wl{grid-template-columns:minmax(0,4fr) minmax(0,6fr);grid-template-areas:"f b"}
+ .wl{grid-template-columns:minmax(0,4fr) minmax(0,6fr);grid-template-areas:"h h" "f b"}
  .wl-fig{grid-area:f;--w:min(19vw,32vh)}
  .wl-box{grid-area:b;max-width:640px}
- .wl .bas{grid-area:auto;font-size:clamp(28px,3.1vw,50px)}
  .wl-btn{justify-self:start;min-width:240px}
 
  @media (prefers-reduced-motion:no-preference){
@@ -231,7 +230,7 @@ body.sahne .hero,body.sahne .sec,body.sahne .foot{overflow:visible}
  .bar{padding:8px 16px}
  .brand{font-size:19px}
  .bar-cta{display:none}
- .h-bg-d{display:none}
+ .sahne .h-bg-d{display:none}
  .h-bg-m{top:0;left:0;width:100%;height:100svh}
  .h-pin::after{content:"";position:absolute;top:0;left:0;z-index:-1;width:100%;height:100svh;background:linear-gradient(0deg,#000 4%,rgba(0,0,0,.78) 30%,rgba(0,0,0,0) 58%,rgba(0,0,0,.45))}
  .hero-text{display:flex;flex-direction:column;justify-content:flex-end;min-height:100svh;padding:88px 20px 26px}
@@ -242,16 +241,16 @@ body.sahne .hero,body.sahne .sec,body.sahne .foot{overflow:visible}
  .hero-alt{padding:6px 20px 44px;text-align:center}
  .h-sub b{font-size:clamp(22px,6.6vw,30px)}
 
- .vit{display:flex;align-items:center;gap:14px;margin-inline:calc(var(--pad)*-1);padding:10px 19vw 22px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;--w:62vw}
+ .vit{display:flex;align-items:flex-start;gap:14px;margin-inline:calc(var(--pad)*-1);padding:10px 19vw 14px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;--w:62vw}
  .vit::-webkit-scrollbar,.klipler::-webkit-scrollbar,.tabs::-webkit-scrollbar{display:none}
  .vit>*{flex:0 0 var(--w);scroll-snap-align:center}
  .h-fan{margin:0;padding-top:28px}
- .sec{display:flex;flex-direction:column;gap:18px;padding:52px var(--pad) 36px}
+ .sec{display:flex;flex-direction:column;gap:16px;padding:38px var(--pad) 14px}
  .bas{font-size:clamp(26px,8.2vw,40px)}
  .pg-text,.pg-vis,.pg-yan{min-width:0}
  .tabs{flex-wrap:nowrap;margin-inline:calc(var(--pad)*-1);padding:4px var(--pad);overflow-x:auto;scrollbar-width:none}
  .tabs button{flex:none}
- .klipler{display:flex;gap:12px;margin-inline:calc(var(--pad)*-1);padding:6px var(--pad) 16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+ .klipler{display:flex;gap:12px;margin-inline:calc(var(--pad)*-1);padding:6px var(--pad) 8px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
  .klip{flex:none;width:44vw;scroll-snap-align:start;scroll-margin-inline-start:var(--pad)}
  .klip.k34{width:62vw}
  .klip.k21{width:calc(100vw - 2*var(--pad))}
@@ -266,4 +265,4 @@ body.sahne .hero,body.sahne .sec,body.sahne .foot{overflow:visible}
  .wl-btn{width:100%}
  .foot{padding:44px 20px 32px}
 }
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}

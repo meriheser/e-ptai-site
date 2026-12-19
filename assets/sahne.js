@@ -58,14 +58,15 @@
       h.classList.remove('sar'); h.style.fontSize = '';
       var w = h.clientWidth, s = parseFloat(getComputedStyle(h).fontSize);
       if (!w || textW(h) <= w) return;
-      s = Math.max(floor, Math.floor(s * w / textW(h)));
+      var fl = Math.min(floor, Math.floor(s));
+      s = Math.max(fl, Math.floor(s * w / textW(h)));
       h.style.fontSize = s + 'px';
-      while (textW(h) > w && s > floor) h.style.fontSize = --s + 'px';
+      while (textW(h) > w && s > fl) h.style.fontSize = --s + 'px';
       if (textW(h) > w) h.classList.add('sar');
     });
   }
-  fit(); addEventListener('resize', fit);
-  if (d.fonts && d.fonts.ready) d.fonts.ready.then(fit);
+  fit(); addEventListener('resize', fit); addEventListener('load', fit);
+  if (d.fonts) { d.fonts.ready.then(fit); d.fonts.addEventListener('loadingdone', fit); }
 
   // The phone rail in the hero opens on its middle screen (the welcome video).
   var hf = d.querySelector('.h-fan');

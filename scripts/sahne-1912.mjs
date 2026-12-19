@@ -24,6 +24,7 @@ function patch(html,file){
  if(html.includes('class="sahne"'))throw Error(file+' is already patched; restore it from git first');
  const must=(s,r)=>{const m=s.match(r);if(!m)throw Error(file+': not found '+r);return m;};
  const sec=(id,cls,fn)=>{
+  if(id==='81-il'&&!html.includes('id="81-il"'))return; // the league scene exists only on the Turkish page
   const m=must(html,new RegExp(`<section\\b[^>]*id="${id}"[\\s\\S]*?</section>`));let s=m[0],alt='';
   s=s.replace(/^<section class="[^"]*"/,`<section class="sec${cls?' '+cls:''}"`);
   const h=s.match(/<h2[^>]*>([\s\S]*?)<\/h2>/);
@@ -39,6 +40,7 @@ function patch(html,file){
   .replace(/<link rel="stylesheet" href="\/assets\/site\.css[^>]*>/,`<link rel="stylesheet" href="/assets/sahne.css?v=${V}">`)
   .replace(/<script defer src="\/assets\/site\.js[^>]*><\/script>/,`<script defer src="/assets/sahne.js?v=${V}" onerror="document.documentElement.classList.remove('js')"></script>`)
   .replace('<body>','<body class="sahne">')
+  .replace(/<meta charset="utf-8">(?![\s\S]*eptai-yazi\.css)/,m=>m+'\n<link rel="stylesheet" href="/assets/eptai-yazi.css?v=1912b">')
   .replace(/<div class="scrollbar"[^>]*><\/div>\s*/,'');
  must(html,/sahne\.css/);must(html,/sahne\.js/);must(html,/<body class="sahne">/);
 

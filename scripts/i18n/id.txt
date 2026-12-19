@@ -194,7 +194,7 @@
 200 Sisa tempat terlihat
 201 Selalu lihat murid aktif dan sisa tempat.
 202 Buat dan berikan program
-203 Pustaka dengan video lebih dari 370 gerakan.
+203 Pustaka dengan video lebih dari 1000 gerakan.
 204 Dari awal atau templat
 205 Pilih gerakan per hari, set, repetisi atau tiga program siap: pemula, tubuh atas/bawah, yoga dan pilates di rumah.
 206 Pilih penerima
@@ -301,7 +301,7 @@
 307 Kode cadangan
 308 Kode cetak opsional. Bukan bukti masuk sendiri; periksa di meja.
 309 Program dan kelas
-310 Video pustaka: lebih dari 370 gerakan.
+310 Video pustaka: lebih dari 1000 gerakan.
 311 Bagikan program
 312 Pilih gerakan, set, repetisi atau tiga program siap. Terbitkan ke semua, tertentu atau kelompok hanya setelah lengkap, tak tampilkan setengah jadi.
 313 Anggota berlatih dalam aplikasi

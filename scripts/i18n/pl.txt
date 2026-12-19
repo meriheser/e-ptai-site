@@ -194,7 +194,7 @@
 200 Pozostałe miejsca na ekranie
 201 Zawsze widzisz aktywnych uczniów i wolne miejsca.
 202 Stwórz i przydziel program
-203 Biblioteka aplikacji z filmami ponad 370 ćwiczeń.
+203 Biblioteka aplikacji z filmami ponad 1000 ćwiczeń.
 204 Od zera lub z szablonu
 205 Ćwiczenia na dni, serie i powtórzenia lub trzy gotowe programy: początkujący, góra/dół, joga i pilates w domu.
 206 Wybierz odbiorców
@@ -301,7 +301,7 @@
 307 Kod zapasowy
 308 Opcjonalny kod drukowany. Sam nie dowodzi wejścia; sprawdź w recepcji.
 309 Programy i zajęcia
-310 Filmy z biblioteki: ponad 370 ćwiczeń.
+310 Filmy z biblioteki: ponad 1000 ćwiczeń.
 311 Udostępnij program
 312 Ćwiczenia, serie, powtórzenia lub trzy programy. Publikuj wszystkim, wybranym, grupie dopiero po ukończeniu; nie pokazuj szkiców.
 313 Członek ćwiczy w aplikacji

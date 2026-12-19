@@ -194,7 +194,7 @@
 200 Places restantes affichées
 201 Voyez toujours le nombre d’élèves actifs et les places restantes.
 202 Créez et distribuez le programme
-203 Utilisez la bibliothèque de l’app : vidéos de plus de 370 mouvements.
+203 Utilisez la bibliothèque de l’app : vidéos de plus de 1000 mouvements.
 204 De zéro ou depuis un modèle
 205 Choisissez les mouvements par jour, séries et répétitions, ou l’un des trois programmes : débutant, haut/bas du corps, yoga et pilates à domicile.
 206 Choisissez les destinataires
@@ -301,7 +301,7 @@
 307 Code de secours
 308 Code imprimé facultatif. Seul, il ne prouve pas l’entrée ; vérification à l’accueil.
 309 Programmes et cours
-310 Vidéos de la bibliothèque : plus de 370 mouvements.
+310 Vidéos de la bibliothèque : plus de 1000 mouvements.
 311 Partager un programme
 312 Choisissez mouvements, séries, répétitions ou l’un des trois programmes. Publiez pour tous, certains ou un groupe une fois complet ; aucun programme inachevé visible.
 313 Le membre pratique dans l’app

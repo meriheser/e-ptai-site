@@ -194,7 +194,7 @@
 200 Vagas restantes visíveis
 201 Veja sempre alunos ativos e vagas livres.
 202 Crie e distribua o programa
-203 Biblioteca com vídeos de mais de 370 exercícios.
+203 Biblioteca com vídeos de mais de 1000 exercícios.
 204 Do zero ou com modelo
 205 Escolha exercícios por dia, séries e repetições, ou três programas prontos: iniciantes, membros superiores/inferiores, yoga e pilates em casa.
 206 Escolha destinatários
@@ -301,7 +301,7 @@
 307 Código de reserva
 308 Código impresso opcional. Não prova entrada sozinho; confirme na receção.
 309 Programas e aulas
-310 Vídeos da biblioteca: mais de 370 exercícios.
+310 Vídeos da biblioteca: mais de 1000 exercícios.
 311 Partilhar programa
 312 Escolha exercícios, séries, repetições ou três programas prontos. Publique para todos, alguns ou grupos só quando completo; nunca inacabado.
 313 O membro treina na app

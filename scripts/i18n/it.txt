@@ -194,7 +194,7 @@
 200 Posti restanti visibili
 201 Vedi sempre allievi attivi e posti liberi.
 202 Crea il programma e assegnalo
-203 Libreria dell’app con video di oltre 370 esercizi.
+203 Libreria dell’app con video di oltre 1000 esercizi.
 204 Da zero o da modello
 205 Scegli esercizi per giorno, serie e ripetizioni, oppure tre programmi pronti: principianti, parte alta/bassa, yoga e pilates a casa.
 206 Scegli i destinatari
@@ -301,7 +301,7 @@
 307 Codice di riserva
 308 Codice stampato facoltativo. Da solo non prova l’ingresso; controllo alla reception.
 309 Programmi e corsi
-310 Video dalla libreria: oltre 370 esercizi.
+310 Video dalla libreria: oltre 1000 esercizi.
 311 Condividi programma
 312 Scegli esercizi, serie, ripetizioni o tre programmi pronti. Pubblica per tutti, singoli o gruppi solo quando completo; mai programmi incompleti visibili.
 313 Il membro si allena nell’app

@@ -1,90 +1,63 @@
-/* EPtAi site: Spor Hocası and Spor Salonu pages (19.12.2026). Pure black, hairlines instead of boxes, ring colours only on small marks. These pages scroll down like a normal page. */
-html{scroll-behavior:smooth}
-.pp{min-height:100svh;background:#000}
-.pp .bar{position:sticky;top:0;background:rgba(0,0,0,.78);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px)}
+/* EPtAi site: Spor Hocası and Spor Salonu pages, scene look (owner order 19.12.2026). Loads after sahne.css and uses its tokens.
+   Pure black, hairlines instead of boxes, every heading on one emerald line, the showcase is a current app screen beside an approved move clip. */
+.pp{--m:var(--pad);--hair2:rgba(255,255,255,.1);min-height:100svh}
 .pp main{display:block}
-.p-wrap{width:100%;max-width:1180px;margin-inline:auto;padding-inline:var(--m)}
+.pp .bar{pointer-events:auto}
+.p-wrap{width:100%;padding-inline:var(--m)}
+.p-wrap>*,.p-grid>*{min-width:0}
 
-.subnav{display:flex;flex-wrap:wrap;gap:2px 6px;max-width:1180px;margin-inline:auto;padding:4px var(--m) 0}
-.subnav a{position:relative;display:inline-flex;align-items:center;min-height:44px;padding:0 12px;color:var(--mut);font-size:.9375rem;font-weight:700;text-decoration:none;transition:color .2s var(--ease)}
-.subnav a::after{content:"";position:absolute;inset:auto 12px 6px;height:2px;border-radius:2px;background:var(--grad);transform:scaleX(0);transition:transform .35s var(--ease)}
-.subnav a:hover{color:var(--soft)}
-.subnav a[aria-current]{color:#fff}
-.subnav a[aria-current]::after{transform:none}
+.subnav{display:flex;flex-wrap:wrap;gap:2px 6px;padding:76px var(--m) 0}
+.subnav a{position:relative;display:inline-flex;align-items:center;min-height:48px;padding:0 14px;color:var(--mut);font-size:15px;font-weight:700;text-decoration:none}
+.subnav a:first-child{padding-inline-start:0}
+.subnav a[aria-current]{color:var(--g);text-shadow:var(--gn)}
 
-.p-hero{padding-block:clamp(28px,5vw,72px) clamp(32px,5vw,64px)}
-.p-hero .p-wrap{display:grid;gap:28px 48px;align-items:center;grid-template-columns:minmax(0,1fr)}
-.eyebrow{display:inline-block;margin-bottom:14px;font-size:.75rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
-.p-hero h1{font-size:clamp(2rem,1.2rem + 3.6vw,4rem);max-width:15em}
-.p-hero .lead{margin-top:16px;max-width:46ch;color:var(--soft);font-size:clamp(1rem,.9rem + .4vw,1.25rem);line-height:1.45}
-.p-hero .chips{margin-top:20px}
-.p-hero .chips li{font-size:1rem;padding:10px 16px}
-.p-other{display:inline-block;padding-block:10px;margin-top:10px;color:#fff;font-weight:700;text-decoration-color:rgba(255,255,255,.4);text-underline-offset:4px}
-.p-other::after{content:"\2192";display:inline-block;margin-inline-start:.4em;font-weight:800}
+.p-hero{padding-block:clamp(20px,4vh,48px) clamp(36px,7vh,84px)}
+.p-hero .p-wrap{display:grid;gap:22px 48px;grid-template-columns:minmax(0,1fr)}
+.eyebrow{display:block;margin-bottom:14px;font-size:12px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;color:var(--soft);text-shadow:var(--neon-ikincil)}
+.sahne .p-hero h1{font-size:clamp(26px,7.4vw,40px)}
+.p-hero .lead{margin:0;max-width:46ch;color:var(--soft);font-size:clamp(16px,1.35vw,21px);line-height:1.45}
+.p-other{display:inline-flex;align-items:center;min-height:48px;margin-top:10px;color:#fff;font-weight:700;text-decoration-color:rgba(255,255,255,.4);text-underline-offset:4px}
+.p-other::after{content:"\2192";margin-inline-start:.4em;font-weight:800;color:var(--g)}
 [dir=rtl] .p-other::after{content:"\2190"}
+.p-vis .note{text-align:center}
 
-.p-vis{position:relative;display:flex;align-items:center;justify-content:center;min-height:390px;padding-bottom:34px;overflow:hidden;border-radius:28px}
-.p-vis .mv{position:absolute;inset:0;grid-template-columns:repeat(auto-fill,minmax(86px,1fr));align-content:center;opacity:.4;-webkit-mask-image:radial-gradient(70% 70% at 50% 50%,#000 30%,transparent 100%);mask-image:radial-gradient(70% 70% at 50% 50%,#000 30%,transparent 100%)}
-.p-vis .phone{position:relative;z-index:2;height:min(330px,60vw);width:auto}
-.p-vis figcaption{position:absolute;z-index:3;inset-inline:0;bottom:6px;text-align:center}
-.mv{display:grid;gap:6px}
-.mv img{width:100%;border-radius:10px;background:#000}
+.p-sec,.p-price,.p-close{padding-block:clamp(36px,8vh,96px);border-top:1px solid var(--hair2)}
+.p-grid,.p-price .p-wrap{display:grid;gap:22px;grid-template-columns:minmax(0,1fr)}
+.pp .bas{font-size:clamp(24px,6.6vw,34px)}
+.p-head .say{margin:12px 0 0;max-width:60ch;color:var(--soft)}
+.p-head .note{margin-top:10px}
 
-.p-sec{padding-block:clamp(36px,6vw,84px);border-top:1px solid var(--hair2)}
-.p-grid{display:grid;gap:24px 56px;grid-template-columns:minmax(0,1fr)}
-.p-grid>*,.p-wrap>*{min-width:0}
-.p-head h2{font-size:clamp(1.6rem,1rem + 2vw,2.75rem)}
-.p-head .say{margin-top:12px;max-width:34ch;color:var(--soft)}
-.p-head .note{margin-top:12px}
-.p-sec .mv{grid-template-columns:repeat(auto-fill,minmax(64px,1fr));margin-top:16px;max-width:560px}
-
-/* text blocks sit on a hairline with a small ring-coloured mark, no boxes */
-.glass{padding:0}
-.p-cards{display:grid;gap:4px 40px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));align-content:start}
-.p-card{padding:18px 0 22px;border-top:1px solid var(--hair)}
-.p-card::before{content:"";display:block;width:28px;height:3px;margin-bottom:14px;border-radius:2px;background:var(--grad)}
-.p-card h3{font-size:1.125rem}
-.p-card p{margin-top:8px;color:var(--soft);font-size:.9375rem;line-height:1.5}
-.p-sub{grid-column:1/-1;margin-top:12px;font-size:1.0625rem;font-weight:800;color:#fff}
-
-.p-steps{counter-reset:s;display:grid;gap:4px 40px;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))}
-.p-steps li{counter-increment:s;padding:18px 0 22px;border-top:1px solid var(--hair)}
-.p-steps li::before{content:counter(s,decimal-leading-zero);display:block;margin-bottom:10px;font-size:2.5rem;font-weight:800;line-height:1;letter-spacing:-.04em;font-variant-numeric:tabular-nums;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
-.p-steps h3{font-size:1.125rem}
-.p-steps p{margin-top:8px;color:var(--soft);font-size:.9375rem;line-height:1.5}
-
-.p-roles{display:grid;gap:4px 40px;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))}
-.p-role{padding:18px 0 22px;border-top:1px solid var(--hair)}
-.p-role h3{display:inline-block;padding:4px 14px;border-radius:999px;background:#fff;color:#000;font-size:.9375rem}
-.p-role p{margin-top:12px;color:var(--soft);font-size:.9375rem;line-height:1.5}
+/* text blocks sit on a hairline with a small emerald mark, no boxes */
+.pp .glass{padding:0;border:0;border-radius:0;background:none;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none}
+.pp main h2{color:var(--g);text-shadow:var(--gn)}
+.p-cards,.p-steps,.p-roles{display:grid;gap:4px 40px;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));align-content:start;list-style:none;margin:0;padding:0}
+.pp .p-card,.pp .p-steps li,.pp .p-role{padding:18px 0 22px;border-top:1px solid var(--hair)}
+.p-card::before{content:"";display:block;width:28px;height:2px;margin-bottom:14px;border-radius:2px;background:var(--g);box-shadow:0 0 8px rgba(0,245,122,.6)}
+.pp h3{font-size:18px;line-height:1.25;text-shadow:var(--neon-ana)}
+.p-card p,.p-steps p,.p-role p,.p-report p{margin:8px 0 0;color:var(--soft);font-size:15px;line-height:1.5}
+.p-sub{grid-column:1/-1;margin:12px 0 0;font-size:17px;font-weight:800;color:#fff}
+.p-steps{counter-reset:s}
+.p-steps li{counter-increment:s}
+.p-steps li::before{content:counter(s,decimal-leading-zero);display:block;margin-bottom:10px;font-size:40px;font-weight:800;line-height:1;font-variant-numeric:tabular-nums;color:var(--g);text-shadow:var(--gn)}
+.p-role h3{display:inline-block;padding:5px 14px;border:1.5px solid var(--g);border-radius:999px;box-shadow:var(--gk);font-size:15px}
 .p-report{margin-top:12px;padding:18px 0;border-top:1px solid var(--hair)}
-.p-report h3{font-size:1.0625rem}
-.p-report p{margin-top:6px;color:var(--soft);font-size:.9375rem;line-height:1.5}
-
-.p-price{padding-block:clamp(36px,6vw,84px);border-top:1px solid var(--hair2)}
-.p-price .p-wrap{display:grid;gap:24px 56px;grid-template-columns:minmax(0,1fr)}
-.p-price-card{padding:clamp(18px,3vw,36px) 0}
-.p-price-card h3{font-size:1rem;color:var(--soft)}
-.p-price-card .ticks{margin-top:16px;font-size:1rem}
+.p-price-card h3{color:var(--soft)}
+.p-price-card .ticks{margin-top:16px}
 .p-price-card .note{margin-top:14px}
-
-.p-close{padding-block:clamp(36px,6vw,72px);border-top:1px solid var(--hair2)}
-.p-close h2{font-size:clamp(1.5rem,1rem + 1.6vw,2.4rem)}
-.p-close p{margin-top:8px;color:var(--soft)}
+.p-close p{margin:10px 0 0;color:var(--soft)}
 .p-close .stores{margin-top:16px}
-.p-close .p-other{display:block;width:fit-content}
+.p-close .p-other{display:flex;width:fit-content}
 
-.pp .foot{padding:clamp(28px,4vw,48px) var(--m) 40px;background:#000;border-top:1px solid var(--hair2)}
-.pp .foot>*{width:100%;max-width:1180px;margin-inline:auto}
-.pp .foot .brand.big .word{font-size:clamp(1.6rem,5vw,2.6rem)}
-
-@media (min-width:900px){
-  .p-hero .p-wrap{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
-  .p-vis{min-height:480px}
-  .p-vis .phone{height:min(440px,52vh)}
-  .p-grid{grid-template-columns:minmax(0,4fr) minmax(0,8fr);align-items:start}
-  .p-head{position:sticky;top:84px}
-  .p-price .p-wrap{grid-template-columns:minmax(0,4fr) minmax(0,8fr);align-items:start}
+@media (min-width:980px){
+  .p-hero .p-wrap{grid-template-columns:minmax(0,5fr) minmax(0,6fr);grid-template-areas:"h h" "t v";align-items:center}
+  .p-bas{grid-area:h}
+  .p-text{grid-area:t}
+  .p-vis{grid-area:v}
+  .sahne .p-hero h1{font-size:min(5vw,9vh)}
+  .pp .vit{--w:min(15.5vw,27vh)}
+  .pp .bas{font-size:min(3.6vw,6.6vh)}
 }
-@media (max-width:520px){.subnav a{padding:0 8px;font-size:.875rem}.subnav a::after{inset-inline:8px}.p-vis{min-height:300px}}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media (max-width:979.98px){
+  .subnav{padding-top:64px}
+  .pp .vit{margin-inline:calc(var(--m)*-1)}
+}

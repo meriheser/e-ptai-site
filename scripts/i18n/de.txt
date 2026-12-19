@@ -194,7 +194,7 @@
 200 Verbleibende Plätze sehen
 201 Aktive Schülerzahl und verbleibende Plätze sind jederzeit sichtbar.
 202 Plan erstellen und Schülern geben
-203 Erstelle Pläne aus der Übungsbibliothek mit Videos für mehr als 370 Übungen.
+203 Erstelle Pläne aus der Übungsbibliothek mit Videos für mehr als 1000 Übungen.
 204 Neu oder mit Vorlage
 205 Wähle Übungen pro Tag, Sätze und Wiederholungen. Oder nutze eines von drei Programmen: Anfänger, Ober-/Unterkörper, Yoga und Pilates zu Hause.
 206 Empfänger auswählen
@@ -301,7 +301,7 @@
 307 Ersatzcode
 308 Optional gedruckten Eingangscode ausgeben. Allein kein Eintrittsnachweis; Prüfung am Empfang.
 309 Pläne und Kurse
-310 Videos aus der Übungsbibliothek: mehr als 370 Übungen.
+310 Videos aus der Übungsbibliothek: mehr als 1000 Übungen.
 311 Plan teilen
 312 Übungen, Sätze und Wiederholungen wählen oder eines von drei Programmen nutzen. An alle, Einzelne oder Gruppen veröffentlichen, erst wenn vollständig; kein Mitglied sieht unfertige Pläne.
 313 Mitglied trainiert in der App

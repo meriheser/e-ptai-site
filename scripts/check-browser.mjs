@@ -15,7 +15,7 @@ const server=http.createServer((req,res)=>{
 });
 await new Promise(resolve=>server.listen(4173,'127.0.0.1',resolve));
 const origin='http://127.0.0.1:4173';
-const targets=await(await fetch('http://127.0.0.1:9223/json')).json();
+const targets=await(await fetch('http://127.0.0.1:'+(process.env.CDP_PORT||9223)+'/json')).json();
 const target=targets.find(t=>t.type==='page');assert.ok(target,'No isolated Chrome target');
 const ws=new WebSocket(target.webSocketDebuggerUrl);await new Promise(resolve=>ws.addEventListener('open',resolve,{once:true}));
 let sequence=0,current='',errors=[];const pending=new Map();
