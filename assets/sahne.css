@@ -268,4 +268,5 @@ body.sahne .sec.cine{overflow:clip}
  .wl-btn{width:100%}
  .foot{padding:44px 20px 32px}
 }
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+/* No animation means nothing ever lifts the intro cover: skip it, or the site stays black. */
+@media (prefers-reduced-motion:reduce){.js .intro{display:none!important}*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
