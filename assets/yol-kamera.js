@@ -31,10 +31,10 @@ const pr=gl.createProgram();gl.attachShader(pr,sh(gl.VERTEX_SHADER,VS));gl.attac
 gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);
 const la=gl.getAttribLocation(pr,'a');gl.enableVertexAttribArray(la);gl.vertexAttribPointer(la,2,gl.FLOAT,false,0,0);
 const U={};for(const n of 'RSZKGVMOQAB')U[n]=gl.getUniformLocation(pr,n);U.B1=gl.getUniformLocation(pr,'B1');gl.uniform1i(U.A,0);gl.uniform1i(U.B,1);
-const doku=oda.map(()=>null),siyah=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,siyah);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,1,1,0,gl.RGB,gl.UNSIGNED_BYTE,new Uint8Array(3));
-const yukle=async i=>{if(i<0||i>=oda.length||doku[i])return;doku[i]=siyah;const im=new Image();im.src=oda[i];await im.decode();const bm=window.createImageBitmap?await createImageBitmap(im):im,t=gl.createTexture();
+const hata=oda.map(()=>0),doku=oda.map(()=>null),siyah=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,siyah);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,1,1,0,gl.RGB,gl.UNSIGNED_BYTE,new Uint8Array(3));
+const yukle=async i=>{if(i<0||i>=oda.length||doku[i])return;doku[i]=siyah;const im=new Image();im.src=oda[i];try{await im.decode()}catch(e){if(++hata[i]>2)cv.dispatchEvent(new Event('odayok'));else setTimeout(()=>{doku[i]=null},1500);throw e}const bm=window.createImageBitmap?await createImageBitmap(im):im,t=gl.createTexture();
  gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,t);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,gl.RGB,gl.UNSIGNED_BYTE,bm);
- gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR);doku[i]=t};
+ gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR);bm.close&&bm.close();doku[i]=t};
 return{ODA:23,yukle,hazir:i=>!!doku[i]&&doku[i]!==siyah,
  // z: baştan toplam yol, s: 1 birim (odak) kaç piksel, x/y: gözün yeri, qx/qy: bakış kayması, hiz: bulanıklık
  ciz(z,s,{x=0,y=0,qx=0,qy=0,isik=1,vin=.9,hiz=0}={}){const i=Math.max(0,Math.min(oda.length-1,Math.floor((z-3.4)/23))),yz=z-i*23;
