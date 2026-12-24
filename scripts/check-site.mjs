@@ -56,6 +56,19 @@ for(const l of langs.slice(5)){
  }
  for(let i=0;i<keys.length;i++)if(!invariant(keys[i]))assert.ok(seen.has(String(i)),`${l}: untranslated ${i}`);
 }
+// Turkish homepage (owner order 24.12.2026, K-0402): only sealed app screens, flags in the language menu, no price, no old app picture.
+{
+ const html=fs.readFileSync('index.html','utf8'),src=JSON.parse(fs.readFileSync('scripts/ekran-kaynak.json','utf8'));
+ assert.doesNotMatch(html,/\/assets\/(?:img\/app|img\/yol\/ekran|video\/sahne)\//,'index.html still shows an old app screen');
+ const used=[...new Set([...html.matchAll(/\/assets\/video\/ekran\/([\w-]+)\.(?:mp4|webp)/g)].map(m=>m[1]))];
+ assert.ok(used.length>=12,'fewer than 12 sealed screens on the homepage: '+used.length);
+ for(const u of used)assert.match(src[u]||'',/-MUHURLU-\d{4}/,'screen without a sealed source: '+u);
+ for(const m of html.matchAll(/<(?:video|img)\b[^>]*class="[^"]*\btel\b[^>]*>/g))assert.match(m[0],/\/assets\/video\/ekran\//,'phone without a sealed screen: '+m[0].slice(0,120));
+ assert.equal((html.match(/<figure class="ft"/g)||[]).length>=12,true,'phone row needs at least 12 screens');
+ const menu=html.match(/<details class="language-menu">[\s\S]*?<\/details>/)[0],flags=fs.readFileSync('assets/bayrak.svg','utf8');
+ for(const l of langs){assert.match(menu,new RegExp(`<a [^>]*lang="${l}"[^>]*><svg class="bayrak"[^>]*aria-hidden="true"[^>]*><use href="/assets/bayrak\\.svg#${l}"`),'flag missing: '+l);assert.ok(flags.includes(`id="${l}"`),'flag drawing missing: '+l);}
+ assert.doesNotMatch(html.replace(/<script[\s\S]*?<\/script>/g,''),/\d+(?:[.,]\d+)?\s?(?:TL|₺|€|\$)/,'price on the homepage');
+}
 // The Turkish promise requested by the brief and all media files stay unchanged.
 assert.ok(fs.readFileSync('index.html','utf8').includes("1000'den fazla hareket videosu"));
 const changed=execFileSync('git',['-c','safe.directory='+process.cwd(),'-c','core.safecrlf=false','diff','--name-only','HEAD'],{encoding:'utf8',stdio:['ignore','pipe','ignore']}).trim().split(/\r?\n/);
