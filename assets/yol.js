@@ -122,7 +122,7 @@ function kur(t){istek=0;var dt=Math.min(.05,(t-onceki)/1000||.016),ara=t-onceki;
 var acik=true;function hepsi(){acik=!d.hidden;if(acik){onceki=performance.now();iste()}}
 d.addEventListener('visibilitychange',hepsi);
 addEventListener('scroll',function(){iste();var r=kay.getBoundingClientRect();if(r.top<innerHeight&&r.bottom>0)tepe.style.setProperty('--ty',(1.5-.5*Math.max(0,Math.min(1,1-r.top/innerHeight))).toFixed(4))},{passive:true});
-var gen=innerWidth;addEventListener('resize',function(){if(tel&&innerWidth===gen&&Math.abs(innerHeight-vh)<140)return;if(bitti)return;if((innerWidth<=900)!==tel){if($('#wl-email').value)return duz();sessionStorage.eyol=son.u;return location.reload()}gen=innerWidth;olc();tara._e=0});
+var gen=innerWidth;addEventListener('resize',function(){if(tel&&innerWidth===gen&&Math.abs(innerHeight-vh)<140)return;if(bitti)return;if((innerWidth<=900)!==tel){if($('#wl-email').value)return duz();sessionStorage.eyol=son.u;history.scrollRestoration='manual';return location.reload()}gen=innerWidth;olc();tara._e=0});
 /* bağlantılar ve klavye: durağın kendi zamanına git */
 yol.addEventListener('focusin',function(e){if(D.giris.contains(e.target)&&u>.3)git('giris',1)});
 addEventListener('hashchange',function(){git(location.hash.slice(1),1)});
@@ -130,7 +130,7 @@ var DUR={giris:0,'ai-koc':.95,hareketler:4.45,plan:6.6,dovus:8.35,beslenme:11.85
 function git(id,an){if(bitti||!(id in DUR))return false;scrollTo({top:yol.offsetTop+DUR[id]*H,behavior:an?'auto':'smooth'});return true}
 d.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a&&git(a.getAttribute('href').slice(1))){e.preventDefault();history.replaceState(null,'',a.getAttribute('href'));var hd=d.getElementById(a.hash.slice(1));if(hd){hd.tabIndex=-1;hd.focus({preventScroll:true})}}});
 olc();K.yukle(0).then(function(){son.kirli=true;iste()}).catch(function(){});kareAl();
-var es=sessionStorage.eyol;if(es){delete sessionStorage.eyol;if(es<SON)scrollTo(0,yol.offsetTop+es*H)}
+var es=sessionStorage.eyol;if(es){delete sessionStorage.eyol;if(es<SON)scrollTo(0,yol.offsetTop+es*H);addEventListener('load',function(){setTimeout(function(){history.scrollRestoration='auto'},500)})}
 var h0=location.hash.slice(1);if(h0&&!es){if(!git(h0,1)){var he=d.getElementById(h0);he&&he.scrollIntoView()}u=Math.max(0,Math.min(SON,-yol.getBoundingClientRect().top/H))}
 if(document.fonts)document.fonts.ready.then(function(){tara._e=0;iste()});
 cv.addEventListener('webglcontextlost',duz);cv.addEventListener('odayok',duz);
