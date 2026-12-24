@@ -1,5 +1,7 @@
 // Salon kamerası: beş oda gerçek derinlikte bir hacme oturur, kamera kapılardan geçer.
 // Birimler metre: göz yüksekliği 1, oda genişliği 6.8, iki kapı arası 23. Bütün oda karelerinin kaçış noktası aynı (0.5011, 0.4873).
+// resmi ana iş parçacığını durdurmadan çözer
+window.EResim=async src=>{if(!window.createImageBitmap){const im=new Image();im.src=src;await im.decode();return im}const r=await fetch(src);if(!r.ok)throw Error(src+' '+r.status);return createImageBitmap(await r.blob())};
 window.EKamera=function(cv,oda,tel){
 const gl=cv.getContext('webgl',{alpha:false,antialias:false,powerPreference:'high-performance'});if(!gl)return null;
 const VS='attribute vec2 a;void main(){gl_Position=vec4(a,0.,1.);}';
@@ -32,7 +34,7 @@ gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,n
 const la=gl.getAttribLocation(pr,'a');gl.enableVertexAttribArray(la);gl.vertexAttribPointer(la,2,gl.FLOAT,false,0,0);
 const U={};for(const n of 'RSZKGVMOQAB')U[n]=gl.getUniformLocation(pr,n);U.B1=gl.getUniformLocation(pr,'B1');gl.uniform1i(U.A,0);gl.uniform1i(U.B,1);
 const hata=oda.map(()=>0),doku=oda.map(()=>null),siyah=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,siyah);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,1,1,0,gl.RGB,gl.UNSIGNED_BYTE,new Uint8Array(3));
-const yukle=async i=>{if(i<0||i>=oda.length||doku[i])return;doku[i]=siyah;const im=new Image();im.src=oda[i];try{await im.decode()}catch(e){if(++hata[i]>2)cv.dispatchEvent(new Event('odayok'));else setTimeout(()=>{doku[i]=null},1500);throw e}const bm=window.createImageBitmap?await createImageBitmap(im):im,t=gl.createTexture();
+const yukle=async i=>{if(i<0||i>=oda.length||doku[i])return;doku[i]=siyah;let bm;try{bm=await EResim(oda[i])}catch(e){if(++hata[i]>2)cv.dispatchEvent(new Event('odayok'));else setTimeout(()=>{doku[i]=null},1500);throw e}const t=gl.createTexture();
  gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,t);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,gl.RGB,gl.UNSIGNED_BYTE,bm);
  gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR);bm.close&&bm.close();doku[i]=t};
 return{ODA:23,yukle,hazir:i=>!!doku[i]&&doku[i]!==siyah,
