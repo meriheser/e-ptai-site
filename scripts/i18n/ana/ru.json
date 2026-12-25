@@ -182,8 +182,8 @@
  "Kamera açık, seçtiğin hocayla karşılıklı ders. Hareketini takip eder, yanlışı düzeltir, motive eder.": "Камера включена, занятие один на один с выбранным тренером. Он следит за движением, исправляет ошибки и мотивирует.",
  "Lara": "Lara",
  "Lukas": "Lukas",
- "Alp": "Alp",
- "Zeynep": "Zeynep",
+ "Alp": "Артём",
+ "Zeynep": "Анастасия",
  "Mila": "Mila",
  "Defne": "Defne",
  "Yuna": "Yuna",
@@ -261,5 +261,12 @@
  "Kullanım Koşulları": "Условия использования",
  "Hesap Silme": "Удаление аккаунта",
  "WhatsApp +90 530 364 89 25": "WhatsApp +90 530 364 89 25",
- "EPtAi tıbbi bir cihaz değildir ve tıbbi tavsiye vermez. 18 yaş ve üzeri yetişkinler içindir. Ekranlar uygulamanın geliştirme sürümünden alındı; içindeki isim ve değerler örnektir.": "EPtAi не является медицинским изделием и не даёт медицинских советов. Для взрослых от 18 лет. Экраны взяты из версии приложения в разработке; имена и значения на них приведены для примера."
+ "EPtAi tıbbi bir cihaz değildir ve tıbbi tavsiye vermez. 18 yaş ve üzeri yetişkinler içindir. Ekranlar uygulamanın geliştirme sürümünden alındı; içindeki isim ve değerler örnektir.": "EPtAi не является медицинским изделием и не даёт медицинских советов. Для взрослых от 18 лет. Экраны взяты из версии приложения в разработке; имена и значения на них приведены для примера.",
+ "Zeynep ve Alp": "Анастасия и Артём",
+ "Canlı yapay zekâ koçların. Konuş, seni dinler; kameradan bakar, sesle yanıt verir.": "Твои живые ИИ-тренеры. Говори, и они слушают; смотрят через камеру и отвечают голосом.",
+ "Yapay zekâ karakterleridir, gerçek kişi değildir. Adları ülkeye göre değişir. Canlı aktarım yalnız senin açık izninle başlar. Canlı dersler ayrı satılır.": "Это персонажи искусственного интеллекта, а не реальные люди. Имена зависят от страны. Прямая трансляция начинается только с твоего явного согласия. Живые уроки продаются отдельно.",
+ "Sözünü kes, durur ve seni dinler.": "Перебей: они остановятся и выслушают.",
+ "Söyle yeter: molayı uzatır, hareketi atlar ya da değiştirir.": "Просто скажи: продлить отдых, пропустить или заменить упражнение.",
+ "Anlattıklarını ders boyunca hatırlar.": "Помнят всё, что ты рассказал, до конца урока.",
+ "“Ağrıyor” de, hareketi hemen durdurur.": "Скажи «болит», и упражнение сразу остановится."
 }

@@ -182,8 +182,8 @@
  "Kamera açık, seçtiğin hocayla karşılıklı ders. Hareketini takip eder, yanlışı düzeltir, motive eder.": "Cámara encendida, clase cara a cara con el entrenador que elijas. Sigue tus movimientos, corrige errores y te motiva.",
  "Lara": "Lara",
  "Lukas": "Lukas",
- "Alp": "Alp",
- "Zeynep": "Zeynep",
+ "Alp": "Hugo",
+ "Zeynep": "Lucía",
  "Mila": "Mila",
  "Defne": "Defne",
  "Yuna": "Yuna",
@@ -261,5 +261,12 @@
  "Kullanım Koşulları": "Condiciones de uso",
  "Hesap Silme": "Eliminar la cuenta",
  "WhatsApp +90 530 364 89 25": "WhatsApp +90 530 364 89 25",
- "EPtAi tıbbi bir cihaz değildir ve tıbbi tavsiye vermez. 18 yaş ve üzeri yetişkinler içindir. Ekranlar uygulamanın geliştirme sürümünden alındı; içindeki isim ve değerler örnektir.": "EPtAi no es un dispositivo médico y no da consejos médicos. Para adultos a partir de 18 años. Las pantallas proceden de una versión de desarrollo de la app; los nombres y valores son de ejemplo."
+ "EPtAi tıbbi bir cihaz değildir ve tıbbi tavsiye vermez. 18 yaş ve üzeri yetişkinler içindir. Ekranlar uygulamanın geliştirme sürümünden alındı; içindeki isim ve değerler örnektir.": "EPtAi no es un dispositivo médico y no da consejos médicos. Para adultos a partir de 18 años. Las pantallas proceden de una versión de desarrollo de la app; los nombres y valores son de ejemplo.",
+ "Zeynep ve Alp": "Lucía y Hugo",
+ "Canlı yapay zekâ koçların. Konuş, seni dinler; kameradan bakar, sesle yanıt verir.": "Tus entrenadores de IA en vivo. Habla y te escuchan; te miran por la cámara y responden con su voz.",
+ "Yapay zekâ karakterleridir, gerçek kişi değildir. Adları ülkeye göre değişir. Canlı aktarım yalnız senin açık izninle başlar. Canlı dersler ayrı satılır.": "Son personajes de IA, no personas reales. Los nombres cambian según el país. La transmisión en vivo solo empieza con tu permiso explícito. Las clases en vivo se venden por separado.",
+ "Sözünü kes, durur ve seni dinler.": "Interrúmpelos: paran y te escuchan.",
+ "Söyle yeter: molayı uzatır, hareketi atlar ya da değiştirir.": "Solo dilo: más descanso, saltar o cambiar el ejercicio.",
+ "Anlattıklarını ders boyunca hatırlar.": "Recuerdan lo que les cuentas durante toda la clase.",
+ "“Ağrıyor” de, hareketi hemen durdurur.": "Di «me duele» y paran el ejercicio al momento."
 }

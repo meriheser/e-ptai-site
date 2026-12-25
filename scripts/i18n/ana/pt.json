@@ -182,8 +182,8 @@
  "Kamera açık, seçtiğin hocayla karşılıklı ders. Hareketini takip eder, yanlışı düzeltir, motive eder.": "Câmera ligada, aula individual com o treinador que você escolher. Ele acompanha seus movimentos, corrige erros e motiva.",
  "Lara": "Lara",
  "Lukas": "Lukas",
- "Alp": "Alp",
- "Zeynep": "Zeynep",
+ "Alp": "Rafael",
+ "Zeynep": "Beatriz",
  "Mila": "Mila",
  "Defne": "Defne",
  "Yuna": "Yuna",
@@ -261,5 +261,12 @@
  "Kullanım Koşulları": "Termos de Uso",
  "Hesap Silme": "Excluir conta",
  "WhatsApp +90 530 364 89 25": "WhatsApp +90 530 364 89 25",
- "EPtAi tıbbi bir cihaz değildir ve tıbbi tavsiye vermez. 18 yaş ve üzeri yetişkinler içindir. Ekranlar uygulamanın geliştirme sürümünden alındı; içindeki isim ve değerler örnektir.": "EPtAi não é um dispositivo médico e não oferece orientações médicas. Destinado a adultos a partir dos 18 anos. As telas são da versão em desenvolvimento do aplicativo; os nomes e valores exibidos são exemplos."
+ "EPtAi tıbbi bir cihaz değildir ve tıbbi tavsiye vermez. 18 yaş ve üzeri yetişkinler içindir. Ekranlar uygulamanın geliştirme sürümünden alındı; içindeki isim ve değerler örnektir.": "EPtAi não é um dispositivo médico e não oferece orientações médicas. Destinado a adultos a partir dos 18 anos. As telas são da versão em desenvolvimento do aplicativo; os nomes e valores exibidos são exemplos.",
+ "Zeynep ve Alp": "Beatriz e Rafael",
+ "Canlı yapay zekâ koçların. Konuş, seni dinler; kameradan bakar, sesle yanıt verir.": "Seus treinadores de IA ao vivo. Fale e eles ouvem; olham pela câmera e respondem por voz.",
+ "Yapay zekâ karakterleridir, gerçek kişi değildir. Adları ülkeye göre değişir. Canlı aktarım yalnız senin açık izninle başlar. Canlı dersler ayrı satılır.": "São personagens de IA, não pessoas reais. Os nomes mudam conforme o país. A transmissão ao vivo só começa com sua autorização explícita. As aulas ao vivo são vendidas separadamente.",
+ "Sözünü kes, durur ve seni dinler.": "Pode interromper: eles param e ouvem você.",
+ "Söyle yeter: molayı uzatır, hareketi atlar ya da değiştirir.": "É só dizer: mais descanso, pular ou trocar o exercício.",
+ "Anlattıklarını ders boyunca hatırlar.": "Lembram o que você contou durante toda a aula.",
+ "“Ağrıyor” de, hareketi hemen durdurur.": "Diga “está doendo” e o exercício para na hora."
 }

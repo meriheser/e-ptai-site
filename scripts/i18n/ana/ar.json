@@ -182,8 +182,8 @@
  "Kamera açık, seçtiğin hocayla karşılıklı ders. Hareketini takip eder, yanlışı düzeltir, motive eder.": "الكاميرا مفتوحة، ودرس تفاعلي مع المدرب الذي تختاره. يتابع حركتك ويصحّح الخطأ ويحفّزك.",
  "Lara": "Lara",
  "Lukas": "Lukas",
- "Alp": "Alp",
- "Zeynep": "Zeynep",
+ "Alp": "فهد",
+ "Zeynep": "نورة",
  "Mila": "Mila",
  "Defne": "Defne",
  "Yuna": "Yuna",
@@ -261,5 +261,12 @@
  "Kullanım Koşulları": "شروط الاستخدام",
  "Hesap Silme": "حذف الحساب",
  "WhatsApp +90 530 364 89 25": "WhatsApp +90 530 364 89 25",
- "EPtAi tıbbi bir cihaz değildir ve tıbbi tavsiye vermez. 18 yaş ve üzeri yetişkinler içindir. Ekranlar uygulamanın geliştirme sürümünden alındı; içindeki isim ve değerler örnektir.": "EPtAi ليس جهازًا طبيًا ولا يقدّم نصائح طبية. مخصص للبالغين من سن 18 عامًا فأكثر. الشاشات مأخوذة من نسخة تطوير للتطبيق؛ والأسماء والقيم الظاهرة فيها أمثلة."
+ "EPtAi tıbbi bir cihaz değildir ve tıbbi tavsiye vermez. 18 yaş ve üzeri yetişkinler içindir. Ekranlar uygulamanın geliştirme sürümünden alındı; içindeki isim ve değerler örnektir.": "EPtAi ليس جهازًا طبيًا ولا يقدّم نصائح طبية. مخصص للبالغين من سن 18 عامًا فأكثر. الشاشات مأخوذة من نسخة تطوير للتطبيق؛ والأسماء والقيم الظاهرة فيها أمثلة.",
+ "Zeynep ve Alp": "نورة وفهد",
+ "Canlı yapay zekâ koçların. Konuş, seni dinler; kameradan bakar, sesle yanıt verir.": "مدرباك الذكيان مباشرةً. تحدّث فيستمعان إليك، ويشاهدانك عبر الكاميرا ويجيبان بالصوت.",
+ "Yapay zekâ karakterleridir, gerçek kişi değildir. Adları ülkeye göre değişir. Canlı aktarım yalnız senin açık izninle başlar. Canlı dersler ayrı satılır.": "شخصيتان من الذكاء الاصطناعي، وليستا شخصين حقيقيين. تختلف الأسماء حسب البلد. لا يبدأ البث المباشر إلا بإذنك الصريح. الدروس المباشرة تُباع بشكل منفصل.",
+ "Sözünü kes, durur ve seni dinler.": "قاطعهما في أي وقت، فيتوقفان ويستمعان إليك.",
+ "Söyle yeter: molayı uzatır, hareketi atlar ya da değiştirir.": "قل ما تريد: راحة أطول أو تخطّي التمرين أو تبديله.",
+ "Anlattıklarını ders boyunca hatırlar.": "يتذكران ما أخبرتهما به طوال الدرس.",
+ "“Ağrıyor” de, hareketi hemen durdurur.": "قل «يؤلمني» فيتوقف التمرين فورًا."
 }

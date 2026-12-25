@@ -182,8 +182,8 @@
  "Kamera açık, seçtiğin hocayla karşılıklı ders. Hareketini takip eder, yanlışı düzeltir, motive eder.": "Kamera aktif, kelas tatap muka bersama pelatih pilihanmu. Memantau gerakanmu, mengoreksi kesalahan, dan menyemangati.",
  "Lara": "Lara",
  "Lukas": "Lukas",
- "Alp": "Alp",
- "Zeynep": "Zeynep",
+ "Alp": "Rizky",
+ "Zeynep": "Putri",
  "Mila": "Mila",
  "Defne": "Defne",
  "Yuna": "Yuna",
@@ -261,5 +261,12 @@
  "Kullanım Koşulları": "Ketentuan Penggunaan",
  "Hesap Silme": "Hapus Akun",
  "WhatsApp +90 530 364 89 25": "WhatsApp +90 530 364 89 25",
- "EPtAi tıbbi bir cihaz değildir ve tıbbi tavsiye vermez. 18 yaş ve üzeri yetişkinler içindir. Ekranlar uygulamanın geliştirme sürümünden alındı; içindeki isim ve değerler örnektir.": "EPtAi bukan perangkat medis dan tidak memberi saran medis. Untuk orang dewasa berusia 18 tahun ke atas. Layar diambil dari versi aplikasi yang masih dikembangkan; nama dan nilai di dalamnya hanya contoh."
+ "EPtAi tıbbi bir cihaz değildir ve tıbbi tavsiye vermez. 18 yaş ve üzeri yetişkinler içindir. Ekranlar uygulamanın geliştirme sürümünden alındı; içindeki isim ve değerler örnektir.": "EPtAi bukan perangkat medis dan tidak memberi saran medis. Untuk orang dewasa berusia 18 tahun ke atas. Layar diambil dari versi aplikasi yang masih dikembangkan; nama dan nilai di dalamnya hanya contoh.",
+ "Zeynep ve Alp": "Putri dan Rizky",
+ "Canlı yapay zekâ koçların. Konuş, seni dinler; kameradan bakar, sesle yanıt verir.": "Pelatih AI langsung untukmu. Bicaralah, mereka mendengar; mereka melihat lewat kamera dan menjawab dengan suara.",
+ "Yapay zekâ karakterleridir, gerçek kişi değildir. Adları ülkeye göre değişir. Canlı aktarım yalnız senin açık izninle başlar. Canlı dersler ayrı satılır.": "Mereka karakter AI, bukan orang sungguhan. Nama berbeda di tiap negara. Siaran langsung hanya dimulai dengan izin tegas darimu. Pelajaran langsung dijual terpisah.",
+ "Sözünü kes, durur ve seni dinler.": "Potong saja: mereka berhenti dan mendengarkanmu.",
+ "Söyle yeter: molayı uzatır, hareketi atlar ya da değiştirir.": "Tinggal bilang: istirahat lebih lama, lewati atau ganti gerakan.",
+ "Anlattıklarını ders boyunca hatırlar.": "Mereka ingat ceritamu sepanjang pelajaran.",
+ "“Ağrıyor” de, hareketi hemen durdurur.": "Bilang “sakit” dan gerakan langsung dihentikan."
 }

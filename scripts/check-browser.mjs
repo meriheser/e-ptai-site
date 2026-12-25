@@ -25,7 +25,7 @@ const evaluate=async expression=>{const r=await cdp('Runtime.evaluate',{expressi
 const delay=ms=>new Promise(resolve=>setTimeout(resolve,ms));
 await cdp('Page.enable');await cdp('Runtime.enable');await cdp('Log.enable');await cdp('Network.enable');
 await cdp('Network.setBlockedURLs',{urls:['https://*']});
-await cdp('Page.addScriptToEvaluateOnNewDocument',{source:"try{sessionStorage.setItem('e-intro','1')}catch{}"});
+await cdp('Page.addScriptToEvaluateOnNewDocument',{source:"try{sessionStorage.setItem('e-intro','1');if(!window.name.includes('sesli'))sessionStorage.sessiz=1}catch{}"}); // quiet, except in soundAndArrows
 await cdp('Emulation.setEmulatedMedia',{features:[{name:'prefers-reduced-motion',value:'reduce'}]});
 async function visit(route,width,height){
  current=`${route} ${width}x${height}`;
@@ -88,9 +88,10 @@ async function fit(sizes=[[1440,900],[1280,720],[1024,768],[768,1024],[430,932],
     const k=document.createTreeWalker(s,4);while(k.nextNode()){const e=k.currentNode.parentElement;if(!k.currentNode.data.trim()||e.closest('noscript,style,svg')||!gor(e))continue;const g=document.createRange();g.selectNodeContents(k.currentNode);for(const b of g.getClientRects())add(b,k.currentNode.data.trim().slice(0,30),e.closest('h1,h2,h3')?'h':'t')}
     for(const e of s.querySelectorAll('a,button,input:not(.wl-hp),summary,.tel,.kapi'))if(gor(e))add(e.getBoundingClientRect(),e.className||e.tagName,'k');
     const x=[...s.querySelectorAll('*')].filter(e=>gor(e)&&/auto|scroll/.test(getComputedStyle(e).overflowY)&&e.scrollHeight>e.clientHeight+2).map(e=>e.className);
-    if(dt)dt.open=false;return {id:s.id,out,x,z:+getComputedStyle(s).getPropertyValue('--z')||1,scroll:document.documentElement.scrollHeight>H+1||s.scrollHeight>s.clientHeight+2,wide:document.documentElement.scrollWidth>W}})()`);
+    if(dt)dt.open=false;return {id:s.id,ince:Math.min(999,...[...s.querySelectorAll('.kapi')].filter(gor).map(e=>e.getBoundingClientRect().height)),out,x,z:+getComputedStyle(s).getPropertyValue('--z')||1,scroll:document.documentElement.scrollHeight>H+1||s.scrollHeight>s.clientHeight+2,wide:document.documentElement.scrollWidth>W}})()`);
    if(!r)continue;
    if(r.scroll||r.wide||r.x.length)bad.push(`${base} ${w}x${h} ${r.id}${open?' details':''}: scrolls ${r.x}`);
+   if(r.ince<110)bad.push(`${base} ${w}x${h} ${r.id}: picture only ${r.ince.toFixed(0)}px high`);
    if(r.z<(w<360||open?.6:.9))bad.push(`${base} ${w}x${h} ${r.id}${open?' details':''}: text shrunk to ${r.z}`);
    for(const [x,y,t,tag] of r.out){if(x<(tag==='h'?19.5:tag==='t'?7:-1)||y<-1)bad.push(`${base} ${w}x${h} ${r.id}${open?' details':''}: "${t}" side ${x.toFixed(1)} vertical ${y.toFixed(1)}`);if(y<tight){tight=y;where=r.id;}}
   }
@@ -147,15 +148,17 @@ async function soundAndArrows(){
  const on=`[...document.querySelectorAll('.ft')].findIndex(f=>f.hasAttribute('data-on'))`,click=(s,i=0)=>evaluate(`document.querySelectorAll('${s}')[${i}].click()`);
  const A='EYOL.ses().a';
  for(const l of ['tr','ar','en']){
-  await home('?hareket=tam',390,844,'no-preference',routes[l][0]);const voice=l!=='en';
-  await click('.ses-tus');await until(`!${A}.paused&&${A}.currentTime>.3`,'sound does not start',8000);
+  await evaluate(`window.name='sesli';sessionStorage.removeItem('sessiz')`);await home('?hareket=tam',390,844,'no-preference',routes[l][0]);const voice=l!=='en';
+  await until(`!${A}.paused&&${A}.currentTime>.3`,'site must open with sound',8000);
   assert.equal(await evaluate('EYOL.ses().mod'),voice?'koc':'muzik',current+' coach first, then music');
   if(voice){assert.ok(await evaluate('EYOL.bekle()'),current+' page must wait for the coach');assert.equal(await evaluate(`document.querySelector('#giris .soz').textContent`),await evaluate('EYOL.ses().fr.alt[0][1]'),current+' caption');await evaluate(`${A}.dispatchEvent(new Event("ended"));0`);await until(`EYOL.ses().mod==='muzik'&&!${A}.paused&&${A}.loop`,'music does not follow the coach',8000);}
   await click('.dur:not(.ses-ust)');assert.ok(await evaluate(A+'.paused'),current+' pause stops the sound');await click('.dur:not(.ses-ust)');await until(`!${A}.paused`,'sound does not come back',4000);
-  await click('.ses-ust');assert.deepEqual(await evaluate(`[${A}.paused,EYOL.ses().mod]`),[true,''],current+' sound off');
+  await click('.ses-ust');assert.deepEqual(await evaluate(`[${A}.paused,EYOL.ses().mod]`),[true,''],current+' sound off');assert.equal(await evaluate('sessionStorage.sessiz'),'1');
   await evaluate(`EYOL.git('ekranlar',{an:1})`);await until(on+'===0','first screen',4000);
   await click('.ft-ok button',1);await until(on+'===1','next arrow',1500);await click('.ft-ok button',0);await click('.ft-ok button',0);await until(on+`===${await evaluate(`document.querySelectorAll('.ft').length`)}-1`,'previous arrow wraps',1500);
  }
+ await evaluate(`window.name=''`);
+ const copy=await evaluate(`['#giris p','#wl-email'].map(q=>{const e=new Event('copy',{bubbles:true,cancelable:true}),x=document.querySelector(q);x.dispatchEvent(e);return e.defaultPrevented+getComputedStyle(x).userSelect}).join()`);assert.equal(copy,'truenone,falsetext','copy protection: page text locked, e-mail field free');
  console.log('PASS coach voice, music and phone arrows');
 }
 // Trainers, gyms and legal pages: nothing wider than the screen, every heading at least 16px from both sides and never cut.
@@ -165,6 +168,7 @@ async function inner(ls){
   await visit(r,w,h);
   const x=await evaluate(`(()=>{const W=document.documentElement.clientWidth,o=[];for(const e of document.querySelectorAll('h1,h2,h3,p,li,.sub a')){if(!e.checkVisibility()||e.closest('table,.tablo,.language-menu'))continue;const g=document.createRange();g.selectNodeContents(e);for(const b of g.getClientRects())if(b.width>1&&(b.left<15||b.right>W-15)){o.push(e.tagName+' '+e.textContent.slice(0,30)+' '+b.left.toFixed()+'/'+(W-b.right).toFixed());break}}return o})()`);
   if(x.length)bad.push(current+': '+x.slice(0,3).join(' | '));
+  const legal=/privacy|terms|delete|gizlilik|kosul|silme/.test(r),k=await evaluate(`(()=>{const p=document.querySelector('main p')||document.querySelector('p'),e=new Event('copy',{bubbles:true,cancelable:true});p.dispatchEvent(e);return e.defaultPrevented&&getComputedStyle(p).userSelect==='none'})()`);if(k===legal)bad.push(current+(legal?': legal text must stay copyable':': text can be copied'));
  }
  assert.deepEqual(bad,[],'Inner pages');console.log('PASS inner pages fit: '+ls.join(' '));
 }
@@ -177,7 +181,7 @@ try{
  await cdp('Network.setBlockedURLs',{urls:['https://*']});console.log('PASS page guard stops foreign code and addresses');
  if(!process.env.YALNIZ||/sayfa/.test(process.env.YALNIZ))await fit();
  const pick=process.env.DILLER?process.env.DILLER.split(','):langs;
- if(!process.env.YALNIZ||/evler/.test(process.env.YALNIZ)){const bad=[];for(const l of pick)if(l!=='tr')bad.push(...await fit([[1440,900],[1024,768],[390,844],[360,640]],routes[l][0]));assert.deepEqual(bad,[],'Cut or scrolling pages');console.log('PASS homepages fit: '+pick.join(' '));}
+ if(!process.env.YALNIZ||/evler/.test(process.env.YALNIZ)){const bad=[];for(const l of pick)if(l!=='tr')bad.push(...await fit([[1440,900],[1024,768],[390,844],[360,640],[320,568]],routes[l][0]));assert.deepEqual(bad,[],'Cut or scrolling pages');console.log('PASS homepages fit: '+pick.join(' '));}
  if(!process.env.YALNIZ||/ic/.test(process.env.YALNIZ))await inner(pick);
  if(!process.env.YALNIZ||/gez/.test(process.env.YALNIZ))await walk();
  if(!process.env.YALNIZ||/sira/.test(process.env.YALNIZ))await rowAndFlags();

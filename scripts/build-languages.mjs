@@ -30,7 +30,7 @@ export function links(html,source,l){return html.replace(/(<a\b[^>]*\bhref=")([^
 export function normalize(html,l,f,source){
  html=links(html,source,l);
  html=html.replace(/<link\b[^>]*(?:rel="canonical"|hreflang="[^"]+"|href="\/assets\/languages.css(?:\?[^"]*)?")[^>]*>\s*/g,'');
- html=html.replace('</head>',`<link rel="canonical" href="${base+routes[l][f]}">\n${alternatives(f)}\n<link rel="stylesheet" href="/assets/languages.css?v=2514">\n</head>`);
+ html=html.replace('</head>',`<link rel="canonical" href="${base+routes[l][f]}">\n${alternatives(f)}\n<link rel="stylesheet" href="/assets/languages.css?v=2518">\n</head>`);
  html=html.replace(/<html\b[^>]*>/,`<html lang="${l}" dir="${l==='ar'?'rtl':'ltr'}">`);
  html=html.replace(/<!-- languages -->|<nav\b(?=[^>]*(?:class="langs"|aria-label="(?:Language|Dil|Idioma|Язык|اللغة)"))[^>]*>[\s\S]*?<\/nav>/g,navigation(l,f,label(l)));
  // A rerun replaces the whole language menu, not just its inner nav.
@@ -58,7 +58,7 @@ if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.ur
   }
   for(const f of [3,4]){
    const title=translate(f===3?'Privacy Policy':'Terms of Use');
-   const html=`<!doctype html>\n<html lang="${l}" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${title} | E-PtAi</title><link rel="icon" href="/assets/img/icon-64.png"><link rel="stylesheet" href="/assets/yol.css?v=2514"><link rel="stylesheet" href="/assets/pages.css?v=2514"></head><body class="ic y"><header class="bar"><a class="brand" href="/${l}/"><img class="mark" src="/assets/img/logo-mark.svg" width="34" height="34" alt=""><span class="word" dir="ltr">EPt<span>Ai</span></span></a><div class="bar-r"><!-- languages --></div></header><main><h1>${title}</h1><p>${esc(extra[1])}</p><p><a href="${routes.en[f]}" lang="en">${esc(extra[2])}</a></p></main><footer><a href="/${l}/">${translate('Home')}</a><a href="${routes[l][5]}">${translate('Delete Account')}</a><a href="mailto:destek@e-ptai.com" dir="ltr">destek@e-ptai.com</a><a href="https://wa.me/905303648925" dir="ltr">WhatsApp +90 530 364 89 25</a></footer></body></html>`;
+   const html=`<!doctype html>\n<html lang="${l}" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${title} | E-PtAi</title><link rel="icon" href="/assets/img/icon-64.png"><link rel="stylesheet" href="/assets/yol.css?v=2518"><link rel="stylesheet" href="/assets/pages.css?v=2518"></head><body class="ic y"><header class="bar"><a class="brand" href="/${l}/"><img class="mark" src="/assets/img/logo-mark.svg" width="34" height="34" alt=""><span class="word" dir="ltr">EPt<span>Ai</span></span></a><div class="bar-r"><!-- languages --></div></header><main><h1>${title}</h1><p>${esc(extra[1])}</p><p><a href="${routes.en[f]}" lang="en">${esc(extra[2])}</a></p></main><footer><a href="/${l}/">${translate('Home')}</a><a href="${routes[l][5]}">${translate('Delete Account')}</a><a href="mailto:destek@e-ptai.com" dir="ltr">destek@e-ptai.com</a><a href="https://wa.me/905303648925" dir="ltr">WhatsApp +90 530 364 89 25</a></footer></body></html>`;
    // The binding English link deliberately stays English.
    const final=normalize(html,l,f,fileFor(routes[l][f])).replace(/E-PtAi/g,'EPtAi').replace(`<a href="${routes[l][f]}" lang="en">`,`<a href="${routes.en[f]}" lang="en">`);
    fs.mkdirSync(fileFor(routes[l][f]).replace(/\/index.html$/,''),{recursive:true});fs.writeFileSync(fileFor(routes[l][f]),final);

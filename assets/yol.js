@@ -1,8 +1,8 @@
 // EPtAi ana sayfa: her durak tam ekran bir sayfa. Sayfalar yana, kendiliğinden geçer; kamera salondan salona duvarların arasından kayar.
 try{(function(){
 /* ---- ayar tablosu: sayfa -> [okuma süresi (sn), salon, içeri bakış (m)] ---- */
-var SAYFA={giris:[7,'koc',1],ekranlar:[32,'salon',2.2],'ai-koc':[6,'koc',2],'koc-sayar':[6,'koc',3],'koc-ses':[6,'koc',1.4],'koc-tarz':[11,'koc',2.4],
- hareketler:[8,'salon',1.2],'hareket-form':[7,'salon',3],plan:[10,'salon',2],dovus:[6,'dovus',2.2],'kadinlara-ozel':[5,'dovus',1.2],kamplar:[6,'dovus',3],
+var SAYFA={giris:[7,'koc',1],ekranlar:[32,'salon',2.2],'ai-koc':[6,'koc',2],'koc-sayar':[6,'koc',3],'koc-ses':[6,'koc',1.4],'koc-tarz':[11,'koc',2.4],'canli-koc':[13,'koc',1.8],
+ hareketler:[8,'salon',1.2],'hareket-form':[7,'salon',3],plan:[10,'salon',2],dovus:[6,'dovus',2.2],'kadinlara-ozel':[5,'dovus',1.2],kamplar:[9,'dovus',3],
  beslenme:[12,'mutfak',1.6],'ne-yesem':[10,'mutfak',2.8],'saat-widget':[8,'pist',1.4],motivasyon:[9,'pist',2.6],kesfet:[8,'koc',1.6],
  'kas-haritasi':[10,'salon',1.4],'takip-dersi':[10,'koc',2.6],'kendi-programin':[8,'salon',3],ligler:[13,'pist',2],ogun:[10,'mutfak',2],'gunluk-antrenman':[9,'salon',1.8],kayitlar:[10,'dovus',1.6],
  dersler:[11,'salon',2.4],uyelik:[15,'koc',2],neler:[14,'koc',3],'haber-ver':[14,'pist',2],sss:[17,'koc',1.4],'sss-2':[14,'koc',2.6],'sss-3':[12,'koc',1.4],'sss-4':[12,'koc',2.6],
@@ -114,7 +114,9 @@ var fr=FRAGMAN[root.lang],ses=new Audio(),mod='',soz0=$('#giris .soz'),pill=d.cr
 function sesYaz(){var ad=SOZ[mod?11:fr?9:10];soz0._a=null;soz0.textContent=mod==='muzik'?derin:SOZ[fr?9:10];pill.classList.toggle('acik',!!mod);hop.classList.toggle('acik',!!mod);pill.setAttribute('aria-label',ad);hop.setAttribute('aria-label',ad);pill._ad=''}
 function cal(m){mod=m;ses.src='/assets/ses/'+(m==='koc'?'koc-'+root.lang:'muzik')+'.mp3';ses.loop=m==='muzik';sesYaz();var p=ses.play();if(p)p.catch(function(){if(mod===m&&!durdu&&!d.hidden)sus()});iste()}
 function sus(){mod='';ses.pause();sesYaz();iste()}
-function sesTik(){if(mod)return sus();if(durdu)dur.click();cal(fr&&ID[sim]==='giris'&&!g?'koc':'muzik')}
+function sessiz(v){try{v?sessionStorage.sessiz=1:delete sessionStorage.sessiz}catch(e){}}
+function basla(){cal(fr&&ID[sim]==='giris'&&!g?'koc':'muzik')}
+function sesTik(){sessiz(mod);if(mod)return sus();if(durdu)dur.click();basla()}
 pill.addEventListener('click',sesTik);hop.addEventListener('click',sesTik);
 ses.addEventListener('ended',function(){if(mod==='koc')cal('muzik')});ses.addEventListener('error',function(){if(mod==='koc')cal('muzik');else if(mod)sus()});
 function sesDur(){if(mod){if(durdu||d.hidden)ses.pause();else if(ses.paused){var p=ses.play();if(p)p.catch(function(){})}}}
@@ -123,6 +125,14 @@ d.addEventListener('visibilitychange',sesDur);
 function sesKare(){if(mod!=='koc')return;if(ID[g&&g.p>.5?g.b:sim]!=='giris'){cal('muzik');return}
  var t=ses.currentTime,s='';fr.alt.forEach(function(a){if(t>=a[0]-.05)s=a[1]});if(!pill._ad||pill._ad!==s){pill._ad=s;soz0.textContent=s||SOZ[9]}faz=t<fr.basla?0:(t-fr.basla)/3.1}
 sesYaz();
+/* site sesle açılır (sahip 25.12). Tarayıcı izin vermezse ses, ziyaretçinin ilk dokunuşunda ya da tuşunda başlar; sesi kapatana yeniden açılmaz */
+var DOK=['pointerup','touchend','click','keydown'];
+function ac(e){var s=1;try{s=sessionStorage.sessiz}catch(x){}
+ if(s||e&&e.target.closest&&e.target.closest('.ses-tus,.dur'))birakSes(); // ses düğmesi kendi işini yapar
+ else if(!mod&&!durdu&&!d.hidden)basla()}
+function acil(){ac()}
+function birakSes(){DOK.forEach(function(n){d.removeEventListener(n,ac,true)});d.removeEventListener('visibilitychange',acil)}
+ses.addEventListener('playing',birakSes);DOK.forEach(function(n){d.addEventListener(n,ac,true)});d.addEventListener('visibilitychange',acil);
 
 /* ---- sayfa içi hareketler (t: sayfada geçen saniye) ---- */
 var tara=$('.tara'),isin=$('.isin'),et=all('.et'),kc=$('.kcal .n'),cl=all('.cent line'),kas=all('.kas'),gun=all('.hafta li'),pl=all('.pl'),hs=$('.halter .n'),rt=$('.rutbe'),ml=all('.merdiven li'),etiketli=0;
@@ -203,4 +213,5 @@ window.EYOL={ID:ID,ses:function(){return{mod:mod,a:ses,fr:fr}},SAYFA:SAYFA,git:g
 olc();sim=ilk;S[ilk].inert=false;goster(ilk,true);koy(ilk,0);rayYaz(ilk);alt.classList.toggle('git',S[ilk].matches('.yazi,.d-sira'));hazirla(ilk);iste();
 if(K)K.yukle(odaNo(ilk)).then(function(){kirli=true;iste()}).catch(function(){});kareAl();setTimeout(function(){hazirla((sim+1)%N)},300);
 if(d.fonts)d.fonts.ready.then(olc);
+ac();
 })()}catch(e){document.documentElement.classList.remove('canli');console.error(e)}

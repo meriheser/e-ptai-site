@@ -182,8 +182,8 @@
  "Kamera açık, seçtiğin hocayla karşılıklı ders. Hareketini takip eder, yanlışı düzeltir, motive eder.": "Kamera an, Einzelunterricht mit deinem gewählten Coach. Er verfolgt deine Bewegungen, korrigiert Fehler und motiviert dich.",
  "Lara": "Lara",
  "Lukas": "Lukas",
- "Alp": "Alp",
- "Zeynep": "Zeynep",
+ "Alp": "Felix",
+ "Zeynep": "Hannah",
  "Mila": "Mila",
  "Defne": "Defne",
  "Yuna": "Yuna",
@@ -261,5 +261,12 @@
  "Kullanım Koşulları": "Nutzungsbedingungen",
  "Hesap Silme": "Konto löschen",
  "WhatsApp +90 530 364 89 25": "WhatsApp +90 530 364 89 25",
- "EPtAi tıbbi bir cihaz değildir ve tıbbi tavsiye vermez. 18 yaş ve üzeri yetişkinler içindir. Ekranlar uygulamanın geliştirme sürümünden alındı; içindeki isim ve değerler örnektir.": "EPtAi ist kein Medizinprodukt und gibt keinen medizinischen Rat. Für Erwachsene ab 18 Jahren. Die Bildschirme stammen aus einer Entwicklungsversion der App; die enthaltenen Namen und Werte sind Beispiele."
+ "EPtAi tıbbi bir cihaz değildir ve tıbbi tavsiye vermez. 18 yaş ve üzeri yetişkinler içindir. Ekranlar uygulamanın geliştirme sürümünden alındı; içindeki isim ve değerler örnektir.": "EPtAi ist kein Medizinprodukt und gibt keinen medizinischen Rat. Für Erwachsene ab 18 Jahren. Die Bildschirme stammen aus einer Entwicklungsversion der App; die enthaltenen Namen und Werte sind Beispiele.",
+ "Zeynep ve Alp": "Hannah und Felix",
+ "Canlı yapay zekâ koçların. Konuş, seni dinler; kameradan bakar, sesle yanıt verir.": "Deine Live-KI-Coaches. Sprich, sie hören zu, schauen durch die Kamera und antworten per Stimme.",
+ "Yapay zekâ karakterleridir, gerçek kişi değildir. Adları ülkeye göre değişir. Canlı aktarım yalnız senin açık izninle başlar. Canlı dersler ayrı satılır.": "Sie sind KI-Charaktere, keine echten Personen. Die Namen sind je nach Land verschieden. Die Live-Übertragung startet nur mit deiner ausdrücklichen Erlaubnis. Live-Stunden werden separat verkauft.",
+ "Sözünü kes, durur ve seni dinler.": "Unterbrich sie: Sie stoppen und hören dir zu.",
+ "Söyle yeter: molayı uzatır, hareketi atlar ya da değiştirir.": "Sag es einfach: längere Pause, Übung überspringen oder tauschen.",
+ "Anlattıklarını ders boyunca hatırlar.": "Sie merken sich die ganze Stunde, was du erzählst.",
+ "“Ağrıyor” de, hareketi hemen durdurur.": "Sag „Es tut weh“ und die Übung stoppt sofort."
 }

@@ -182,8 +182,8 @@
  "Kamera açık, seçtiğin hocayla karşılıklı ders. Hareketini takip eder, yanlışı düzeltir, motive eder.": "开启摄像头，与选定的教练面对面上课。它会追踪动作、纠正错误，为你加油。",
  "Lara": "Lara",
  "Lukas": "Lukas",
- "Alp": "Alp",
- "Zeynep": "Zeynep",
+ "Alp": "浩然",
+ "Zeynep": "欣怡",
  "Mila": "Mila",
  "Defne": "Defne",
  "Yuna": "Yuna",
@@ -261,5 +261,12 @@
  "Kullanım Koşulları": "使用条款",
  "Hesap Silme": "删除账户",
  "WhatsApp +90 530 364 89 25": "WhatsApp +90 530 364 89 25",
- "EPtAi tıbbi bir cihaz değildir ve tıbbi tavsiye vermez. 18 yaş ve üzeri yetişkinler içindir. Ekranlar uygulamanın geliştirme sürümünden alındı; içindeki isim ve değerler örnektir.": "EPtAi 不是医疗设备，也不提供医疗建议。适用于 18 岁及以上成人。界面取自应用开发版本，其中的姓名和数值均为示例。"
+ "EPtAi tıbbi bir cihaz değildir ve tıbbi tavsiye vermez. 18 yaş ve üzeri yetişkinler içindir. Ekranlar uygulamanın geliştirme sürümünden alındı; içindeki isim ve değerler örnektir.": "EPtAi 不是医疗设备，也不提供医疗建议。适用于 18 岁及以上成人。界面取自应用开发版本，其中的姓名和数值均为示例。",
+ "Zeynep ve Alp": "欣怡和浩然",
+ "Canlı yapay zekâ koçların. Konuş, seni dinler; kameradan bakar, sesle yanıt verir.": "你的实时 AI 教练。你说，他们听；通过摄像头看你的动作，用语音回答。",
+ "Yapay zekâ karakterleridir, gerçek kişi değildir. Adları ülkeye göre değişir. Canlı aktarım yalnız senin açık izninle başlar. Canlı dersler ayrı satılır.": "他们是 AI 角色，并非真人。名字因国家而异。实时传输仅在你明确同意后开始。实时课程单独出售。",
+ "Sözünü kes, durur ve seni dinler.": "随时打断，他们会停下来听你说。",
+ "Söyle yeter: molayı uzatır, hareketi atlar ya da değiştirir.": "说一声就行：延长休息、跳过或更换动作。",
+ "Anlattıklarını ders boyunca hatırlar.": "整节课都记得你说过的话。",
+ "“Ağrıyor” de, hareketi hemen durdurur.": "说“疼”，动作立刻停止。"
 }

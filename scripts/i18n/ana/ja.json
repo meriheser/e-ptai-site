@@ -182,8 +182,8 @@
  "Kamera açık, seçtiğin hocayla karşılıklı ders. Hareketini takip eder, yanlışı düzeltir, motive eder.": "カメラをオンにして、選んだコーチと向き合うレッスン。動きを追い、間違いを直し、やる気を後押し。",
  "Lara": "Lara",
  "Lukas": "Lukas",
- "Alp": "Alp",
- "Zeynep": "Zeynep",
+ "Alp": "陽翔",
+ "Zeynep": "結衣",
  "Mila": "Mila",
  "Defne": "Defne",
  "Yuna": "Yuna",
@@ -261,5 +261,12 @@
  "Kullanım Koşulları": "利用規約",
  "Hesap Silme": "アカウント削除",
  "WhatsApp +90 530 364 89 25": "WhatsApp +90 530 364 89 25",
- "EPtAi tıbbi bir cihaz değildir ve tıbbi tavsiye vermez. 18 yaş ve üzeri yetişkinler içindir. Ekranlar uygulamanın geliştirme sürümünden alındı; içindeki isim ve değerler örnektir.": "EPtAiは医療機器ではなく、医療アドバイスは行いません。18歳以上の成人向けです。画面は開発中のアプリから取得したもので、表示されている名前や数値はサンプルです。"
+ "EPtAi tıbbi bir cihaz değildir ve tıbbi tavsiye vermez. 18 yaş ve üzeri yetişkinler içindir. Ekranlar uygulamanın geliştirme sürümünden alındı; içindeki isim ve değerler örnektir.": "EPtAiは医療機器ではなく、医療アドバイスは行いません。18歳以上の成人向けです。画面は開発中のアプリから取得したもので、表示されている名前や数値はサンプルです。",
+ "Zeynep ve Alp": "結衣と陽翔",
+ "Canlı yapay zekâ koçların. Konuş, seni dinler; kameradan bakar, sesle yanıt verir.": "ライブAIコーチの2人。話しかければ聞いてくれる。カメラで動きを見て、声で答えます。",
+ "Yapay zekâ karakterleridir, gerçek kişi değildir. Adları ülkeye göre değişir. Canlı aktarım yalnız senin açık izninle başlar. Canlı dersler ayrı satılır.": "AIキャラクターであり、実在の人物ではありません。名前は国によって異なります。ライブ送信は明示的に許可した場合のみ始まります。ライブレッスンは別売りです。",
+ "Sözünü kes, durur ve seni dinler.": "話の途中でもOK。止まって聞いてくれる。",
+ "Söyle yeter: molayı uzatır, hareketi atlar ya da değiştirir.": "声で伝えるだけ。休憩の延長、種目のスキップや変更も。",
+ "Anlattıklarını ders boyunca hatırlar.": "話したことをレッスン中ずっと覚えている。",
+ "“Ağrıyor” de, hareketi hemen durdurur.": "「痛い」と言えば、すぐに動きを止める。"
 }
