@@ -123,6 +123,7 @@ async function walk(){
   await evaluate(`EYOL.git(0,{an:1});const son=[...document.querySelectorAll('.ray button')].pop();son.click();setTimeout(()=>son.click(),60)`);await until('EYOL.simdi()===2&&!EYOL.gecis()','two quick clicks move two pages');
   await evaluate(`EYOL.git('kas-haritasi',{an:1});document.querySelector('#kas-haritasi summary').focus()`);await key('ArrowRight');await until(`!EYOL.gecis()&&EYOL.ID[EYOL.simdi()]!=='kas-haritasi'`,'arrow from inside a page');
   assert(await evaluate(`document.getElementById(EYOL.ID[EYOL.simdi()]).contains(document.activeElement)`),current+' keyboard focus must follow to the new page');
+  assert.equal(await evaluate(`new Set(['sss','sss-2','sss-3','sss-4'].map(i=>getComputedStyle(document.querySelector('#'+i+' .b')).fontSize)).size`),1,current+' the four question pages need one title size');
   await home('#beslenme',w,h,motion);await until(`EYOL.ID[EYOL.simdi()]==='beslenme'`,'direct address with #');
   console.log(`PASS self-moving pages: ${q||'plain'} ${motion} ${w}x${h}`);
  }

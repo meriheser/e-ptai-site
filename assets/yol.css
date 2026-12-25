@@ -131,7 +131,7 @@ html.canli,.canli body{overflow:hidden;height:100%;overscroll-behavior:none}
 .canli .uc{height:auto}.canli #halkalar{height:min(100%,560px);width:auto}
 .canli .orta .uclu{gap:3vw}.canli .orta .uclu .tel{height:min(100%,560px);min-width:0}.canli .uclu .tel:nth-child(2){height:100%;max-height:620px}
 .canli .orta .dizi{align-content:center;grid-template-rows:minmax(0,1fr);max-width:min(1180px,calc((100svh - 390px)*2.9))}.canli .dizi li{aspect-ratio:9/13}
-.canli .yazi>.b{--max:52px}.canli .orta.yazi .b.tekrar{--max:30px}
+.canli .yazi>.b{--max:52px}
 .sat:has([open]) .builder{display:none}
 
 /* sayfa göstergesi: kayan neon çizgi, içi süreyle dolar */
