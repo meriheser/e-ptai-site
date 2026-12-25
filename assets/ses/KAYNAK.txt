@@ -1,0 +1,2 @@
+muzik.mp3: "Adrenaline Sport" by Kulakovka, https://pixabay.com/music/electronic-adrenaline-sport-620584/ (Pixabay Content License, https://pixabay.com/service/license-summary/). Level lowered, soft start and end.
+koc-<dil>.mp3: EPtAi coach voice, joined by scripts/ses-fragman.mjs.

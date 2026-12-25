@@ -6,7 +6,7 @@ import http from 'node:http';
 import assert from 'node:assert/strict';
 import {langs,routes} from './build-languages.mjs';
 const root=process.cwd(),qa=path.join(root,'.qa');fs.mkdirSync(qa,{recursive:true});
-const types={'.html':'text/html; charset=utf-8','.css':'text/css','.js':'text/javascript','.webp':'image/webp','.jpg':'image/jpeg','.png':'image/png','.svg':'image/svg+xml','.mp4':'video/mp4','.woff2':'font/woff2'};
+const types={'.html':'text/html; charset=utf-8','.css':'text/css','.js':'text/javascript','.webp':'image/webp','.jpg':'image/jpeg','.png':'image/png','.svg':'image/svg+xml','.mp4':'video/mp4','.mp3':'audio/mpeg','.woff2':'font/woff2'};
 const server=http.createServer((req,res)=>{
  const pathname=decodeURIComponent(new URL(req.url,'http://localhost').pathname);
  const file=path.resolve(root,'.'+pathname+(pathname.endsWith('/')?'index.html':''));
@@ -108,7 +108,7 @@ async function walk(){
   await until('EYOL.simdi()===0','does not return to the start after the last page',12000);
   const waits=async(set,why,free)=>{await evaluate(set);await delay(150);const s=await at();await delay(1500);assert.equal(await at(),s,current+' must wait: '+why);await evaluate(free);await until(`EYOL.simdi()!==${s}`,'stays stuck after '+why,12000);};
   await waits(`document.querySelector('.language-menu').open=true`,'language menu open',`document.querySelector('.language-menu').open=false`);
-  await waits(`document.querySelector('.dur').click()`,'pause button',`document.querySelector('.dur').click()`);
+  await waits(`document.querySelector('.dur:not(.ses-ust)').click()`,'pause button',`document.querySelector('.dur:not(.ses-ust)').click()`);
   await waits(`EYOL.git('kas-haritasi',{an:1});document.querySelector('#kas-haritasi details').open=true`,'details open',`document.querySelector('#kas-haritasi details').open=false`);
   await waits(`EYOL.git('haber-ver',{an:1});document.querySelector('#wl-email').focus()`,'form field focused',`document.activeElement.blur()`);
   await waits(`EYOL.git('haber-ver',{an:1});document.querySelector('#wl-email').value='qa@'`,'half filled form',`document.querySelector('#wl-email').value=''`);
@@ -142,6 +142,22 @@ async function rowAndFlags(){
  }
  console.log('PASS phone row turns and plays, 13 flags, black menu');
 }
+// Arrows under the phones step one screen each way; the sound button starts the coach (or the music), holds the page while the coach speaks, and stops everything.
+async function soundAndArrows(){
+ const on=`[...document.querySelectorAll('.ft')].findIndex(f=>f.hasAttribute('data-on'))`,click=(s,i=0)=>evaluate(`document.querySelectorAll('${s}')[${i}].click()`);
+ const A='EYOL.ses().a';
+ for(const l of ['tr','ar','en']){
+  await home('?hareket=tam',390,844,'no-preference',routes[l][0]);const voice=l!=='en';
+  await click('.ses-tus');await until(`!${A}.paused&&${A}.currentTime>.3`,'sound does not start',8000);
+  assert.equal(await evaluate('EYOL.ses().mod'),voice?'koc':'muzik',current+' coach first, then music');
+  if(voice){assert.ok(await evaluate('EYOL.bekle()'),current+' page must wait for the coach');assert.equal(await evaluate(`document.querySelector('#giris .soz').textContent`),await evaluate('EYOL.ses().fr.alt[0][1]'),current+' caption');await evaluate(`${A}.dispatchEvent(new Event("ended"));0`);await until(`EYOL.ses().mod==='muzik'&&!${A}.paused&&${A}.loop`,'music does not follow the coach',8000);}
+  await click('.dur:not(.ses-ust)');assert.ok(await evaluate(A+'.paused'),current+' pause stops the sound');await click('.dur:not(.ses-ust)');await until(`!${A}.paused`,'sound does not come back',4000);
+  await click('.ses-ust');assert.deepEqual(await evaluate(`[${A}.paused,EYOL.ses().mod]`),[true,''],current+' sound off');
+  await evaluate(`EYOL.git('ekranlar',{an:1})`);await until(on+'===0','first screen',4000);
+  await click('.ft-ok button',1);await until(on+'===1','next arrow',1500);await click('.ft-ok button',0);await click('.ft-ok button',0);await until(on+`===${await evaluate(`document.querySelectorAll('.ft').length`)}-1`,'previous arrow wraps',1500);
+ }
+ console.log('PASS coach voice, music and phone arrows');
+}
 // Trainers, gyms and legal pages: nothing wider than the screen, every heading at least 16px from both sides and never cut.
 async function inner(ls){
  const bad=[];
@@ -165,6 +181,7 @@ try{
  if(!process.env.YALNIZ||/ic/.test(process.env.YALNIZ))await inner(pick);
  if(!process.env.YALNIZ||/gez/.test(process.env.YALNIZ))await walk();
  if(!process.env.YALNIZ||/sira/.test(process.env.YALNIZ))await rowAndFlags();
+if(!process.env.YALNIZ||/sesler/.test(process.env.YALNIZ))await soundAndArrows();
  await cdp('Emulation.setTouchEmulationEnabled',{enabled:false});await cdp('Emulation.setEmulatedMedia',{features:[{name:'prefers-reduced-motion',value:'reduce'}]});
  if(process.env.YALNIZ&&!/diller/.test(process.env.YALNIZ))process.exit(errors.length?(console.log(errors),1):0);
  for(const l of langs){for(const r of routes[l]){await visit(r,375,812);checks++;}console.log(`PASS mobile: ${l} (6 pages)`);}

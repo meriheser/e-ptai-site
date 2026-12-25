@@ -76,7 +76,7 @@ assert.ok(fs.readFileSync('index.html','utf8').includes(`connect-src 'self' ${ne
 assert.ok(fs.readFileSync('index.html','utf8').includes("1000'den fazla hareket videosu"));
 const changed=execFileSync('git',['-c','safe.directory='+process.cwd(),'-c','core.safecrlf=false','diff','--name-only','HEAD'],{encoding:'utf8',stdio:['ignore','pipe','ignore']}).trim().split(/\r?\n/);
 // 19.12.2026 scene layout (owner order): audio and fonts stay untouched; the old lesson demo, old clips, old screens and the invented names are gone from every page; headings and logo carry the emerald neon.
-assert.ok(!changed.some(p=>/\.(mp3|wav|ogg|woff2)$/.test(p)),'audio or font changed');
+assert.ok(!changed.some(p=>/\.(mp3|wav|ogg|woff2)$/.test(p)&&!p.startsWith('assets/ses/')),'audio or font changed');
 const gone=/\bVector\b|ai-lesson-demo|vector\.webp|\/assets\/img\/(?:clips|moves|tr|en|es|ru|ar)\/|Gemini|site\.css|halka\.js/;
 (function walk(d){for(const e of fs.readdirSync(d,{withFileTypes:true})){if(e.name.startsWith('.')||['scripts','assets','node_modules'].includes(e.name))continue;const p=d+'/'+e.name;if(e.isDirectory())walk(p);else if(e.name==='index.html'){const m=fs.readFileSync(p,'utf8').match(gone);assert.ok(!m,p+' still has '+(m&&m[0]));}}})('.');
 assert.ok(!/\bVector\b/.test(fs.readFileSync('scripts/source-2411.json','utf8')),'source still has Vector');
