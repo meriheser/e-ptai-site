@@ -1,5 +1,5 @@
 import fs from 'node:fs';
-export const sourceFiles=['en/index.html','en/trainers/index.html','en/gyms/index.html','delete-account/index.html'];
+export const sourceFiles=['en/trainers/index.html','en/gyms/index.html','delete-account/index.html'];
 export const keys=fs.existsSync('scripts/source-2411.json')?JSON.parse(fs.readFileSync('scripts/source-2411.json','utf8')):[];
 export const invariant=s=>!/[A-Za-z]/.test(s)||/^(Android|Lara · Lukas|EPtAi|EPt|E-PtAi|E-Pt|E-|PtAi|Ai|AI|Lara|Lukas|Alp|Zeynep|Mila|Defne|Yuna|Selin|Ece|App Store|Google Play|Apple Music|Spotify|YouTube Music|TR|EN|ES|RU|AR|Fitness|Yoga|Pilates|Cardio|Titan|Hercules|Granite|min|kg|kcal|&rlm;\.)$/.test(s)||/^[\d\s.,+/→-]+(?:kg|L)$/.test(s)||/^(WhatsApp \+|destek@|Granola Kozmetik|©|https?:|e-ptai\.com)/.test(s);
 export function transform(html,translate) {

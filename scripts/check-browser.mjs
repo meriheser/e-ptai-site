@@ -63,22 +63,22 @@ function documentLang(route){return langs.find(l=>routes[l].includes(route));}
 const mouse=(type,x,y,extra={})=>cdp('Input.dispatchMouseEvent',{type,x,y,...extra});
 const key=k=>cdp('Input.dispatchKeyEvent',{type:'keyDown',key:k,code:k}).then(()=>cdp('Input.dispatchKeyEvent',{type:'keyUp',key:k,code:k}));
 const swipe=async(x1,x2,y=400)=>{await cdp('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[{x:x1,y}]});for(let i=1;i<=6;i++){await cdp('Input.dispatchTouchEvent',{type:'touchMove',touchPoints:[{x:x1+(x2-x1)*i/6,y}]});await delay(16);}await cdp('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});};
-async function home(query,width,height,motion='reduce'){
- current=`/${query} ${width}x${height} ${motion}`;
+async function home(query,width,height,motion='reduce',base='/'){
+ current=`${base}${query} ${width}x${height} ${motion}`;
  await cdp('Emulation.setEmulatedMedia',{features:[{name:'prefers-reduced-motion',value:motion}]});
  await cdp('Emulation.setDeviceMetricsOverride',{width,height,deviceScaleFactor:1,mobile:width<900});
  await cdp('Emulation.setTouchEmulationEnabled',{enabled:width<900});
- await cdp('Page.navigate',{url:'about:blank'});await cdp('Page.navigate',{url:origin+'/'+query});
- for(let i=0;i<120;i++){if(await evaluate(`location.pathname==='/'&&document.readyState==='complete'`))break;await delay(50);if(i===119)throw Error('Load timed out '+current);}
+ await cdp('Page.navigate',{url:'about:blank'});await cdp('Page.navigate',{url:origin+base+query});
+ for(let i=0;i<120;i++){if(await evaluate(`location.pathname==='${base}'&&document.readyState==='complete'`))break;await delay(50);if(i===119)throw Error('Load timed out '+current);}
  await evaluate('document.fonts.ready.then(()=>true)');
  assert.ok(await evaluate('!!window.EYOL'),current+': sideways pages are not running (EYOL missing)');
 }
 const at=()=>evaluate('EYOL.simdi()'),until=async(x,why,ms=6000)=>{for(let t=0;t<ms;t+=50){if(await evaluate(x))return;await delay(50);}throw Error(current+': '+why);};
 // 1) no vertical scroll, nothing cut: every text box, button and field of every page sits inside the page area
-async function fit(){
+async function fit(sizes=[[1440,900],[1280,720],[1024,768],[768,1024],[430,932],[390,844],[375,667],[360,640],[320,568]],base='/'){
  const bad=[],rows=[];
- for(const [w,h] of [[1440,900],[1280,720],[1024,768],[768,1024],[430,932],[390,844],[375,667],[360,640],[320,568]]){
-  await home('',w,h);const n=await evaluate('EYOL.ID.length');let tight=1e9,where='';
+ for(const [w,h] of sizes){
+  await home('',w,h,'reduce',base);const n=await evaluate('EYOL.ID.length');let tight=1e9,where='';
   for(let i=0;i<n;i++)for(const open of [0,1]){
    const r=await evaluate(`(async()=>{EYOL.git(${i},{an:1});await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)));const s=document.getElementById(EYOL.ID[${i}]),dt=s.querySelector('details');
     if(${open}){if(!dt)return null;dt.open=true;await new Promise(r=>setTimeout(r,60))}
@@ -90,13 +90,13 @@ async function fit(){
     const x=[...s.querySelectorAll('*')].filter(e=>gor(e)&&/auto|scroll/.test(getComputedStyle(e).overflowY)&&e.scrollHeight>e.clientHeight+2).map(e=>e.className);
     if(dt)dt.open=false;return {id:s.id,out,x,z:+getComputedStyle(s).getPropertyValue('--z')||1,scroll:document.documentElement.scrollHeight>H+1||s.scrollHeight>s.clientHeight+2,wide:document.documentElement.scrollWidth>W}})()`);
    if(!r)continue;
-   if(r.scroll||r.wide||r.x.length)bad.push(`${w}x${h} ${r.id}${open?' details':''}: scrolls ${r.x}`);
-   if(r.z<(w<360||open?.6:.9))bad.push(`${w}x${h} ${r.id}${open?' details':''}: text shrunk to ${r.z}`);
-   for(const [x,y,t,tag] of r.out){if(x<(tag==='h'?19.5:tag==='t'?7:-1)||y<-1)bad.push(`${w}x${h} ${r.id}${open?' details':''}: "${t}" side ${x.toFixed(1)} vertical ${y.toFixed(1)}`);if(y<tight){tight=y;where=r.id;}}
+   if(r.scroll||r.wide||r.x.length)bad.push(`${base} ${w}x${h} ${r.id}${open?' details':''}: scrolls ${r.x}`);
+   if(r.z<(w<360||open?.6:.9))bad.push(`${base} ${w}x${h} ${r.id}${open?' details':''}: text shrunk to ${r.z}`);
+   for(const [x,y,t,tag] of r.out){if(x<(tag==='h'?19.5:tag==='t'?7:-1)||y<-1)bad.push(`${base} ${w}x${h} ${r.id}${open?' details':''}: "${t}" side ${x.toFixed(1)} vertical ${y.toFixed(1)}`);if(y<tight){tight=y;where=r.id;}}
   }
-  rows.push(`${String(w).padStart(5)}x${h} | ${n} pages | tightest vertical room ${tight.toFixed(1)}px (${where})`);
+  rows.push(`${base} ${String(w).padStart(5)}x${h} | ${n} pages | tightest vertical room ${tight.toFixed(1)}px (${where})`);
  }
- console.log(rows.join('\n'));assert.deepEqual(bad,[],'Cut or scrolling pages');console.log('PASS pages fit without vertical scrolling');
+ console.log(rows.join('\n'));if(base==='/'){assert.deepEqual(bad,[],'Cut or scrolling pages');console.log('PASS pages fit without vertical scrolling');}return bad;
 }
 // 2) pages move by themselves, wait where they must, and answer every kind of input
 async function walk(){
@@ -142,6 +142,16 @@ async function rowAndFlags(){
  }
  console.log('PASS phone row turns and plays, 13 flags, black menu');
 }
+// Trainers, gyms and legal pages: nothing wider than the screen, every heading at least 16px from both sides and never cut.
+async function inner(ls){
+ const bad=[];
+ for(const l of ls)for(const r of routes[l].slice(1))for(const [w,h] of [[1440,900],[768,1024],[390,844],[320,568]]){
+  await visit(r,w,h);
+  const x=await evaluate(`(()=>{const W=document.documentElement.clientWidth,o=[];for(const e of document.querySelectorAll('h1,h2,h3,p,li,.sub a')){if(!e.checkVisibility()||e.closest('table,.tablo,.language-menu'))continue;const g=document.createRange();g.selectNodeContents(e);for(const b of g.getClientRects())if(b.width>1&&(b.left<15||b.right>W-15)){o.push(e.tagName+' '+e.textContent.slice(0,30)+' '+b.left.toFixed()+'/'+(W-b.right).toFixed());break}}return o})()`);
+  if(x.length)bad.push(current+': '+x.slice(0,3).join(' | '));
+ }
+ assert.deepEqual(bad,[],'Inner pages');console.log('PASS inner pages fit: '+ls.join(' '));
+}
 let checks=0;
 try{
  // The page guard must stop foreign code and foreign addresses. Example hosts do not exist, nothing leaves the computer.
@@ -150,6 +160,9 @@ try{
  assert.equal(guard,'true connect-src script-src-elem script-src-elem','page guard');errors=[];
  await cdp('Network.setBlockedURLs',{urls:['https://*']});console.log('PASS page guard stops foreign code and addresses');
  if(!process.env.YALNIZ||/sayfa/.test(process.env.YALNIZ))await fit();
+ const pick=process.env.DILLER?process.env.DILLER.split(','):langs;
+ if(!process.env.YALNIZ||/evler/.test(process.env.YALNIZ)){const bad=[];for(const l of pick)if(l!=='tr')bad.push(...await fit([[1440,900],[1024,768],[390,844],[360,640]],routes[l][0]));assert.deepEqual(bad,[],'Cut or scrolling pages');console.log('PASS homepages fit: '+pick.join(' '));}
+ if(!process.env.YALNIZ||/ic/.test(process.env.YALNIZ))await inner(pick);
  if(!process.env.YALNIZ||/gez/.test(process.env.YALNIZ))await walk();
  if(!process.env.YALNIZ||/sira/.test(process.env.YALNIZ))await rowAndFlags();
  await cdp('Emulation.setTouchEmulationEnabled',{enabled:false});await cdp('Emulation.setEmulatedMedia',{features:[{name:'prefers-reduced-motion',value:'reduce'}]});

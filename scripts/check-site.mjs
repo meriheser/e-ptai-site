@@ -36,7 +36,7 @@ for(const l of langs)for(let f=0;f<6;f++){
   assert.equal((html.match(/<p>/g)||[]).length,2,file+' short legal page');
  }
  if(f===0){
-  assert.ok(/1000/.test(html),file+' video count');assert.ok(/id="gunluk-antrenman"/.test(html),file+' daily training');
+  assert.ok(/1[.,\s\u00a0\u202f]?000/.test(html),file+' video count');assert.ok(/id="gunluk-antrenman"/.test(html),file+' daily training');
   assert.match(html,/data-locale="(?:tr|en|es|ru|ar)"/); // server only accepts these values
   for(const attr of ['ok','bad','need','err'])assert.match(html,new RegExp(`data-${attr}="[^"]+"`));
  }
@@ -57,18 +57,18 @@ for(const l of langs.slice(5)){
  }
  for(let i=0;i<keys.length;i++)if(!invariant(keys[i]))assert.ok(seen.has(String(i)),`${l}: untranslated ${i}`);
 }
-// Turkish homepage (owner order 24.12.2026, K-0402): only sealed app screens, flags in the language menu, no price, no old app picture.
-{
- const html=fs.readFileSync('index.html','utf8'),src=JSON.parse(fs.readFileSync('scripts/ekran-kaynak.json','utf8'));
- assert.doesNotMatch(html,/\/assets\/(?:img\/app|img\/yol\/ekran|video\/sahne)\//,'index.html still shows an old app screen');
+// All homepages (owner orders 24 and 25.12.2026, K-0402, K-0420): only sealed app screens, flags in the language menu, no price, no old app picture.
+for(const l0 of langs){
+ const html=fs.readFileSync(routes[l0][0].slice(1)+'index.html','utf8'),src=JSON.parse(fs.readFileSync('scripts/ekran-kaynak.json','utf8'));
+ assert.doesNotMatch(html,/\/assets\/(?:img\/app|img\/yol\/ekran|video\/sahne)\//,l0+' homepage still shows an old app screen');
  const used=[...new Set([...html.matchAll(/\/assets\/video\/ekran\/([\w-]+)\.(?:mp4|webp)/g)].map(m=>m[1]))];
  assert.ok(used.length>=12,'fewer than 12 sealed screens on the homepage: '+used.length);
  for(const u of used)assert.match(src[u]||'',/-MUHURLU-\d{4}/,'screen without a sealed source: '+u);
  for(const m of html.matchAll(/<(?:video|img)\b[^>]*class="[^"]*\btel\b[^>]*>/g))assert.match(m[0],/\/assets\/video\/ekran\//,'phone without a sealed screen: '+m[0].slice(0,120));
  assert.equal((html.match(/<figure class="ft"/g)||[]).length>=12,true,'phone row needs at least 12 screens');
- const menu=html.match(/<details class="language-menu">[\s\S]*?<\/details>/)[0],flags=fs.readFileSync('assets/bayrak.svg','utf8');
- for(const l of langs){assert.match(menu,new RegExp(`<a [^>]*lang="${l}"[^>]*><svg class="bayrak"[^>]*aria-hidden="true"[^>]*><use href="/assets/bayrak\\.svg#${l}"`),'flag missing: '+l);assert.ok(flags.includes(`id="${l}"`),'flag drawing missing: '+l);}
- assert.doesNotMatch(html.replace(/<script[\s\S]*?<\/script>/g,''),/\d+(?:[.,]\d+)?\s?(?:TL|₺|€|\$)/,'price on the homepage');
+ const flags=fs.readFileSync('assets/bayrak.svg','utf8');
+ for(const l of langs)for(const f of [0,1,3]){const menu=fs.readFileSync(routes[l0][f].slice(1)+'index.html','utf8').match(/<details class="language-menu">[\s\S]*?<\/details>/)[0];assert.match(menu,new RegExp(`<a [^>]*lang="${l}"[^>]*><svg class="bayrak"[^>]*aria-hidden="true"[^>]*><use href="/assets/bayrak\\.svg#${l}"`),'flag missing: '+l);assert.ok(flags.includes(`id="${l}"`),'flag drawing missing: '+l);}
+ assert.doesNotMatch(html.replace(/<script[\s\S]*?<\/script>/g,''),/\d+(?:[.,]\d+)?\s?(?:TL|₺|€|\$)/,l0+' price on the homepage');
 }
 for(const f of pages()){const h=fs.readFileSync(f,'utf8');assert.ok(secure(h)===h,f+' page guard is stale: run node scripts/guvenlik.mjs')}
 assert.ok(fs.readFileSync('index.html','utf8').includes(`connect-src 'self' ${new URL(fs.readFileSync('assets/waitlist.js','utf8').match(/https:[^']+/)[0]).origin};`),'page guard blocks the waitlist address');
@@ -80,5 +80,5 @@ assert.ok(!changed.some(p=>/\.(mp3|wav|ogg|woff2)$/.test(p)),'audio or font chan
 const gone=/\bVector\b|ai-lesson-demo|vector\.webp|\/assets\/img\/(?:clips|moves|tr|en|es|ru|ar)\/|Gemini|site\.css|halka\.js/;
 (function walk(d){for(const e of fs.readdirSync(d,{withFileTypes:true})){if(e.name.startsWith('.')||['scripts','assets','node_modules'].includes(e.name))continue;const p=d+'/'+e.name;if(e.isDirectory())walk(p);else if(e.name==='index.html'){const m=fs.readFileSync(p,'utf8').match(gone);assert.ok(!m,p+' still has '+(m&&m[0]));}}})('.');
 assert.ok(!/\bVector\b/.test(fs.readFileSync('scripts/source-2411.json','utf8')),'source still has Vector');
-assert.ok(/--g:#00F57A/.test(fs.readFileSync('assets/sahne.css','utf8')),'emerald neon token missing');
+assert.ok(/--g:#00F57A/.test(fs.readFileSync('assets/yol.css','utf8')),'emerald neon token missing');
 console.log(`PASS: ${count} pages, 13 languages, 78 sitemap URLs, reciprocal alternates, menus, local links, metadata, legal notices, translation coverage, numbers and media invariants (19.12 redesign).`);
