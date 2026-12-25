@@ -13,17 +13,17 @@ const server=http.createServer((req,res)=>{
  if(!file.startsWith(root+path.sep)||!fs.existsSync(file)){res.writeHead(404);res.end();return;}
  res.setHeader('Content-Type',types[path.extname(file)]||'application/octet-stream');fs.createReadStream(file).pipe(res);
 });
-await new Promise(resolve=>server.listen(4173,'127.0.0.1',resolve));
-const origin='http://127.0.0.1:4173';
+await new Promise(resolve=>server.listen(+(process.env.QA_PORT||4173),'127.0.0.1',resolve));
+const origin='http://127.0.0.1:'+(process.env.QA_PORT||4173);
 const targets=await(await fetch('http://127.0.0.1:'+(process.env.CDP_PORT||9223)+'/json')).json();
 const target=targets.find(t=>t.type==='page');assert.ok(target,'No isolated Chrome target');
 const ws=new WebSocket(target.webSocketDebuggerUrl);await new Promise(resolve=>ws.addEventListener('open',resolve,{once:true}));
 let sequence=0,current='',errors=[];const pending=new Map();
-ws.addEventListener('message',event=>{const m=JSON.parse(event.data);if(m.id){const p=pending.get(m.id);pending.delete(m.id);m.error?p.reject(Error(JSON.stringify(m.error))):p.resolve(m.result);}else if(m.method==='Runtime.exceptionThrown')errors.push({route:current,error:m.params.exceptionDetails.text,detail:m.params.exceptionDetails.exception?.description});});
+ws.addEventListener('message',event=>{const m=JSON.parse(event.data);if(m.id){const p=pending.get(m.id);pending.delete(m.id);m.error?p.reject(Error(JSON.stringify(m.error))):p.resolve(m.result);}else if(m.method==='Runtime.exceptionThrown')errors.push({route:current,error:m.params.exceptionDetails.text,detail:m.params.exceptionDetails.exception?.description});else if(m.method==='Log.entryAdded'&&/Content.Security.Policy/i.test(m.params.entry.text))errors.push({route:current,error:m.params.entry.text.slice(0,300)});});
 const cdp=(method,params={})=>new Promise((resolve,reject)=>{const id=++sequence;pending.set(id,{resolve,reject});ws.send(JSON.stringify({id,method,params}));});
 const evaluate=async expression=>{const r=await cdp('Runtime.evaluate',{expression,returnByValue:true,awaitPromise:true});if(r.exceptionDetails)throw Error(r.exceptionDetails.exception?.description||r.exceptionDetails.text);return r.result.value;};
 const delay=ms=>new Promise(resolve=>setTimeout(resolve,ms));
-await cdp('Page.enable');await cdp('Runtime.enable');await cdp('Network.enable');
+await cdp('Page.enable');await cdp('Runtime.enable');await cdp('Log.enable');await cdp('Network.enable');
 await cdp('Network.setBlockedURLs',{urls:['https://*']});
 await cdp('Page.addScriptToEvaluateOnNewDocument',{source:"try{sessionStorage.setItem('e-intro','1')}catch{}"});
 await cdp('Emulation.setEmulatedMedia',{features:[{name:'prefers-reduced-motion',value:'reduce'}]});
@@ -144,11 +144,16 @@ async function rowAndFlags(){
 }
 let checks=0;
 try{
+ // The page guard must stop foreign code and foreign addresses. Example hosts do not exist, nothing leaves the computer.
+ await cdp('Network.setBlockedURLs',{urls:[]});await visit('/',390,844);
+ const guard=await evaluate(`(async()=>{const v=[];document.addEventListener('securitypolicyviolation',e=>v.push(e.effectiveDirective));const s=document.createElement('script');s.textContent='window.__kotu=1';document.head.append(s);const x=document.createElement('script');x.src='https://kotu.example/x.js';document.head.append(x);try{const q=new XMLHttpRequest();q.open('GET','https://kotu.example/');q.send()}catch{}await new Promise(r=>setTimeout(r,400));return [window.__kotu===undefined,...v.sort()].join(' ')})()`);
+ assert.equal(guard,'true connect-src script-src-elem script-src-elem','page guard');errors=[];
+ await cdp('Network.setBlockedURLs',{urls:['https://*']});console.log('PASS page guard stops foreign code and addresses');
  if(!process.env.YALNIZ||/sayfa/.test(process.env.YALNIZ))await fit();
  if(!process.env.YALNIZ||/gez/.test(process.env.YALNIZ))await walk();
  if(!process.env.YALNIZ||/sira/.test(process.env.YALNIZ))await rowAndFlags();
  await cdp('Emulation.setTouchEmulationEnabled',{enabled:false});await cdp('Emulation.setEmulatedMedia',{features:[{name:'prefers-reduced-motion',value:'reduce'}]});
- if(process.env.YALNIZ)process.exit(errors.length?(console.log(errors),1):0);
+ if(process.env.YALNIZ&&!/diller/.test(process.env.YALNIZ))process.exit(errors.length?(console.log(errors),1):0);
  for(const l of langs){for(const r of routes[l]){await visit(r,375,812);checks++;}console.log(`PASS mobile: ${l} (6 pages)`);}
  for(const l of langs){await visit(routes[l][0],320,568);checks++;}
  console.log('PASS small phones: all 13 homepages at 320x568');

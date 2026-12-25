@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import {execFileSync} from 'node:child_process';
 import {langs,routes} from './build-languages.mjs';
 import {keys,invariant} from './site-i18n.mjs';
+import {pages,secure} from './guvenlik.mjs';
 const base='https://www.e-ptai.com';
 let count=0;
 for(const l of langs)for(let f=0;f<6;f++){
@@ -69,6 +70,8 @@ for(const l of langs.slice(5)){
  for(const l of langs){assert.match(menu,new RegExp(`<a [^>]*lang="${l}"[^>]*><svg class="bayrak"[^>]*aria-hidden="true"[^>]*><use href="/assets/bayrak\\.svg#${l}"`),'flag missing: '+l);assert.ok(flags.includes(`id="${l}"`),'flag drawing missing: '+l);}
  assert.doesNotMatch(html.replace(/<script[\s\S]*?<\/script>/g,''),/\d+(?:[.,]\d+)?\s?(?:TL|₺|€|\$)/,'price on the homepage');
 }
+for(const f of pages()){const h=fs.readFileSync(f,'utf8');assert.ok(secure(h)===h,f+' page guard is stale: run node scripts/guvenlik.mjs')}
+assert.ok(fs.readFileSync('index.html','utf8').includes(`connect-src 'self' ${new URL(fs.readFileSync('assets/waitlist.js','utf8').match(/https:[^']+/)[0]).origin};`),'page guard blocks the waitlist address');
 // The Turkish promise requested by the brief and all media files stay unchanged.
 assert.ok(fs.readFileSync('index.html','utf8').includes("1000'den fazla hareket videosu"));
 const changed=execFileSync('git',['-c','safe.directory='+process.cwd(),'-c','core.safecrlf=false','diff','--name-only','HEAD'],{encoding:'utf8',stdio:['ignore','pipe','ignore']}).trim().split(/\r?\n/);
